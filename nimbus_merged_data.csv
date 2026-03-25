@@ -1,0 +1,1205 @@
+customer_id,company_name,industry,company_size,country_name,signup_date,is_active,churned_at,churn_reason,nps_score,plan_tier,total_events,total_session_sec,avg_session_sec,churned,days_since_signup,engagement_score,used_key_feature,segment
+1,Rush Platform,E-commerce,small,France,2023-01-31,False,2024-02-26 10:13:36,Outgrew the platform,7.0,starter,40,62712,1567.8,1,1149,643.12,0,Medium
+2,TrekStack,Manufacturing,small,Canada,2023-06-09,True,,,7.0,starter,34,45816,1347.5294117647059,0,1020,471.76000000000005,1,Low Engagement
+3,Wave Group,Education,enterprise,United States,2023-10-28,True,,,7.0,professional,40,54171,1354.275,0,879,557.71,1,Low Engagement
+4,KeenSoftware,Technology,large,United Kingdom,2024-04-09,True,,,7.0,professional,46,68474,1488.5652173913043,0,715,703.14,0,High Engagement
+5,QuestAnalytics,Logistics,large,United States,2023-10-04,True,,,7.0,free,46,61688,1341.0434782608695,0,903,635.28,1,Medium
+6,RiftWorks,Insurance,small,United Kingdom,2025-08-23,True,,,7.0,starter,36,49919,1386.638888888889,0,214,513.59,1,Low Engagement
+7,PeakIO,Telecommunications,large,Canada,2024-08-21,True,,,7.0,starter,46,53630,1165.8695652173913,0,581,554.6999999999999,1,Low Engagement
+8,Data Systems,Finance,large,United States,2024-04-24,True,,,7.0,professional,47,73242,1558.340425531915,0,700,751.2199999999999,1,High Engagement
+9,Iris Hub,Education,enterprise,Singapore,2025-06-15,True,,,7.0,professional,50,82543,1650.86,0,283,845.43,1,High Engagement
+10,GlowSystems,Education,enterprise,Singapore,2025-03-08,True,,,7.0,free,37,45505,1229.8648648648648,0,382,469.84999999999997,1,Low Engagement
+11,Xenon Cloud,E-commerce,small,United Kingdom,2024-06-29,True,,,7.0,starter,44,64481,1465.4772727272727,0,634,662.4100000000001,0,Medium
+12,QuarkDev,Manufacturing,small,Japan,2024-10-27,True,,,7.0,starter,46,53914,1172.0434782608695,0,514,557.54,0,Low Engagement
+13,Vertex Labs,Real Estate,medium,United Kingdom,2025-07-16,False,2025-09-16 01:57:15,Switched to competitor,1.0,professional,33,44175,1338.6363636363637,1,252,454.95,0,Low Engagement
+14,Keen Ventures,Consulting,small,Canada,2024-02-25,True,,,7.0,professional,43,58122,1351.6744186046512,0,759,598.4200000000001,1,Medium
+15,DataLogic,Insurance,enterprise,United States,2024-04-18,True,,,7.0,free,41,74370,1813.9024390243903,0,706,760.0999999999999,0,High Engagement
+16,Iris Labs,Healthcare,enterprise,United Kingdom,2023-06-18,True,,,7.0,starter,51,80186,1572.2745098039215,0,1011,822.26,1,High Engagement
+17,DriftCloud,Legal,enterprise,Japan,2024-08-16,True,,,6.0,starter,42,44383,1056.7380952380952,0,586,460.63,0,Low Engagement
+18,LinkIO,Retail,medium,United States,2025-06-01,True,,,10.0,professional,48,79131,1648.5625,0,297,810.51,1,High Engagement
+19,Flow Corp,Logistics,medium,Brazil,2024-02-10,False,2025-07-25 09:00:24,Poor support experience,8.0,professional,38,67618,1779.421052631579,1,774,691.38,1,High Engagement
+20,AcmeHQ,Real Estate,small,United States,2025-06-19,True,,,7.0,free,38,50636,1332.5263157894738,0,279,521.56,0,Low Engagement
+21,NexusStack,Logistics,enterprise,Japan,2023-04-20,True,,,6.0,starter,44,58150,1321.590909090909,0,1070,599.1,1,Medium
+22,Onyx Analytics,Media,medium,Germany,2023-12-08,True,,,7.0,starter,42,63512,1512.1904761904761,0,838,651.92,0,Medium
+23,KitePro,Legal,medium,Japan,2025-05-04,True,,,7.0,professional,46,59547,1294.5,0,325,613.87,1,Medium
+24,TidalStudio,Insurance,enterprise,United States,2025-06-24,True,,,7.0,professional,32,58858,1839.3125,0,274,601.38,1,Medium
+25,PulseSolutions,Insurance,small,Australia,2025-06-03,True,,,4.0,free,39,50797,1302.4871794871794,0,295,523.5699999999999,0,Low Engagement
+26,YieldAI,E-commerce,small,Canada,2023-07-17,True,,,2.0,starter,40,67074,1676.85,0,982,686.74,0,Medium
+27,WaveStack,Logistics,enterprise,Japan,2023-09-29,False,2025-02-03 08:53:39,Budget cuts,6.0,starter,44,55929,1271.1136363636363,1,908,576.89,1,Medium
+28,Keen Software,Education,small,France,2023-03-13,True,,,7.0,professional,40,64569,1614.225,0,1108,661.69,0,Medium
+29,QuestSystems,Education,medium,Germany,2024-03-06,True,,,9.0,professional,42,50224,1195.8095238095239,0,749,519.04,1,Low Engagement
+30,NexusVentures,Media,enterprise,United States,2024-04-21,True,,,7.0,free,29,50580,1744.1379310344828,0,703,517.4,0,Low Engagement
+31,VineSolutions,Education,medium,Singapore,2023-08-19,True,,,2.0,starter,47,60101,1278.7446808510638,0,949,619.81,0,Medium
+32,Arc Stack,Real Estate,small,France,2025-05-31,True,,,7.0,starter,26,34703,1334.7307692307693,0,298,357.42999999999995,1,Low Engagement
+33,SageDev,Media,small,United States,2025-08-30,True,,,9.0,professional,35,43776,1250.7428571428572,0,207,451.76,0,Low Engagement
+34,JadeHQ,Legal,enterprise,Canada,2024-06-17,True,,,7.0,professional,39,53965,1383.7179487179487,0,646,555.25,1,Low Engagement
+35,PulseAnalytics,Telecommunications,medium,United States,2024-02-22,True,,,2.0,free,33,48223,1461.3030303030303,0,762,495.43,0,Low Engagement
+36,YieldHub,Legal,small,Brazil,2025-09-03,True,,,9.0,starter,43,59124,1374.9767441860465,0,203,608.44,0,Medium
+37,Flux Labs,Manufacturing,small,Singapore,2025-10-01,True,,,7.0,starter,42,53756,1279.904761904762,0,175,554.3599999999999,0,Low Engagement
+38,FlowStack,Retail,medium,United States,2025-06-19,True,,,7.0,professional,48,67912,1414.8333333333333,0,279,698.3199999999999,1,High Engagement
+39,QuarkTech,Legal,medium,United States,2025-08-30,True,,,7.0,professional,45,56985,1266.3333333333333,0,207,587.85,0,Medium
+40,PulseDigital,Healthcare,medium,United Kingdom,2025-02-04,True,,,7.0,free,33,50908,1542.6666666666667,0,414,522.28,1,Low Engagement
+41,TidalSystems,Telecommunications,small,Brazil,2025-04-30,True,,,9.0,starter,38,58451,1538.1842105263158,0,329,599.71,1,Medium
+42,KeenAI,Manufacturing,large,India,2025-09-10,True,,,7.0,starter,29,39641,1366.9310344827586,0,196,408.01,0,Low Engagement
+43,TrekDigital,Legal,medium,Singapore,2025-04-25,True,,,9.0,professional,43,52464,1220.093023255814,0,334,541.84,0,Low Engagement
+44,Drift Ventures,Real Estate,large,Australia,2025-03-27,True,,,8.0,professional,42,47308,1126.3809523809523,0,363,489.88,1,Low Engagement
+45,JadeLabs,E-commerce,small,United Kingdom,2024-05-17,True,,,6.0,free,50,66502,1330.04,0,677,685.0199999999999,1,Medium
+46,SagePlatform,Real Estate,small,Canada,2024-12-20,True,,,5.0,starter,41,52191,1272.9512195121952,0,460,538.31,0,Low Engagement
+47,UltraSystems,Insurance,large,United States,2024-06-21,True,,,7.0,starter,29,39985,1378.7931034482758,0,642,411.45,1,Low Engagement
+48,SyncPlatform,Education,small,France,2025-08-24,False,2025-10-29 13:03:59,Not enough users,0.0,professional,43,54459,1266.4883720930231,1,213,561.79,0,Medium
+49,EchoIO,Finance,small,Germany,2024-10-06,True,,,9.0,professional,40,60590,1514.75,0,535,621.9,0,Medium
+50,Warp Corp,Real Estate,medium,Brazil,2024-08-25,True,,,8.0,free,45,64662,1436.9333333333334,0,577,664.62,1,Medium
+51,WarpSoftware,Education,large,United States,2024-12-06,True,,,5.0,starter,51,83399,1635.2745098039215,0,474,854.39,0,High Engagement
+52,Orbit Analytics,Insurance,enterprise,Singapore,2024-10-25,False,2025-03-07 03:52:26,No longer needed,0.0,starter,42,58998,1404.7142857142858,1,516,606.7799999999999,1,Medium
+53,MistPro,Telecommunications,small,Canada,2024-05-20,True,,,10.0,professional,45,63154,1403.4222222222222,0,674,649.54,1,Medium
+54,Orbit Ops,Retail,enterprise,Brazil,2025-02-20,True,,,8.0,professional,39,54257,1391.2051282051282,0,398,558.17,1,Low Engagement
+55,LunaVentures,Retail,medium,United States,2023-12-04,True,,,8.0,free,38,57159,1504.1842105263158,0,842,586.79,0,Medium
+56,Flow Works,Education,small,United States,2024-07-09,True,,,7.0,starter,30,38533,1284.4333333333334,0,624,397.33,0,Low Engagement
+57,OnyxHQ,E-commerce,small,Japan,2024-10-07,True,,,4.0,starter,45,68071,1512.6888888888889,0,534,698.7099999999999,0,High Engagement
+58,Hub HQ,Healthcare,large,United States,2025-09-30,True,,,4.0,professional,36,50611,1405.861111111111,0,176,520.51,0,Low Engagement
+59,MistDev,Finance,enterprise,United States,2023-01-03,True,,,8.0,professional,44,64800,1472.7272727272727,0,1177,665.6,1,Medium
+60,JetHQ,Marketing,small,Japan,2023-09-02,True,,,9.0,free,42,61524,1464.857142857143,0,935,632.04,1,Medium
+61,UltraPro,Telecommunications,enterprise,Australia,2023-02-07,False,2025-09-10 19:31:16,Company closed,7.0,starter,50,74038,1480.76,1,1142,760.38,1,High Engagement
+62,GridDev,Technology,large,United States,2024-12-10,True,,,6.0,starter,36,49445,1373.4722222222222,0,470,508.84999999999997,1,Low Engagement
+63,UltraStack,Insurance,medium,Japan,2025-02-03,False,2025-04-12 05:33:23,,7.0,professional,51,58103,1139.2745098039215,1,415,601.43,1,Medium
+64,CoreSolutions,Telecommunications,small,United States,2024-06-27,True,,,7.0,professional,46,64368,1399.304347826087,0,636,662.0799999999999,1,Medium
+65,Yield Group,Logistics,small,Canada,2023-01-10,True,,,6.0,free,41,66165,1613.780487804878,0,1170,678.05,0,Medium
+66,EdgeHQ,Real Estate,small,Singapore,2025-05-23,True,,,8.0,starter,50,76052,1521.04,0,306,780.52,1,High Engagement
+67,Quest Logic,Education,small,Brazil,2025-05-02,True,,,9.0,starter,49,65052,1327.591836734694,0,327,670.12,1,Medium
+68,Quark Ops,Insurance,large,Singapore,2024-03-27,False,2025-02-03 09:30:22,,8.0,professional,43,67396,1567.3488372093022,1,728,691.16,1,High Engagement
+69,Ion Dynamics,Telecommunications,small,Japan,2023-10-30,True,,,3.0,professional,44,77918,1770.8636363636363,0,877,796.7800000000001,0,High Engagement
+70,JetHub,Retail,large,France,2024-02-09,False,2025-04-30 18:25:58,Switched to competitor,5.0,free,44,58023,1318.7045454545455,1,775,597.8299999999999,0,Medium
+71,LinkLogic,Marketing,small,Singapore,2024-09-16,True,,,9.0,starter,35,57529,1643.6857142857143,0,555,589.29,1,Medium
+72,Cloud AI,Education,medium,United States,2025-08-30,True,,,7.0,starter,46,82294,1789.0,0,207,841.3399999999999,0,High Engagement
+73,LinkPro,Telecommunications,medium,Singapore,2024-01-15,True,,,5.0,professional,37,47714,1289.5675675675675,0,800,491.94,1,Low Engagement
+74,GridOps,Telecommunications,large,India,2023-08-06,True,,,1.0,professional,44,85197,1936.2954545454545,0,962,869.57,1,High Engagement
+75,NovaTech,Media,small,Brazil,2024-09-02,False,2025-01-22 09:10:45,No longer needed,6.0,free,30,31046,1034.8666666666666,1,569,322.46,1,Low Engagement
+76,Wave Platform,Real Estate,small,United States,2023-03-07,True,,,7.0,starter,35,50749,1449.9714285714285,0,1114,521.49,0,Low Engagement
+77,Nexus AI,Legal,enterprise,Singapore,2025-05-17,True,,,7.0,starter,46,80165,1742.7173913043478,0,312,820.05,0,High Engagement
+78,Rush Group,Logistics,medium,Japan,2024-09-11,True,,,7.0,professional,41,64091,1563.1951219512196,0,560,657.31,1,Medium
+79,PeakStack,Media,large,United Kingdom,2025-01-17,False,2025-07-31 17:43:43,Company closed,7.0,professional,41,65565,1599.1463414634147,1,432,672.05,1,Medium
+80,JetOps,Healthcare,small,United States,2024-08-23,True,,,8.0,free,60,91163,1519.3833333333334,0,579,935.63,1,High Engagement
+81,WaveOps,Manufacturing,enterprise,France,2023-06-08,True,,,3.0,starter,43,57460,1336.2790697674418,0,1021,591.8,1,Medium
+82,Orbit Corp,Retail,medium,Brazil,2023-10-07,True,,,6.0,starter,44,57152,1298.909090909091,0,900,589.12,1,Medium
+83,LunaDigital,Manufacturing,small,United States,2024-03-05,True,,,6.0,professional,48,77483,1614.2291666666667,0,750,794.0300000000001,0,High Engagement
+84,ZealVentures,Telecommunications,small,United States,2024-03-10,True,,,6.0,professional,37,55341,1495.7027027027027,0,745,568.2099999999999,0,Medium
+85,Rift Ops,Real Estate,medium,Japan,2023-07-29,True,,,4.0,free,41,50414,1229.6097560975609,0,970,520.54,0,Low Engagement
+86,Flux Pro,Manufacturing,small,United States,2025-06-01,True,,,7.0,starter,50,55888,1117.76,0,297,578.88,1,Medium
+87,UltraVentures,Manufacturing,large,Singapore,2024-09-24,True,,,7.0,starter,40,48031,1200.775,0,547,496.30999999999995,1,Low Engagement
+88,FlowCorp,E-commerce,medium,Brazil,2025-03-08,False,2025-10-22 06:02:56,,3.0,professional,23,35317,1535.5217391304348,1,382,362.37,0,Low Engagement
+89,WavePro,Logistics,enterprise,United States,2025-02-16,True,,,9.0,professional,37,69640,1882.162162162162,0,402,711.1999999999999,0,High Engagement
+90,DriftHub,Real Estate,medium,Singapore,2023-03-11,True,,,7.0,free,42,78940,1879.5238095238096,0,1110,806.1999999999999,0,High Engagement
+91,LinkAI,Healthcare,small,Canada,2025-09-27,True,,,7.0,starter,32,43465,1358.28125,0,179,447.45,0,Low Engagement
+92,DriftVentures,Insurance,large,United States,2023-06-04,True,,,9.0,starter,34,50735,1492.2058823529412,0,1025,520.95,1,Low Engagement
+93,TrekTech,Finance,small,United Kingdom,2024-01-17,True,,,9.0,professional,46,67976,1477.7391304347825,0,798,698.16,1,High Engagement
+94,OnyxStack,Marketing,small,Japan,2023-12-08,False,2025-06-05 10:37:34,No longer needed,7.0,professional,41,70216,1712.5853658536585,1,838,718.56,1,High Engagement
+95,PeakNet,Finance,medium,France,2024-11-17,True,,,7.0,free,43,61768,1436.4651162790697,0,493,634.88,0,Medium
+96,PeakOps,Marketing,small,India,2023-05-21,False,2024-09-21 11:55:43,,6.0,starter,45,70279,1561.7555555555555,1,1039,720.79,1,High Engagement
+97,QuestWorks,Real Estate,small,Brazil,2023-06-19,True,,,7.0,starter,36,54826,1522.9444444444443,0,1010,562.66,1,Medium
+98,Vine HQ,E-commerce,medium,United Kingdom,2025-08-27,True,,,9.0,professional,41,67385,1643.5365853658536,0,210,690.2499999999999,1,High Engagement
+99,GlowDev,Finance,enterprise,United Kingdom,2024-07-21,True,,,7.0,professional,39,44262,1134.923076923077,0,612,458.22,1,Low Engagement
+100,SyncTech,Education,medium,Japan,2025-06-24,True,,,2.0,free,46,63909,1389.3260869565217,0,274,657.49,1,Medium
+101,PulseLogic,Marketing,small,United States,2023-10-21,True,,,9.0,starter,50,70000,1400.0,0,886,720.0,1,High Engagement
+102,Flow Labs,Education,small,United States,2023-05-05,False,2025-03-17 04:13:50,,7.0,starter,43,74088,1722.9767441860465,1,1055,758.08,0,High Engagement
+103,EdgeSystems,Consulting,medium,Japan,2023-01-02,True,,,7.0,professional,48,73945,1540.5208333333333,0,1178,758.6500000000001,1,High Engagement
+104,Hive Dynamics,Media,enterprise,Japan,2023-09-17,True,,,2.0,professional,40,59103,1477.575,0,920,607.03,1,Medium
+105,UnitOps,Insurance,medium,France,2023-06-29,True,,,7.0,free,45,84742,1883.1555555555556,0,1000,865.42,1,High Engagement
+106,OnyxSolutions,Healthcare,large,Canada,2023-11-14,True,,,7.0,starter,44,69313,1575.2954545454545,0,862,710.73,1,High Engagement
+107,QuarkAI,E-commerce,small,India,2024-01-12,True,,,7.0,starter,48,71666,1493.0416666666667,0,803,735.86,1,High Engagement
+108,VertexSolutions,Consulting,small,Japan,2025-04-22,False,2025-07-18 01:03:02,Company closed,2.0,professional,32,51427,1607.09375,1,337,527.0699999999999,1,Low Engagement
+109,TidalHQ,Manufacturing,small,France,2024-03-21,True,,,7.0,professional,31,51195,1651.4516129032259,0,734,524.35,0,Low Engagement
+110,EdgeOps,Marketing,medium,France,2024-03-24,False,2024-06-14 05:19:14,Missing features,7.0,free,50,78107,1562.14,1,731,801.0699999999999,1,High Engagement
+111,XenonLogic,Technology,medium,United States,2024-06-26,True,,,6.0,starter,39,57597,1476.8461538461538,0,637,591.57,1,Medium
+112,Hive Logic,Telecommunications,medium,United States,2025-07-27,True,,,4.0,starter,55,76041,1382.5636363636363,0,241,782.41,1,High Engagement
+113,CoreTech,Retail,small,Singapore,2024-12-29,True,,,7.0,professional,44,60740,1380.4545454545455,0,451,625.0,0,Medium
+114,Meta Digital,E-commerce,enterprise,Canada,2025-06-24,False,2025-09-22 01:23:57,Budget cuts,7.0,professional,45,58801,1306.6888888888889,1,274,606.01,0,Medium
+115,HiveCorp,Retail,medium,United States,2025-06-18,True,,,8.0,free,42,61086,1454.4285714285713,0,280,627.66,1,Medium
+116,BeamDev,Technology,enterprise,United States,2025-08-21,True,,,2.0,starter,43,47911,1114.2093023255813,0,216,496.30999999999995,1,Low Engagement
+117,Onyx Cloud,Real Estate,medium,United States,2024-10-01,True,,,7.0,starter,49,69349,1415.2857142857142,0,540,713.0899999999999,1,High Engagement
+118,Peak Hub,Real Estate,small,Singapore,2024-10-04,True,,,7.0,professional,49,64316,1312.5714285714287,0,537,662.76,1,Medium
+119,EchoPlatform,Logistics,medium,Germany,2023-07-28,True,,,9.0,professional,44,64092,1456.6363636363637,0,971,658.52,1,Medium
+120,UnitStudio,Finance,enterprise,India,2023-09-11,False,2023-11-19 07:21:03,Poor support experience,7.0,free,39,50694,1299.8461538461538,1,926,522.54,1,Low Engagement
+121,KeenPro,Insurance,small,Canada,2024-02-07,True,,,7.0,starter,41,52424,1278.6341463414635,0,777,540.64,1,Low Engagement
+122,Sync IO,Real Estate,enterprise,Singapore,2023-09-28,True,,,7.0,starter,33,38279,1159.969696969697,0,909,395.99,0,Low Engagement
+123,Jade Software,Marketing,medium,Germany,2024-09-30,True,,,10.0,professional,42,67601,1609.547619047619,0,541,692.81,0,High Engagement
+124,XenonWorks,Marketing,enterprise,United States,2024-12-31,True,,,7.0,professional,35,50969,1456.2571428571428,0,449,523.69,0,Low Engagement
+125,UltraGroup,Manufacturing,medium,France,2024-12-26,True,,,0.0,free,56,81705,1459.017857142857,0,454,839.4499999999999,1,High Engagement
+126,RiftSystems,Real Estate,small,France,2025-03-12,True,,,5.0,starter,47,58599,1246.787234042553,0,378,604.79,1,Medium
+127,Onyx Pro,Real Estate,enterprise,Australia,2024-03-27,True,,,8.0,starter,49,77955,1590.9183673469388,0,728,799.15,0,High Engagement
+128,GlowHub,Consulting,enterprise,France,2024-11-09,True,,,10.0,professional,52,73195,1407.5961538461538,0,501,752.75,0,High Engagement
+129,IrisWorks,Logistics,enterprise,France,2023-09-10,True,,,10.0,professional,45,52219,1160.4222222222222,0,927,540.19,1,Low Engagement
+130,ZealCloud,Legal,large,Canada,2024-08-10,True,,,10.0,free,50,80363,1607.26,0,592,823.63,1,High Engagement
+131,Sync Net,Healthcare,small,Canada,2024-07-29,True,,,8.0,starter,38,58611,1542.3947368421052,0,604,601.3100000000001,1,Medium
+132,PulseAI,Media,small,Singapore,2025-02-28,False,2025-10-29 17:39:27,No longer needed,9.0,starter,39,61648,1580.7179487179487,1,390,632.08,0,Medium
+133,Sync Works,Education,large,United States,2023-06-29,True,,,7.0,professional,51,84781,1662.3725490196077,0,1000,868.2099999999999,0,High Engagement
+134,Vine Cloud,Telecommunications,small,United States,2024-10-18,True,,,10.0,professional,52,89211,1715.5961538461538,0,523,912.9099999999999,0,High Engagement
+135,RushSoftware,Marketing,small,France,2024-08-04,True,,,8.0,free,43,62123,1444.7209302325582,0,598,638.4300000000001,0,Medium
+136,Ion IO,Marketing,small,United States,2025-01-10,True,,,6.0,starter,43,61066,1420.139534883721,0,439,627.86,1,Medium
+137,Tidal Solutions,Manufacturing,large,Japan,2023-08-15,True,,,4.0,starter,39,38040,975.3846153846154,0,953,396.0,1,Low Engagement
+138,ArcNet,Consulting,enterprise,Japan,2023-03-25,True,,,7.0,professional,38,44263,1164.8157894736842,0,1096,457.83,0,Low Engagement
+139,DataDynamics,E-commerce,medium,Japan,2025-01-04,True,,,7.0,professional,41,48175,1175.0,0,445,498.1499999999999,0,Low Engagement
+140,DriftDigital,Consulting,medium,United States,2025-04-16,False,2025-06-27 07:29:37,Integration issues,2.0,free,41,61242,1493.7073170731708,1,343,628.8199999999999,1,Medium
+141,IrisAI,Healthcare,medium,United States,2025-07-01,True,,,7.0,starter,51,84418,1655.2549019607843,0,267,864.5799999999999,1,High Engagement
+142,YieldTech,Logistics,enterprise,Japan,2023-05-11,True,,,0.0,starter,51,80766,1583.6470588235295,0,1049,828.06,1,High Engagement
+143,IrisCorp,Retail,small,United Kingdom,2024-11-07,True,,,7.0,professional,42,68491,1630.7380952380952,0,503,701.7099999999999,0,High Engagement
+144,Mist AI,Consulting,medium,Singapore,2023-08-11,True,,,7.0,professional,56,82589,1474.8035714285713,0,957,848.29,0,High Engagement
+145,Unit Ventures,Marketing,medium,Brazil,2024-06-17,True,,,2.0,free,40,65779,1644.475,0,646,673.79,1,Medium
+146,OnyxOps,Consulting,small,India,2023-11-04,True,,,7.0,starter,38,43433,1142.9736842105262,0,872,449.53,1,Low Engagement
+147,PulsePlatform,Legal,small,Canada,2023-09-06,True,,,2.0,starter,43,72261,1680.4883720930231,0,931,739.81,1,High Engagement
+148,XenonTech,Retail,small,United States,2025-02-18,True,,,7.0,professional,35,57804,1651.5428571428572,0,400,592.04,0,Medium
+149,EchoSoftware,Marketing,small,United States,2024-12-13,True,,,10.0,professional,41,51283,1250.8048780487804,0,467,529.23,1,Low Engagement
+150,IrisStack,Education,small,Japan,2023-11-24,True,,,7.0,free,43,53258,1238.5581395348838,0,852,549.78,1,Low Engagement
+151,Jade Ventures,Real Estate,large,Australia,2024-05-26,True,,,7.0,starter,35,41180,1176.5714285714287,0,668,425.8,0,Low Engagement
+152,QuarkHub,Legal,large,France,2024-07-13,True,,,7.0,starter,35,43768,1250.5142857142857,0,620,451.68,0,Low Engagement
+153,HiveAI,Healthcare,enterprise,Singapore,2023-06-04,False,2025-08-27 15:05:23,Not enough users,4.0,professional,47,64136,1364.595744680851,1,1025,660.16,1,Medium
+154,Iris Dynamics,Manufacturing,small,United States,2024-12-15,True,,,7.0,professional,53,79802,1505.698113207547,0,465,819.22,1,High Engagement
+155,GridSystems,E-commerce,small,Brazil,2025-09-09,True,,,10.0,free,37,52929,1430.5135135135135,0,197,544.0899999999999,0,Low Engagement
+156,TidalOps,Healthcare,large,Singapore,2024-10-14,False,2025-01-18 13:24:38,Switched to competitor,2.0,starter,38,53170,1399.2105263157894,1,527,546.9,1,Low Engagement
+157,KeenSystems,Telecommunications,small,United Kingdom,2024-12-01,True,,,7.0,starter,45,59746,1327.6888888888889,0,479,615.4599999999999,1,Medium
+158,Nova Ventures,Finance,enterprise,France,2025-05-04,True,,,7.0,professional,36,49655,1379.3055555555557,0,325,510.95,1,Low Engagement
+159,Vine Studio,Technology,small,Australia,2024-02-11,True,,,8.0,professional,53,82380,1554.3396226415093,0,773,845.0,1,High Engagement
+160,FluxPlatform,Manufacturing,medium,United States,2023-09-10,True,,,4.0,free,59,63891,1082.8983050847457,0,927,662.51,1,Medium
+161,VineLogic,Healthcare,small,United States,2024-03-17,True,,,7.0,starter,36,51068,1418.5555555555557,0,738,525.0799999999999,1,Low Engagement
+162,FlowStudio,Real Estate,medium,India,2024-07-26,True,,,7.0,starter,51,73918,1449.3725490196077,0,607,759.5799999999999,1,High Engagement
+163,Rush Cloud,Education,medium,United States,2024-01-05,True,,,8.0,professional,47,74043,1575.3829787234042,0,810,759.2299999999999,1,High Engagement
+164,Acme Logic,Marketing,enterprise,Brazil,2025-05-30,True,,,6.0,professional,38,68496,1802.5263157894738,0,299,700.16,0,High Engagement
+165,Zen Works,Education,large,France,2025-04-16,True,,,10.0,free,39,62808,1610.4615384615386,0,343,643.68,0,Medium
+166,Zeal Dynamics,Technology,large,Canada,2025-03-25,True,,,7.0,starter,39,56630,1452.051282051282,0,365,581.9,0,Medium
+167,Quest Digital,Legal,medium,Australia,2025-08-03,True,,,7.0,starter,43,60003,1395.4186046511627,0,234,617.23,1,Medium
+168,XenonNet,Media,medium,Singapore,2024-09-19,False,2025-06-26 12:07:35,,7.0,professional,33,42973,1302.2121212121212,1,552,442.93,1,Low Engagement
+169,Quark Platform,Media,large,Japan,2025-03-01,True,,,7.0,professional,51,80328,1575.0588235294117,0,389,823.68,0,High Engagement
+170,WaveLabs,Education,medium,United States,2025-03-14,True,,,7.0,free,33,54676,1656.8484848484848,0,376,559.96,0,Low Engagement
+171,UnitNet,Healthcare,small,United States,2023-06-18,True,,,7.0,starter,38,51964,1367.4736842105262,0,1011,534.84,0,Low Engagement
+172,JadeSolutions,Manufacturing,medium,United Kingdom,2025-01-25,True,,,8.0,starter,50,84052,1681.04,0,424,860.5199999999999,1,High Engagement
+173,Rush Hub,Legal,enterprise,United States,2024-04-13,False,2025-10-15 22:46:50,Not enough users,4.0,professional,39,55714,1428.5641025641025,1,711,572.74,1,Medium
+174,NexusLogic,Marketing,small,Canada,2024-08-27,False,2025-01-08 00:58:02,Company closed,1.0,professional,37,56831,1535.972972972973,1,575,583.1099999999999,1,Medium
+175,Yield Corp,Real Estate,small,Brazil,2024-05-16,True,,,9.0,free,42,71323,1698.1666666666667,0,678,730.03,1,High Engagement
+176,MetaLogic,Media,large,Canada,2023-03-26,True,,,7.0,starter,30,49275,1642.5,0,1095,504.75,0,Low Engagement
+177,Iris Cloud,Finance,enterprise,Canada,2023-04-27,True,,,10.0,starter,36,38521,1070.0277777777778,0,1063,399.60999999999996,0,Low Engagement
+178,WarpPro,E-commerce,medium,United States,2023-12-23,True,,,9.0,professional,56,71746,1281.1785714285713,0,823,739.8599999999999,0,High Engagement
+179,Vine Ventures,Legal,small,France,2025-04-04,False,2025-07-11 02:55:07,Outgrew the platform,3.0,professional,48,57932,1206.9166666666667,1,355,598.52,0,Medium
+180,Rush Dev,Telecommunications,large,United States,2023-05-10,True,,,4.0,free,39,76507,1961.7179487179487,0,1050,780.67,1,High Engagement
+181,PulseHub,Manufacturing,medium,United States,2025-03-24,True,,,7.0,starter,54,70174,1299.5185185185185,0,366,723.3399999999999,1,High Engagement
+182,SageStudio,Consulting,small,Brazil,2024-12-15,True,,,8.0,starter,37,62161,1680.027027027027,0,465,636.41,1,Medium
+183,BeamSoftware,Marketing,enterprise,Germany,2025-07-04,True,,,3.0,professional,48,63135,1315.3125,0,264,650.5500000000001,0,Medium
+184,BoltSystems,Finance,medium,Canada,2023-11-06,False,2025-10-16 20:54:57,Poor support experience,2.0,professional,37,57123,1543.8648648648648,1,870,586.0299999999999,0,Medium
+185,XenonOps,Finance,small,Australia,2024-12-21,False,2025-04-12 21:13:46,Not enough users,4.0,free,40,42842,1071.05,1,459,444.41999999999996,1,Low Engagement
+186,AcmeLabs,Retail,small,Australia,2023-04-15,False,2024-12-05 23:41:34,Poor support experience,6.0,starter,38,48587,1278.6052631578948,1,1075,501.06999999999994,1,Low Engagement
+187,Hive Ventures,Technology,medium,Singapore,2024-09-22,True,,,7.0,starter,36,42532,1181.4444444444443,0,549,439.71999999999997,0,Low Engagement
+188,GridDigital,Real Estate,large,Australia,2023-09-12,True,,,7.0,professional,40,52906,1322.65,0,925,545.06,1,Low Engagement
+189,Quest Cloud,E-commerce,medium,Brazil,2025-03-23,True,,,3.0,professional,35,59026,1686.4571428571428,0,367,604.26,1,Medium
+190,Acme Studio,Telecommunications,small,United States,2025-09-04,True,,,8.0,free,44,74283,1688.25,0,202,760.43,1,High Engagement
+191,Data Logic,Media,small,Singapore,2024-07-03,True,,,3.0,starter,46,75332,1637.6521739130435,0,630,771.7199999999999,1,High Engagement
+192,GlowSoftware,Finance,medium,India,2024-03-23,True,,,7.0,starter,36,49727,1381.3055555555557,0,732,511.66999999999996,1,Low Engagement
+193,PulseTech,Healthcare,medium,Brazil,2024-12-25,False,2025-01-28 09:47:43,No longer needed,2.0,professional,36,59493,1652.5833333333333,1,455,609.3299999999999,1,Medium
+194,Zeal Analytics,Legal,small,United States,2024-08-13,True,,,7.0,professional,35,56573,1616.3714285714286,0,589,579.73,1,Medium
+195,Kite Analytics,Insurance,small,Brazil,2025-06-02,False,2025-07-10 22:17:22,Not enough users,8.0,free,39,63056,1616.820512820513,1,296,646.1600000000001,0,Medium
+196,CloudDynamics,Legal,large,Singapore,2023-03-21,True,,,8.0,starter,39,40143,1029.3076923076924,0,1100,417.03,0,Low Engagement
+197,LunaPlatform,Technology,medium,United States,2023-01-09,True,,,9.0,starter,36,45479,1263.3055555555557,0,1171,469.19,1,Low Engagement
+198,DriftStudio,Consulting,enterprise,United Kingdom,2023-01-25,True,,,9.0,professional,39,61869,1586.3846153846155,0,1155,634.2900000000001,0,Medium
+199,VertexLabs,Manufacturing,enterprise,France,2025-09-11,False,2025-10-14 10:56:18,,0.0,professional,38,65378,1720.4736842105262,1,195,668.9800000000001,1,Medium
+200,XenonHQ,Healthcare,medium,United States,2024-03-21,True,,,6.0,free,40,63904,1597.6,0,734,655.04,0,Medium
+201,ZenNet,Marketing,small,Canada,2023-04-19,False,2025-05-11 23:47:38,Company closed,3.0,starter,48,64976,1353.6666666666667,1,1071,668.96,1,Medium
+202,CoreCloud,Retail,small,United States,2025-05-05,True,,,8.0,starter,39,51955,1332.179487179487,0,324,535.15,0,Low Engagement
+203,Tidal Analytics,Retail,small,United States,2025-04-03,True,,,2.0,professional,39,58596,1502.4615384615386,0,356,601.5600000000001,1,Medium
+204,IonSoftware,Marketing,large,Singapore,2023-03-08,False,2025-02-23 20:19:04,,8.0,professional,42,78344,1865.3333333333333,1,1113,800.2399999999999,0,High Engagement
+205,HubAI,Technology,small,Brazil,2023-06-26,True,,,7.0,free,43,56121,1305.139534883721,0,1003,578.4100000000001,0,Medium
+206,RushHQ,Technology,medium,Brazil,2023-03-31,True,,,5.0,starter,65,108005,1661.6153846153845,0,1090,1106.05,1,High Engagement
+207,OnyxDynamics,Manufacturing,enterprise,France,2024-02-02,True,,,8.0,starter,34,47417,1394.6176470588234,0,782,487.77,1,Low Engagement
+208,Echo Dev,Marketing,enterprise,Brazil,2025-03-21,True,,,10.0,professional,37,52551,1420.2972972972973,0,369,540.31,0,Low Engagement
+209,KeenLogic,Retail,enterprise,United States,2023-01-29,True,,,8.0,professional,52,79480,1528.4615384615386,0,1151,815.6,1,High Engagement
+210,FluxDynamics,Consulting,small,United States,2024-09-20,True,,,8.0,free,28,48576,1734.857142857143,0,551,496.96,1,Low Engagement
+211,Trek Digital,Insurance,small,Japan,2023-12-11,True,,,4.0,starter,46,80097,1741.2391304347825,0,835,819.37,1,High Engagement
+212,OnyxIO,Finance,large,Japan,2024-01-23,True,,,7.0,starter,48,85200,1775.0,0,792,871.2,1,High Engagement
+213,Sage Ventures,Manufacturing,enterprise,Brazil,2024-08-02,False,2025-09-21 09:33:35,No longer needed,0.0,professional,47,61850,1315.9574468085107,1,600,637.2999999999998,0,Medium
+214,UltraSolutions,Healthcare,enterprise,France,2023-09-13,True,,,9.0,professional,32,39629,1238.40625,0,924,409.09000000000003,0,Low Engagement
+215,ArcSolutions,Consulting,medium,India,2024-12-04,True,,,9.0,free,37,60228,1627.7837837837837,0,476,617.0799999999999,1,Medium
+216,SyncLabs,Healthcare,small,India,2024-09-20,True,,,7.0,starter,44,65687,1492.8863636363637,0,551,674.47,1,Medium
+217,PeakSolutions,Manufacturing,small,United States,2025-01-17,True,,,7.0,starter,42,70136,1669.904761904762,0,432,718.16,1,High Engagement
+218,Keen Dynamics,Retail,medium,United States,2023-04-10,False,2024-01-30 09:05:08,,0.0,professional,26,41495,1595.9615384615386,1,1080,425.34999999999997,1,Low Engagement
+219,TidalLogic,Telecommunications,large,Germany,2024-04-01,False,2025-04-07 13:21:20,Not enough users,7.0,professional,46,72725,1580.9782608695652,1,723,745.6499999999999,0,High Engagement
+220,GridTech,Insurance,medium,Australia,2024-03-04,True,,,7.0,free,37,47178,1275.081081081081,0,751,486.58,1,Low Engagement
+221,KeenPlatform,Healthcare,medium,France,2024-09-27,False,2025-10-30 15:41:46,,9.0,starter,44,75649,1719.2954545454545,1,544,774.0899999999999,1,High Engagement
+222,Beam Tech,Logistics,medium,United Kingdom,2025-07-25,True,,,8.0,starter,38,60294,1586.6842105263158,0,243,618.14,1,Medium
+223,RushDev,Retail,small,France,2024-08-03,True,,,7.0,professional,50,56233,1124.66,0,599,582.33,1,Medium
+224,GridVentures,Insurance,small,Japan,2023-02-08,False,2024-11-24 23:57:29,No longer needed,7.0,professional,39,57318,1469.6923076923076,1,1141,588.78,0,Medium
+225,CloudLogic,Marketing,large,United Kingdom,2025-04-17,True,,,9.0,free,36,53807,1494.638888888889,0,342,552.4699999999999,1,Low Engagement
+226,OrbitDigital,Legal,medium,India,2025-07-24,True,,,7.0,starter,54,71286,1320.111111111111,0,244,734.4599999999999,0,High Engagement
+227,DataDev,Healthcare,small,France,2023-07-17,True,,,2.0,starter,24,37410,1558.75,0,982,383.7,0,Low Engagement
+228,DriftAI,Legal,small,Germany,2023-09-05,True,,,4.0,professional,50,63289,1265.78,0,932,652.89,0,Medium
+229,LinkDynamics,Finance,enterprise,Germany,2025-05-24,True,,,7.0,professional,30,44065,1468.8333333333333,0,305,452.65,1,Low Engagement
+230,PeakPlatform,Education,large,Australia,2023-05-16,True,,,7.0,free,50,76427,1528.54,0,1044,784.27,0,High Engagement
+231,OrbitAnalytics,Education,large,France,2023-08-12,True,,,7.0,starter,39,44913,1151.6153846153845,0,956,464.72999999999996,1,Low Engagement
+232,Quest Studio,Media,large,Brazil,2023-10-11,True,,,7.0,starter,29,33357,1150.2413793103449,0,896,345.17,0,Low Engagement
+233,Hive Hub,E-commerce,small,Brazil,2023-10-30,True,,,7.0,professional,42,66739,1589.0238095238096,0,877,684.1899999999999,1,Medium
+234,LinkNet,Retail,small,India,2024-11-18,True,,,4.0,professional,47,78876,1678.212765957447,0,492,807.5599999999998,0,High Engagement
+235,SyncSystems,Legal,small,France,2023-08-16,True,,,7.0,free,36,51745,1437.361111111111,0,952,531.8499999999999,0,Low Engagement
+236,ArcWorks,Real Estate,small,Canada,2024-09-27,False,2025-10-07 10:03:06,Missing features,7.0,starter,30,42290,1409.6666666666667,1,544,434.90000000000003,1,Low Engagement
+237,HiveCloud,Retail,enterprise,United States,2025-06-02,True,,,7.0,starter,44,69959,1589.9772727272727,0,296,717.19,0,High Engagement
+238,VertexStack,Marketing,large,United States,2023-06-12,True,,,7.0,professional,50,76842,1536.84,0,1017,788.42,1,High Engagement
+239,IonGroup,Manufacturing,medium,Australia,2025-07-02,True,,,7.0,professional,43,61690,1434.6511627906978,0,266,634.1,1,Medium
+240,Unit Platform,E-commerce,large,India,2025-04-23,False,2025-07-18 11:21:20,Not enough users,7.0,free,51,59425,1165.1960784313726,1,336,614.65,1,Medium
+241,BeamOps,Marketing,medium,India,2023-08-18,True,,,9.0,starter,39,64333,1649.5641025641025,0,950,658.9300000000001,1,Medium
+242,HubStudio,Insurance,small,Australia,2024-11-08,False,2025-10-28 17:12:12,Too expensive,0.0,starter,55,60510,1100.1818181818182,1,502,627.1,0,Medium
+243,YieldSystems,Consulting,large,United States,2023-10-04,True,,,7.0,professional,36,64360,1787.7777777777778,0,903,658.0,0,Medium
+244,Grid IO,E-commerce,medium,United Kingdom,2023-10-30,False,2025-01-27 18:02:49,Not enough users,7.0,professional,38,59711,1571.342105263158,1,877,612.31,1,Medium
+245,Quest Tech,Telecommunications,small,Brazil,2025-01-10,False,2025-05-19 09:05:14,,10.0,free,48,66384,1383.0,1,439,683.0400000000001,0,Medium
+246,Luna AI,Retail,small,India,2025-06-30,False,2025-10-20 17:18:03,No longer needed,7.0,starter,51,62777,1230.921568627451,1,268,648.17,1,Medium
+247,VertexStudio,Real Estate,small,France,2024-04-12,True,,,9.0,starter,38,48003,1263.2368421052631,0,712,495.22999999999996,1,Low Engagement
+248,Sage Pro,Technology,enterprise,United States,2023-07-05,True,,,7.0,professional,36,54042,1501.1666666666667,0,994,554.8199999999999,1,Low Engagement
+249,RiftPro,Finance,medium,Canada,2025-06-08,True,,,7.0,professional,30,40144,1338.1333333333334,0,290,413.44,0,Low Engagement
+250,SageNet,Manufacturing,large,France,2025-04-26,True,,,7.0,free,44,57389,1304.2954545454545,0,333,591.49,1,Medium
+251,AcmeStack,Media,enterprise,Canada,2023-12-05,True,,,5.0,starter,37,53762,1453.027027027027,0,841,552.42,0,Low Engagement
+252,Core Ventures,Consulting,small,Canada,2024-02-27,False,2025-05-28 11:56:36,Too expensive,7.0,starter,38,50948,1340.7368421052631,1,757,524.68,1,Low Engagement
+253,Quest HQ,Marketing,small,United States,2025-01-03,True,,,7.0,professional,31,46095,1486.9354838709678,0,446,473.34999999999997,1,Low Engagement
+254,GridHub,Technology,small,India,2023-04-19,False,2024-01-29 00:09:20,Not enough users,5.0,professional,40,47938,1198.45,1,1071,495.38,0,Low Engagement
+255,GridAnalytics,E-commerce,small,Australia,2024-02-29,False,2025-08-03 20:27:28,,6.0,free,42,52694,1254.6190476190477,1,755,543.7399999999999,1,Low Engagement
+256,DriftOps,Media,small,Canada,2024-05-09,True,,,7.0,starter,43,51278,1192.5116279069769,0,685,529.98,0,Low Engagement
+257,Ion Systems,Manufacturing,large,Brazil,2025-02-19,True,,,6.0,starter,55,75000,1363.6363636363637,0,399,772.0,0,High Engagement
+258,Mist Net,Telecommunications,large,Japan,2023-07-25,True,,,7.0,professional,45,59361,1319.1333333333334,0,974,611.61,0,Medium
+259,RiftDigital,Logistics,small,Japan,2024-08-19,True,,,7.0,professional,50,64400,1288.0,0,583,663.9999999999999,1,Medium
+260,IrisCloud,Manufacturing,enterprise,United States,2025-02-07,True,,,7.0,free,52,82873,1593.7115384615386,0,411,849.53,1,High Engagement
+261,JetAI,Education,small,Japan,2025-01-30,True,,,7.0,starter,38,50591,1331.342105263158,0,419,521.11,1,Low Engagement
+262,Yield Logic,Manufacturing,enterprise,Singapore,2025-03-10,True,,,5.0,starter,38,53007,1394.921052631579,0,380,545.2700000000001,0,Low Engagement
+263,WarpVentures,Real Estate,small,France,2023-06-27,True,,,2.0,professional,40,53104,1327.6,0,1002,547.04,1,Low Engagement
+264,Link Analytics,Technology,small,Canada,2025-08-12,True,,,7.0,professional,38,60119,1582.078947368421,0,225,616.39,0,Medium
+265,FluxVentures,Healthcare,enterprise,France,2023-06-13,True,,,3.0,free,42,55186,1313.952380952381,0,1016,568.66,1,Medium
+266,NovaOps,Marketing,small,United Kingdom,2023-12-21,True,,,7.0,starter,37,62051,1677.054054054054,0,825,635.31,1,Medium
+267,CloudOps,Manufacturing,enterprise,United States,2024-01-19,True,,,7.0,starter,28,33041,1180.0357142857142,0,796,341.60999999999996,0,Low Engagement
+268,PeakSoftware,Healthcare,small,United States,2025-03-03,True,,,7.0,professional,37,53698,1451.2972972972973,0,387,551.78,1,Low Engagement
+269,NovaDynamics,Telecommunications,large,Australia,2025-01-04,True,,,2.0,professional,41,66657,1625.780487804878,0,445,682.97,1,Medium
+270,JadeTech,E-commerce,small,Australia,2023-05-02,True,,,7.0,free,34,48983,1440.6764705882354,0,1058,503.43,1,Low Engagement
+271,SageTech,Media,small,Germany,2025-04-21,True,,,8.0,starter,44,53015,1204.8863636363637,0,338,547.75,0,Low Engagement
+272,JetCloud,Telecommunications,enterprise,France,2023-01-06,True,,,8.0,starter,51,70052,1373.5686274509803,0,1174,720.92,0,High Engagement
+273,TidalSoftware,Telecommunications,large,India,2023-08-15,True,,,3.0,professional,28,43432,1551.142857142857,0,953,445.52,0,Low Engagement
+274,WarpDynamics,Media,small,Germany,2023-12-05,True,,,7.0,professional,43,57010,1325.8139534883721,0,841,587.3,1,Medium
+275,GridCloud,Telecommunications,small,India,2024-08-03,True,,,7.0,free,35,62981,1799.4571428571428,0,599,643.8100000000001,1,Medium
+276,UltraPlatform,Legal,large,Singapore,2024-04-18,True,,,7.0,starter,44,71997,1636.2954545454545,0,706,737.57,1,High Engagement
+277,Mist Tech,Retail,small,United States,2025-07-02,False,2025-09-19 05:48:40,,4.0,starter,48,77124,1606.75,1,266,790.44,1,High Engagement
+278,Cloud Dynamics,Education,medium,Japan,2024-08-26,True,,,7.0,professional,41,60144,1466.9268292682927,0,576,617.8399999999999,1,Medium
+279,ZenStudio,Logistics,small,Brazil,2025-08-29,True,,,7.0,professional,45,84414,1875.8666666666666,0,208,862.14,1,High Engagement
+280,VinePro,Marketing,small,United Kingdom,2023-07-31,True,,,7.0,free,52,82547,1587.4423076923076,0,968,846.2699999999999,0,High Engagement
+281,EchoHQ,Technology,large,India,2023-09-27,True,,,7.0,starter,51,67836,1330.1176470588234,0,910,698.7599999999999,0,High Engagement
+282,XenonVentures,Retail,small,Japan,2025-06-07,True,,,7.0,starter,35,56911,1626.0285714285715,0,291,583.11,0,Medium
+283,GlowDigital,E-commerce,small,Japan,2025-04-16,False,2025-06-29 17:29:30,Budget cuts,7.0,professional,41,65348,1593.8536585365853,1,343,669.88,1,Medium
+284,EchoOps,E-commerce,medium,United States,2023-06-14,False,2025-09-17 08:42:34,Too expensive,7.0,professional,43,60968,1417.860465116279,1,1015,626.88,0,Medium
+285,Luna Dev,Manufacturing,medium,Brazil,2023-08-10,True,,,7.0,free,41,68410,1668.5365853658536,0,958,700.5,1,High Engagement
+286,KitePlatform,Real Estate,small,Brazil,2024-12-03,True,,,8.0,starter,40,66371,1659.275,0,477,679.71,0,Medium
+287,Bolt Software,Media,enterprise,Japan,2024-09-21,True,,,7.0,starter,40,62180,1554.5,0,550,637.8,1,Medium
+288,FlowIO,Telecommunications,medium,Japan,2024-01-15,True,,,7.0,professional,47,62924,1338.8085106382978,0,800,648.04,1,Medium
+289,OrbitIO,Manufacturing,small,Brazil,2023-05-18,True,,,7.0,professional,35,59543,1701.2285714285715,0,1042,609.43,0,Medium
+290,SyncGroup,Manufacturing,small,United Kingdom,2024-01-20,True,,,7.0,free,43,59767,1389.9302325581396,0,795,614.87,1,Medium
+291,Beam Stack,Real Estate,small,Germany,2024-02-11,True,,,9.0,starter,42,66802,1590.5238095238096,0,773,684.8199999999998,1,Medium
+292,LunaStudio,Consulting,small,Germany,2024-11-06,False,2025-03-05 05:37:25,Not enough users,7.0,starter,59,78488,1330.3050847457628,1,504,808.48,0,High Engagement
+293,GridSoftware,Insurance,small,Japan,2023-01-06,True,,,7.0,professional,55,75371,1370.3818181818183,0,1174,775.71,0,High Engagement
+294,UnitLogic,Manufacturing,medium,Singapore,2024-03-25,False,2025-09-16 05:12:33,,1.0,professional,34,48771,1434.4411764705883,1,730,501.31,0,Low Engagement
+295,NexusSolutions,Marketing,small,Singapore,2024-02-09,True,,,0.0,free,45,67137,1491.9333333333334,0,775,689.37,1,High Engagement
+296,WaveStudio,Education,small,Brazil,2024-06-02,False,2024-08-27 05:22:20,Outgrew the platform,9.0,starter,49,54225,1106.6326530612246,1,661,561.85,0,Medium
+297,Core Logic,Real Estate,medium,United Kingdom,2025-06-01,False,2025-07-23 13:50:58,Poor support experience,4.0,starter,38,47827,1258.6052631578948,1,297,493.46999999999997,0,Low Engagement
+298,Ultra Corp,Marketing,medium,Japan,2025-02-05,True,,,10.0,professional,45,64641,1436.4666666666667,0,413,664.41,1,Medium
+299,Keen Analytics,Finance,large,Singapore,2023-07-31,True,,,7.0,professional,42,60078,1430.4285714285713,0,968,617.5799999999999,1,Medium
+300,Flow Ops,Logistics,medium,Brazil,2023-11-19,True,,,7.0,free,42,44508,1059.7142857142858,0,857,461.88,1,Low Engagement
+301,FluxSolutions,Telecommunications,medium,Germany,2024-05-04,True,,,6.0,starter,37,43206,1167.7297297297298,0,690,446.86,0,Low Engagement
+302,DriftSystems,Consulting,small,France,2024-09-19,True,,,6.0,starter,49,69448,1417.3061224489795,0,552,714.08,1,High Engagement
+303,EchoGroup,Finance,medium,Australia,2023-07-04,True,,,7.0,professional,51,81592,1599.8431372549019,0,995,836.3199999999999,1,High Engagement
+304,Pulse Dynamics,Manufacturing,enterprise,Australia,2023-06-30,True,,,10.0,professional,43,68023,1581.9302325581396,0,999,697.4300000000001,1,High Engagement
+305,Keen AI,Manufacturing,small,France,2023-12-09,True,,,8.0,free,43,62221,1447.0,0,837,639.41,0,Medium
+306,MetaVentures,Logistics,medium,United States,2024-04-02,True,,,6.0,starter,41,56750,1384.1463414634147,0,722,583.9,0,Medium
+307,KiteStack,Marketing,medium,Singapore,2023-08-22,True,,,7.0,starter,34,59548,1751.4117647058824,0,946,609.08,0,Medium
+308,MistStack,Telecommunications,medium,India,2023-01-24,False,2024-02-22 11:32:08,,5.0,professional,32,44837,1401.15625,1,1156,461.16999999999996,1,Low Engagement
+309,NovaSolutions,Healthcare,small,Canada,2024-09-24,False,2025-07-05 07:28:58,Budget cuts,1.0,professional,46,61255,1331.6304347826087,1,547,630.9499999999999,1,Medium
+310,Hive Solutions,Technology,small,Singapore,2024-07-15,True,,,7.0,free,48,75079,1564.1458333333333,0,618,769.99,0,High Engagement
+311,LinkGroup,Legal,large,Brazil,2023-08-21,True,,,7.0,starter,39,68881,1766.179487179487,0,947,704.41,1,High Engagement
+312,SageIO,Consulting,small,United States,2023-07-13,True,,,7.0,starter,38,52205,1373.8157894736842,0,986,537.25,1,Low Engagement
+313,TrekPro,Retail,medium,United Kingdom,2024-12-02,True,,,7.0,professional,31,46420,1497.4193548387098,0,478,476.5999999999999,0,Low Engagement
+314,ArcSoftware,Finance,small,Germany,2023-11-25,False,2024-02-01 13:12:31,Outgrew the platform,10.0,professional,36,49421,1372.8055555555557,1,851,508.6099999999999,1,Low Engagement
+315,RushDigital,Legal,small,United Kingdom,2025-03-29,True,,,8.0,free,37,34312,927.3513513513514,0,361,357.92,0,Low Engagement
+316,VertexTech,Finance,small,Germany,2023-09-14,True,,,7.0,starter,50,88293,1765.86,0,923,902.93,1,High Engagement
+317,Zeal HQ,E-commerce,large,United States,2024-11-28,True,,,7.0,starter,46,54226,1178.8260869565217,0,482,560.66,0,Low Engagement
+318,Jade Dev,Healthcare,small,Canada,2023-08-30,True,,,4.0,professional,43,66202,1539.5813953488373,0,938,679.2199999999999,0,Medium
+319,LinkSystems,E-commerce,small,United States,2023-04-02,True,,,8.0,professional,58,76053,1311.2586206896551,0,1088,783.73,0,High Engagement
+320,Wave Stack,Finance,large,Japan,2025-02-13,True,,,7.0,free,47,62065,1320.531914893617,0,405,639.4499999999999,0,Medium
+321,BoltNet,Legal,small,Germany,2023-07-14,True,,,6.0,starter,34,61334,1803.9411764705883,0,985,626.94,1,Medium
+322,RushGroup,Media,small,United States,2023-01-01,True,,,9.0,starter,44,63640,1446.3636363636363,0,1179,654.0,1,Medium
+323,NexusStudio,E-commerce,small,France,2024-05-24,True,,,6.0,professional,33,46265,1401.969696969697,0,670,475.84999999999997,1,Low Engagement
+324,Hive Ops,Healthcare,small,United States,2024-10-19,True,,,7.0,professional,26,32685,1257.1153846153845,0,522,337.24999999999994,0,Low Engagement
+325,Trek Tech,Technology,small,Singapore,2025-01-31,True,,,7.0,free,49,62303,1271.4897959183672,0,418,642.6300000000001,0,Medium
+326,NexusAnalytics,Legal,small,Germany,2023-07-14,False,2024-09-02 10:33:28,Integration issues,7.0,starter,40,57829,1445.725,1,985,594.29,1,Medium
+327,JadePro,Legal,small,Singapore,2023-06-20,True,,,7.0,starter,44,76246,1732.8636363636363,0,1009,780.06,0,High Engagement
+328,IrisGroup,Marketing,small,Japan,2024-07-30,True,,,8.0,professional,34,49154,1445.7058823529412,0,603,505.14,1,Low Engagement
+329,ZenLabs,Education,medium,United States,2023-08-08,True,,,9.0,professional,39,57357,1470.6923076923076,0,960,589.1700000000001,1,Medium
+330,JadeDev,Telecommunications,medium,United States,2024-08-19,True,,,6.0,free,39,47113,1208.025641025641,0,583,486.73,1,Low Engagement
+331,UnitWorks,Finance,medium,France,2025-04-07,True,,,2.0,starter,47,70732,1504.936170212766,0,352,726.1199999999999,1,High Engagement
+332,WaveCorp,Retail,small,United Kingdom,2024-06-20,False,2025-09-12 09:01:10,Integration issues,3.0,starter,42,65302,1554.8095238095239,1,643,669.8199999999998,0,Medium
+333,ZenHQ,Real Estate,medium,United States,2024-05-02,True,,,7.0,professional,45,55686,1237.4666666666667,0,692,574.86,0,Medium
+334,ZenDev,Legal,small,United States,2024-09-22,True,,,5.0,professional,56,81353,1452.732142857143,0,549,835.9300000000001,0,High Engagement
+335,ZealCorp,Telecommunications,medium,United States,2024-08-31,True,,,7.0,free,51,64867,1271.9019607843138,0,571,669.0699999999999,1,Medium
+336,WaveGroup,Insurance,medium,Brazil,2023-06-09,True,,,7.0,starter,37,48648,1314.8108108108108,0,1020,501.28,1,Low Engagement
+337,Nexus Digital,Retail,enterprise,Germany,2023-12-06,True,,,5.0,starter,41,55672,1357.8536585365853,0,840,573.12,1,Medium
+338,JadeIO,Finance,large,France,2023-06-24,False,2024-05-30 18:29:28,,7.0,professional,45,86031,1911.8,1,1005,878.31,1,High Engagement
+339,DataHQ,Technology,small,Australia,2023-01-20,True,,,7.0,professional,40,57076,1426.9,0,1160,586.76,1,Medium
+340,OrbitLogic,Legal,small,India,2024-07-28,True,,,5.0,free,57,73136,1283.0877192982457,0,605,754.16,1,High Engagement
+341,VertexIO,Finance,small,India,2023-03-05,True,,,7.0,starter,53,69207,1305.7924528301887,0,1116,713.2700000000001,0,High Engagement
+342,Vertex Logic,Logistics,small,United States,2024-08-09,False,2025-05-08 15:14:12,Integration issues,3.0,starter,32,43879,1371.21875,1,593,451.59000000000003,0,Low Engagement
+343,PeakDigital,Logistics,enterprise,United Kingdom,2024-03-16,True,,,7.0,professional,44,72208,1641.090909090909,0,739,739.6800000000001,1,High Engagement
+344,PeakVentures,Marketing,small,Japan,2025-02-22,True,,,7.0,professional,39,63636,1631.6923076923076,0,396,651.9599999999999,0,Medium
+345,Zeal Software,Healthcare,small,United States,2023-08-25,True,,,1.0,free,42,58267,1387.3095238095239,0,943,599.4699999999999,1,Medium
+346,SageHub,Media,enterprise,Brazil,2023-05-21,False,2024-06-05 12:04:16,Too expensive,10.0,starter,42,83577,1989.9285714285713,1,1039,852.5699999999999,1,High Engagement
+347,ArcPlatform,E-commerce,enterprise,United Kingdom,2023-11-29,True,,,7.0,starter,43,63267,1471.3255813953488,0,847,649.87,1,Medium
+348,Vine Logic,Legal,small,Australia,2024-04-07,True,,,7.0,professional,40,53396,1334.9,0,717,549.9599999999999,1,Low Engagement
+349,HiveDynamics,Legal,small,Japan,2024-02-12,True,,,7.0,professional,41,69941,1705.878048780488,0,772,715.81,0,High Engagement
+350,DriftSolutions,Real Estate,small,France,2023-04-26,False,2025-09-20 19:32:00,No longer needed,2.0,free,47,69906,1487.3617021276596,1,1064,717.8599999999999,1,High Engagement
+351,LunaHQ,Legal,small,Canada,2023-05-07,False,2025-05-04 02:47:14,,3.0,starter,26,35685,1372.5,1,1053,367.24999999999994,1,Low Engagement
+352,UnitDev,Finance,medium,Japan,2025-06-02,False,2025-07-30 01:55:09,No longer needed,7.0,starter,30,40079,1335.9666666666667,1,296,412.79,1,Low Engagement
+353,ArcCloud,Insurance,medium,Germany,2025-02-22,True,,,9.0,professional,46,78433,1705.0652173913043,0,396,802.73,0,High Engagement
+354,Link Ops,Consulting,medium,Australia,2024-07-24,True,,,5.0,professional,46,64535,1402.9347826086957,0,609,663.7499999999999,0,Medium
+355,Cloud Ops,Real Estate,enterprise,Brazil,2023-06-15,True,,,7.0,free,42,61035,1453.2142857142858,0,1014,627.15,0,Medium
+356,DriftPro,Telecommunications,small,United States,2025-05-13,True,,,4.0,starter,46,69265,1505.7608695652175,0,316,711.05,1,High Engagement
+357,VertexDev,E-commerce,large,United Kingdom,2024-05-10,True,,,7.0,starter,39,53777,1378.8974358974358,0,684,553.37,0,Low Engagement
+358,BeamGroup,Education,medium,Brazil,2024-10-09,True,,,7.0,professional,40,62090,1552.25,0,532,636.9,0,Medium
+359,TrekCloud,Technology,small,United States,2024-02-29,True,,,8.0,professional,43,73721,1714.4418604651162,0,755,754.4100000000001,1,High Engagement
+360,Sync Analytics,Insurance,small,Germany,2023-12-16,True,,,10.0,free,39,51389,1317.6666666666667,0,830,529.49,0,Low Engagement
+361,MetaWorks,Telecommunications,large,Canada,2025-07-02,True,,,7.0,starter,56,76094,1358.8214285714287,0,266,783.3399999999999,1,High Engagement
+362,Hive Cloud,Real Estate,large,Singapore,2025-06-28,True,,,4.0,starter,45,63810,1418.0,0,270,656.1,0,Medium
+363,VertexLogic,Retail,small,Brazil,2023-11-19,True,,,3.0,professional,39,57121,1464.6410256410256,0,857,586.81,0,Medium
+364,LunaSystems,Technology,enterprise,United Kingdom,2023-12-15,True,,,7.0,professional,34,47163,1387.1470588235295,0,831,485.22999999999996,0,Low Engagement
+365,Grid Dev,Logistics,small,United Kingdom,2023-11-15,True,,,7.0,free,41,71245,1737.6829268292684,0,861,728.85,1,High Engagement
+366,VertexHQ,Healthcare,medium,Singapore,2023-07-17,True,,,9.0,starter,30,48508,1616.9333333333334,0,982,497.08,0,Low Engagement
+367,Hub Labs,Real Estate,medium,Japan,2024-12-22,True,,,4.0,starter,49,76163,1554.3469387755101,0,458,781.23,0,High Engagement
+368,NexusWorks,Technology,small,United States,2023-07-03,True,,,7.0,professional,43,61687,1434.5813953488373,0,996,634.0699999999999,1,Medium
+369,MetaNet,Insurance,medium,United States,2023-11-14,True,,,7.0,professional,49,54142,1104.938775510204,0,862,561.02,1,Medium
+370,Xenon Logic,Finance,large,Singapore,2024-05-01,False,2025-06-06 18:43:17,Not enough users,7.0,free,42,66528,1584.0,1,693,682.0799999999999,0,Medium
+371,ZealStudio,Finance,medium,United States,2025-03-22,True,,,8.0,starter,43,60004,1395.4418604651162,0,368,617.24,0,Medium
+372,NexusPlatform,Consulting,medium,United States,2023-12-17,True,,,8.0,starter,36,54857,1523.8055555555557,0,829,562.9699999999999,0,Medium
+373,VineNet,Consulting,small,Brazil,2025-09-05,True,,,8.0,professional,31,40854,1317.8709677419354,0,201,420.93999999999994,1,Low Engagement
+374,UltraIO,Technology,small,United Kingdom,2024-11-07,False,2025-07-01 07:39:47,Poor support experience,4.0,professional,46,89154,1938.1304347826087,1,503,909.94,0,High Engagement
+375,TidalVentures,Logistics,small,Australia,2024-02-18,True,,,7.0,free,43,46142,1073.0697674418604,0,766,478.61999999999995,1,Low Engagement
+376,XenonDynamics,Technology,large,Japan,2024-12-20,True,,,7.0,starter,41,66334,1617.9024390243903,0,460,679.7399999999999,1,Medium
+377,ZenLogic,E-commerce,large,United States,2023-06-07,True,,,7.0,starter,41,44857,1094.0731707317073,0,1022,464.96999999999997,1,Low Engagement
+378,Bolt Digital,Legal,medium,Singapore,2025-07-04,True,,,7.0,professional,43,65362,1520.046511627907,0,264,670.8199999999999,1,Medium
+379,BeamDynamics,Manufacturing,small,United Kingdom,2023-10-03,True,,,7.0,professional,37,50283,1359.0,0,904,517.6299999999999,1,Low Engagement
+380,KeenIO,Healthcare,medium,Canada,2023-03-22,True,,,7.0,free,52,79010,1519.423076923077,0,1099,810.8999999999999,0,High Engagement
+381,EchoStack,Logistics,small,Singapore,2024-07-01,True,,,7.0,starter,43,64219,1493.4651162790697,0,632,659.39,0,Medium
+382,Cloud Net,Telecommunications,medium,France,2024-08-09,False,2025-04-22 14:40:26,,7.0,starter,41,48429,1181.1951219512196,1,593,500.68999999999994,0,Low Engagement
+383,Glow Tech,Retail,enterprise,Germany,2023-04-25,True,,,7.0,professional,39,66547,1706.3333333333333,0,1065,681.0699999999999,0,Medium
+384,QuestHQ,Finance,small,France,2023-03-28,True,,,9.0,professional,36,55617,1544.9166666666667,0,1093,570.5699999999999,1,Medium
+385,WarpCorp,E-commerce,large,Canada,2023-09-28,True,,,4.0,free,39,57172,1465.948717948718,0,909,587.32,1,Medium
+386,EchoCloud,Insurance,medium,United Kingdom,2024-03-21,False,2025-04-03 14:37:22,Budget cuts,7.0,starter,38,67187,1768.078947368421,1,734,687.07,0,Medium
+387,GridDynamics,Retail,medium,Brazil,2024-08-21,True,,,7.0,starter,34,41833,1230.3823529411766,0,581,431.93,0,Low Engagement
+388,MetaDev,Legal,small,India,2024-06-21,False,2025-07-02 08:57:54,Company closed,1.0,professional,50,74500,1490.0,1,642,765.0,1,High Engagement
+389,CloudLabs,Technology,medium,Singapore,2024-09-11,False,2025-06-22 22:02:28,,7.0,professional,54,85320,1580.0,1,560,874.8,1,High Engagement
+390,Sync HQ,Logistics,small,Singapore,2025-03-10,False,2025-05-03 05:29:33,Budget cuts,10.0,free,46,64626,1404.9130434782608,1,380,664.6599999999999,1,Medium
+391,QuarkSolutions,Consulting,small,Brazil,2023-08-12,True,,,7.0,starter,41,57817,1410.1707317073171,0,956,594.5699999999999,1,Medium
+392,Keen Pro,Education,enterprise,Canada,2023-09-30,False,2024-07-12 04:29:34,Budget cuts,3.0,starter,40,63707,1592.675,1,907,653.0699999999999,1,Medium
+393,EchoCorp,Legal,enterprise,United States,2024-07-02,True,,,8.0,professional,35,58477,1670.7714285714285,0,631,598.77,0,Medium
+394,DataStack,Logistics,small,India,2023-06-30,True,,,7.0,professional,39,53164,1363.179487179487,0,999,547.24,0,Low Engagement
+395,TidalNet,Healthcare,large,France,2023-07-17,False,2024-08-20 11:22:12,Not enough users,6.0,free,40,60466,1511.65,1,982,620.66,0,Medium
+396,Data Works,Insurance,large,United States,2024-11-25,True,,,9.0,starter,47,69618,1481.2340425531916,0,485,714.9799999999999,1,High Engagement
+397,EdgeAI,Consulting,large,United States,2024-10-09,False,2025-03-07 08:35:29,,4.0,starter,33,46855,1419.8484848484848,1,532,481.74999999999994,1,Low Engagement
+398,Meta Corp,Marketing,enterprise,France,2023-11-26,True,,,7.0,professional,40,66454,1661.35,0,850,680.54,0,Medium
+399,LinkSolutions,Healthcare,small,United States,2025-08-05,True,,,9.0,professional,40,62893,1572.325,0,232,644.93,0,Medium
+400,Flux Tech,Technology,small,United States,2025-03-22,True,,,7.0,free,36,56039,1556.638888888889,0,368,574.79,1,Medium
+401,Core Corp,E-commerce,small,Brazil,2024-10-04,True,,,7.0,starter,32,48443,1513.84375,0,537,497.22999999999996,0,Low Engagement
+402,MetaSystems,Healthcare,medium,India,2024-11-06,True,,,3.0,starter,34,49684,1461.2941176470588,0,504,510.44000000000005,1,Low Engagement
+403,RiftIO,Finance,large,United States,2025-04-04,True,,,3.0,professional,40,61038,1525.95,0,355,626.38,1,Medium
+404,Bolt IO,Media,small,United States,2024-11-24,True,,,3.0,professional,39,65793,1687.0,0,486,673.53,1,Medium
+405,GridPlatform,Retail,small,Australia,2025-08-08,True,,,7.0,free,38,60065,1580.657894736842,0,229,615.85,0,Medium
+406,UnitSoftware,Education,small,India,2024-04-21,True,,,6.0,starter,38,50345,1324.8684210526317,0,703,518.65,1,Low Engagement
+407,MistSolutions,Logistics,medium,United States,2023-08-10,True,,,7.0,starter,39,43918,1126.1025641025642,0,958,454.78000000000003,0,Low Engagement
+408,AcmePro,Retail,small,United Kingdom,2025-07-24,True,,,10.0,professional,49,74205,1514.3877551020407,0,244,761.65,1,High Engagement
+409,EchoPro,Technology,medium,Japan,2023-09-04,False,2025-05-10 22:24:15,Too expensive,7.0,professional,39,62040,1590.7692307692307,1,933,636.0,1,Medium
+410,NovaDigital,E-commerce,large,United States,2025-02-04,True,,,7.0,free,42,69997,1666.595238095238,0,414,716.7699999999999,0,High Engagement
+411,ZealDigital,Manufacturing,small,India,2024-12-08,True,,,7.0,starter,35,56220,1606.2857142857142,0,472,576.1999999999999,0,Medium
+412,SageGroup,Insurance,small,Singapore,2025-07-20,True,,,7.0,starter,44,57872,1315.2727272727273,0,248,596.3199999999999,1,Medium
+413,YieldStudio,Technology,small,India,2023-12-09,True,,,7.0,professional,28,27945,998.0357142857143,0,837,290.65,1,Low Engagement
+414,UltraStudio,Media,large,Australia,2025-04-29,False,2025-10-13 20:01:32,Outgrew the platform,7.0,professional,36,53430,1484.1666666666667,1,330,548.6999999999999,1,Low Engagement
+415,CoreGroup,Logistics,large,United States,2025-09-06,False,2025-10-13 23:57:59,Poor support experience,0.0,free,38,54083,1423.2368421052631,1,200,556.03,0,Low Engagement
+416,NovaDev,Technology,small,Australia,2024-10-22,False,2025-02-02 10:10:23,Switched to competitor,6.0,starter,42,65891,1568.8333333333333,1,519,675.7099999999999,0,Medium
+417,ArcVentures,Logistics,enterprise,India,2023-11-08,True,,,7.0,starter,42,65251,1553.595238095238,0,868,669.31,1,Medium
+418,KiteGroup,Legal,medium,Germany,2023-04-30,False,2024-10-02 20:40:00,Integration issues,1.0,professional,44,64187,1458.7954545454545,1,1060,659.47,0,Medium
+419,JetStudio,Finance,medium,Germany,2025-08-08,True,,,9.0,professional,47,67640,1439.1489361702127,0,229,695.1999999999999,1,High Engagement
+420,Sync Hub,Real Estate,large,United States,2025-01-19,True,,,8.0,free,50,71893,1437.86,0,430,738.93,1,High Engagement
+421,TidalLabs,Retail,small,Canada,2023-08-16,True,,,7.0,starter,34,45744,1345.4117647058824,0,952,471.04,0,Low Engagement
+422,BoltTech,Consulting,large,Singapore,2025-08-24,False,2025-10-25 08:50:20,Company closed,5.0,starter,41,63976,1560.3902439024391,1,213,656.16,1,Medium
+423,SyncStudio,Consulting,enterprise,Japan,2023-10-23,False,2025-06-09 10:54:57,Budget cuts,7.0,professional,50,70275,1405.5,1,884,722.75,0,High Engagement
+424,IonVentures,Finance,small,Germany,2023-04-01,False,2024-06-28 14:26:18,Budget cuts,3.0,professional,38,50076,1317.7894736842106,1,1089,515.96,0,Low Engagement
+425,MetaSolutions,Education,medium,Canada,2025-01-27,True,,,0.0,free,46,62584,1360.5217391304348,0,422,644.2399999999999,0,Medium
+426,TidalStack,Consulting,small,Singapore,2025-02-22,True,,,7.0,starter,34,48269,1419.6764705882354,0,396,496.29,1,Low Engagement
+427,EchoVentures,Education,large,Singapore,2023-09-23,False,2023-12-07 10:42:46,No longer needed,7.0,starter,46,65030,1413.695652173913,1,914,668.6999999999999,1,Medium
+428,Xenon Corp,Logistics,small,United States,2024-10-05,False,2024-12-10 16:53:04,Integration issues,7.0,professional,53,80846,1525.3962264150944,1,536,829.6600000000001,0,High Engagement
+429,UltraOps,Education,large,France,2024-06-14,True,,,7.0,professional,39,58983,1512.3846153846155,0,649,605.43,1,Medium
+430,Jet Dev,E-commerce,enterprise,United Kingdom,2024-12-30,True,,,7.0,free,42,66849,1591.642857142857,0,450,685.29,1,Medium
+431,ArcHQ,Healthcare,enterprise,United States,2025-06-30,True,,,10.0,starter,37,53625,1449.3243243243244,0,268,551.05,1,Low Engagement
+432,Hub Platform,Finance,enterprise,France,2024-03-11,True,,,7.0,starter,41,65730,1603.1707317073171,0,744,673.6999999999999,1,Medium
+433,BoltHub,Manufacturing,small,United Kingdom,2025-07-19,True,,,8.0,professional,43,68204,1586.139534883721,0,249,699.24,0,High Engagement
+434,Meta Solutions,Logistics,small,United States,2023-06-14,True,,,7.0,professional,39,47609,1220.7435897435898,0,1015,491.69,0,Low Engagement
+435,Link Hub,Technology,medium,United Kingdom,2025-01-12,False,2025-05-05 02:46:04,Outgrew the platform,7.0,free,45,55518,1233.7333333333333,1,437,573.18,1,Medium
+436,CoreOps,Finance,enterprise,India,2023-11-18,False,2024-03-12 16:26:32,Outgrew the platform,6.0,starter,50,74930,1498.6,1,858,769.3,0,High Engagement
+437,Ultra IO,Healthcare,medium,Germany,2024-02-22,True,,,7.0,starter,35,48227,1377.9142857142858,0,762,496.27,1,Low Engagement
+438,EdgeIO,Marketing,small,United States,2023-03-29,False,2024-12-31 07:38:17,Budget cuts,7.0,professional,32,38646,1207.6875,1,1092,399.26,1,Low Engagement
+439,Meta Works,E-commerce,medium,Australia,2025-02-23,True,,,9.0,professional,33,39422,1194.6060606060605,0,395,407.41999999999996,1,Low Engagement
+440,WaveIO,Manufacturing,medium,Japan,2023-08-25,True,,,3.0,free,37,52285,1413.1081081081081,0,943,537.6499999999999,1,Low Engagement
+441,LunaLogic,Marketing,small,Germany,2025-03-22,True,,,7.0,starter,42,50089,1192.595238095238,0,368,517.6899999999999,1,Low Engagement
+442,Warp AI,Manufacturing,small,Australia,2024-07-24,True,,,7.0,starter,47,72132,1534.723404255319,0,609,740.12,0,High Engagement
+443,Trek Logic,Consulting,enterprise,United States,2024-05-02,True,,,2.0,professional,36,59855,1662.638888888889,0,692,612.9499999999999,1,Medium
+444,NexusOps,Education,small,United States,2024-08-20,False,2025-06-11 01:28:57,Budget cuts,2.0,professional,36,58760,1632.2222222222222,1,582,602.0,0,Medium
+445,Pulse Platform,E-commerce,large,Germany,2023-06-23,False,2024-12-10 14:31:01,Too expensive,7.0,free,28,51655,1844.8214285714287,1,1006,527.75,1,Low Engagement
+446,RushLabs,Real Estate,small,India,2024-11-22,True,,,9.0,starter,51,72136,1414.4313725490197,0,488,741.76,1,High Engagement
+447,Beam Software,Consulting,large,United States,2024-02-16,True,,,7.0,starter,51,64980,1274.1176470588234,0,768,670.1999999999999,0,Medium
+448,Vertex Analytics,Healthcare,medium,Japan,2023-11-04,True,,,5.0,professional,39,59501,1525.6666666666667,0,872,610.61,0,Medium
+449,QuarkGroup,Logistics,enterprise,Japan,2023-08-07,True,,,7.0,professional,44,67139,1525.8863636363637,0,961,688.99,0,High Engagement
+450,RushStack,Real Estate,enterprise,Australia,2023-09-04,False,2025-03-19 07:02:29,,2.0,free,37,61319,1657.2702702702702,1,933,627.9899999999999,1,Medium
+451,Arc Analytics,Retail,small,Singapore,2023-07-16,False,2024-12-09 09:47:29,Not enough users,10.0,starter,42,71208,1695.4285714285713,1,983,728.8799999999999,1,High Engagement
+452,Rush Digital,Technology,small,Germany,2023-02-26,True,,,8.0,starter,32,56258,1758.0625,0,1123,575.3799999999999,1,Medium
+453,ArcStudio,Telecommunications,small,Australia,2025-08-13,False,2025-10-06 10:45:19,Not enough users,7.0,professional,39,60289,1545.871794871795,1,224,618.49,0,Medium
+454,MistSystems,Marketing,small,Brazil,2023-04-20,False,2024-07-19 11:51:59,Not enough users,7.0,professional,31,44916,1448.9032258064517,1,1070,461.56,0,Low Engagement
+455,HubWorks,Consulting,large,United Kingdom,2023-01-22,True,,,7.0,free,54,68504,1268.5925925925926,0,1158,706.64,0,High Engagement
+456,VineOps,Technology,large,Singapore,2024-12-02,False,2025-04-02 19:14:20,Not enough users,8.0,starter,45,54733,1216.2888888888888,1,478,565.33,0,Medium
+457,Warp Platform,Education,small,United States,2023-10-08,True,,,7.0,starter,41,59986,1463.0731707317073,0,899,616.26,1,Medium
+458,VertexNet,Telecommunications,enterprise,United States,2025-01-16,True,,,7.0,professional,42,54806,1304.904761904762,0,433,564.8599999999999,0,Medium
+459,SageLabs,Logistics,large,United States,2023-11-09,True,,,4.0,professional,34,35948,1057.2941176470588,0,867,373.08,0,Low Engagement
+460,MistOps,Marketing,medium,Canada,2025-03-29,True,,,7.0,free,41,60534,1476.439024390244,0,361,621.7399999999999,1,Medium
+461,Bolt Dynamics,Logistics,medium,Singapore,2024-09-24,True,,,3.0,starter,44,56764,1290.090909090909,0,547,585.24,1,Medium
+462,Trek Dev,Manufacturing,enterprise,Canada,2025-06-01,True,,,9.0,starter,44,62724,1425.5454545454545,0,297,644.84,0,Medium
+463,IonCorp,Real Estate,small,Germany,2025-09-26,True,,,7.0,professional,50,78340,1566.8,0,180,803.4,1,High Engagement
+464,Ion Works,Legal,medium,Singapore,2023-04-08,True,,,10.0,professional,43,63508,1476.9302325581396,0,1082,652.2800000000001,1,Medium
+465,MistNet,Technology,small,Germany,2025-07-02,True,,,6.0,free,33,40977,1241.7272727272727,0,266,422.97,0,Low Engagement
+466,Ultra Net,Media,medium,United States,2025-05-04,True,,,7.0,starter,42,35887,854.452380952381,0,325,375.67,1,Low Engagement
+467,NexusHub,Media,small,Australia,2025-08-03,True,,,7.0,starter,45,58723,1304.9555555555555,0,234,605.23,1,Medium
+468,Drift Corp,Healthcare,medium,United States,2025-05-16,True,,,6.0,professional,38,50426,1327.0,0,313,519.4599999999999,1,Low Engagement
+469,SyncSolutions,Legal,medium,Germany,2024-08-07,False,2024-11-04 16:19:00,Missing features,7.0,professional,50,71178,1423.56,1,595,731.78,1,High Engagement
+470,Rift Systems,Manufacturing,small,Brazil,2025-09-05,True,,,7.0,free,40,69344,1733.6,0,201,709.4399999999999,0,High Engagement
+471,CloudStack,Consulting,small,France,2023-10-17,True,,,2.0,starter,39,54863,1406.7435897435898,0,890,564.23,0,Medium
+472,Pulse Hub,Retail,medium,United States,2025-09-04,True,,,7.0,starter,31,48354,1559.8064516129032,0,202,495.93999999999994,1,Low Engagement
+473,VineCloud,Real Estate,small,India,2024-02-02,True,,,7.0,professional,49,66904,1365.3877551020407,0,782,688.64,1,High Engagement
+474,Onyx Corp,Healthcare,small,Japan,2024-06-23,True,,,6.0,professional,36,49434,1373.1666666666667,0,640,508.73999999999995,0,Low Engagement
+475,IonOps,Retail,small,Japan,2024-06-06,True,,,8.0,free,46,73451,1596.7608695652175,0,657,752.91,1,High Engagement
+476,WaveAnalytics,Insurance,medium,United States,2023-02-16,False,2024-06-22 09:06:13,Company closed,3.0,starter,36,45477,1263.25,1,1133,469.17,1,Low Engagement
+477,Vine Group,Education,enterprise,Singapore,2024-05-03,True,,,8.0,starter,46,58753,1277.2391304347825,0,691,605.93,1,Medium
+478,TidalGroup,Real Estate,small,France,2023-01-15,False,2023-03-10 16:14:41,,7.0,professional,46,59186,1286.6521739130435,1,1165,610.2599999999999,0,Medium
+479,NovaIO,Logistics,small,Australia,2024-04-19,False,2025-04-11 16:23:55,Too expensive,8.0,professional,46,74535,1620.3260869565217,1,705,763.75,0,High Engagement
+480,Zen AI,Marketing,small,United States,2024-09-02,True,,,7.0,free,54,66967,1240.1296296296296,0,569,691.27,1,High Engagement
+481,FluxLogic,Real Estate,large,Brazil,2024-03-08,True,,,6.0,starter,34,43730,1286.1764705882354,0,747,450.90000000000003,0,Low Engagement
+482,EchoSystems,Logistics,small,Canada,2024-03-24,True,,,10.0,starter,55,82690,1503.4545454545455,0,731,848.9,0,High Engagement
+483,IonCloud,Manufacturing,medium,Singapore,2023-10-17,True,,,7.0,professional,35,46254,1321.5428571428572,0,890,476.53999999999996,1,Low Engagement
+484,GridCorp,Consulting,small,United Kingdom,2023-06-28,True,,,7.0,professional,36,56351,1565.3055555555557,0,1001,577.91,0,Medium
+485,EdgeWorks,Real Estate,small,United States,2025-02-27,True,,,4.0,free,46,49697,1080.3695652173913,0,391,515.37,1,Low Engagement
+486,TrekAI,Consulting,enterprise,Canada,2025-05-28,True,,,7.0,starter,39,45216,1159.3846153846155,0,301,467.76000000000005,0,Low Engagement
+487,Hub Software,Telecommunications,small,United States,2023-04-12,False,2024-11-27 01:05:41,Company closed,7.0,starter,33,50909,1542.6969696969697,1,1078,522.29,0,Low Engagement
+488,MetaHQ,Insurance,enterprise,United States,2023-09-30,True,,,7.0,professional,33,54508,1651.7575757575758,0,907,558.2800000000001,1,Low Engagement
+489,Warp Hub,Media,medium,United Kingdom,2024-06-12,True,,,1.0,professional,41,62809,1531.9268292682927,0,651,644.4899999999999,1,Medium
+490,ZealLabs,Media,small,United States,2025-02-16,False,2025-05-15 14:58:31,Integration issues,4.0,free,49,83088,1695.6734693877552,1,402,850.48,1,High Engagement
+491,ArcLogic,Legal,medium,Germany,2024-09-17,True,,,7.0,starter,38,57333,1508.7631578947369,0,554,588.53,0,Medium
+492,NexusGroup,Legal,small,Singapore,2024-02-04,True,,,7.0,starter,39,57586,1476.5641025641025,0,780,591.46,0,Medium
+493,Flow Dev,Media,small,Japan,2025-05-02,True,,,7.0,professional,35,57887,1653.9142857142858,0,327,592.87,1,Medium
+494,UnitAI,Education,large,Japan,2024-08-09,True,,,10.0,professional,44,52485,1192.840909090909,0,593,542.45,1,Low Engagement
+495,Trek Ventures,Logistics,small,France,2025-04-22,True,,,4.0,free,45,67588,1501.9555555555555,0,337,693.88,0,High Engagement
+496,Beam Digital,Consulting,small,Canada,2024-02-09,True,,,8.0,starter,50,55076,1101.52,0,775,570.76,0,Medium
+497,HiveSystems,Consulting,medium,United States,2024-02-23,False,2025-01-05 01:34:54,Integration issues,3.0,starter,47,74280,1580.4255319148936,1,761,761.5999999999999,1,High Engagement
+498,XenonCloud,Education,small,Canada,2025-07-04,True,,,5.0,professional,46,72086,1567.0869565217392,0,264,739.26,1,High Engagement
+499,AcmeSystems,Healthcare,enterprise,United States,2024-05-01,True,,,7.0,professional,47,63451,1350.0212765957447,0,693,653.31,0,Medium
+500,WarpDigital,Consulting,enterprise,Canada,2024-11-11,True,,,10.0,free,45,62318,1384.8444444444444,0,499,641.1800000000001,0,Medium
+501,Flow Solutions,Legal,small,Brazil,2023-03-29,False,2025-08-16 17:02:52,Integration issues,7.0,starter,34,56657,1666.3823529411766,1,1092,580.17,0,Medium
+502,WarpIO,Technology,small,Singapore,2024-12-23,True,,,3.0,starter,41,54430,1327.560975609756,0,457,560.6999999999999,1,Medium
+503,Bolt Works,Manufacturing,small,Australia,2024-07-08,False,2024-11-26 20:59:35,No longer needed,0.0,professional,44,50430,1146.1363636363637,1,625,521.9,1,Low Engagement
+504,Nexus Works,Finance,small,France,2023-09-22,True,,,7.0,professional,37,42847,1158.027027027027,0,915,443.27,1,Low Engagement
+505,Mist Ventures,E-commerce,medium,Japan,2024-07-20,True,,,7.0,free,38,62772,1651.8947368421052,0,613,642.9200000000001,1,Medium
+506,BoltAnalytics,Real Estate,large,United States,2024-04-01,False,2025-09-06 20:09:08,Outgrew the platform,10.0,starter,37,43805,1183.918918918919,1,723,452.85,1,Low Engagement
+507,IrisSolutions,Media,medium,Japan,2025-09-22,False,2025-10-22 17:31:38,Not enough users,1.0,starter,44,67981,1545.0227272727273,1,184,697.41,1,High Engagement
+508,Glow Cloud,Technology,small,France,2025-01-12,True,,,7.0,professional,35,47699,1362.8285714285714,0,437,490.99,0,Low Engagement
+509,WarpNet,E-commerce,large,India,2023-05-17,True,,,7.0,professional,47,67926,1445.2340425531916,0,1043,698.0599999999998,1,High Engagement
+510,RiftSolutions,Telecommunications,large,France,2025-07-02,True,,,7.0,free,46,70766,1538.391304347826,0,266,726.06,1,High Engagement
+511,WaveLogic,Marketing,medium,United States,2025-08-16,False,2025-09-15 10:54:32,Missing features,7.0,starter,48,62556,1303.25,1,221,644.76,0,Medium
+512,RiftNet,Healthcare,enterprise,Brazil,2023-02-07,True,,,7.0,starter,50,73720,1474.4,0,1142,757.2,0,High Engagement
+513,AcmeSoftware,Logistics,medium,United States,2025-01-26,True,,,7.0,professional,41,56561,1379.5365853658536,0,423,582.0099999999999,0,Medium
+514,Edge Digital,Education,medium,United Kingdom,2024-12-10,True,,,7.0,professional,37,59070,1596.4864864864865,0,470,605.4999999999999,1,Medium
+515,AcmeCorp,Logistics,small,India,2024-06-13,True,,,7.0,free,33,40896,1239.2727272727273,0,650,422.15999999999997,1,Low Engagement
+516,DataAnalytics,Media,medium,India,2025-01-25,True,,,7.0,starter,36,57207,1589.0833333333333,0,424,586.47,0,Medium
+517,Tidal Tech,Logistics,large,United States,2023-09-11,False,2024-04-13 03:20:15,Company closed,7.0,starter,48,74376,1549.5,1,926,762.9599999999999,1,High Engagement
+518,HivePlatform,Insurance,medium,Brazil,2023-03-04,True,,,10.0,professional,46,60508,1315.391304347826,0,1117,623.48,1,Medium
+519,IonAI,Consulting,small,Germany,2023-10-29,True,,,8.0,professional,44,67362,1530.9545454545455,0,878,691.22,0,High Engagement
+520,OrbitGroup,Real Estate,small,Canada,2024-10-28,True,,,7.0,free,48,70711,1473.1458333333333,0,513,726.3100000000001,0,High Engagement
+521,HiveWorks,Healthcare,small,United States,2023-05-10,True,,,7.0,starter,55,80207,1458.3090909090909,0,1050,824.0699999999999,1,High Engagement
+522,GlowStack,Education,medium,Japan,2025-09-20,False,2025-10-27 02:48:46,,7.0,starter,38,41996,1105.157894736842,1,186,435.15999999999997,1,Low Engagement
+523,PulseDev,Media,enterprise,United States,2023-12-16,False,2025-01-18 12:09:28,,7.0,professional,38,53314,1403.0,1,830,548.34,1,Low Engagement
+524,LinkVentures,Real Estate,small,Australia,2025-07-31,False,2025-09-20 15:41:10,,4.0,professional,55,87833,1596.9636363636364,1,237,900.33,1,High Engagement
+525,VertexPro,Manufacturing,small,United States,2024-03-26,False,2025-07-23 21:59:08,,10.0,free,41,70997,1731.6341463414635,1,729,726.3699999999999,1,High Engagement
+526,Quark Pro,Finance,small,Japan,2023-01-22,True,,,8.0,starter,48,62982,1312.125,0,1158,649.0200000000001,1,Medium
+527,VertexSoftware,E-commerce,small,India,2025-06-18,True,,,10.0,starter,36,57144,1587.3333333333333,0,280,585.8399999999999,1,Medium
+528,MetaSoftware,Legal,small,India,2024-08-24,False,2025-05-09 11:57:49,,1.0,professional,46,63969,1390.6304347826087,1,578,658.09,0,Medium
+529,IonDev,Telecommunications,medium,United Kingdom,2024-06-04,True,,,7.0,professional,53,90744,1712.1509433962265,0,659,928.6400000000001,0,High Engagement
+530,FluxDev,Marketing,large,India,2024-02-15,True,,,7.0,free,36,71564,1987.888888888889,0,769,730.04,1,High Engagement
+531,NovaPlatform,Consulting,enterprise,United Kingdom,2025-05-12,True,,,4.0,starter,37,41028,1108.8648648648648,0,317,425.08,1,Low Engagement
+532,SyncHQ,E-commerce,medium,United States,2024-01-12,True,,,7.0,starter,37,44099,1191.8648648648648,0,803,455.79,0,Low Engagement
+533,Edge Studio,Telecommunications,small,Germany,2023-04-11,False,2024-11-20 14:36:17,Too expensive,2.0,professional,28,40289,1438.892857142857,1,1079,414.09,1,Low Engagement
+534,QuarkCloud,Insurance,large,Germany,2023-01-09,True,,,6.0,professional,54,75927,1406.0555555555557,0,1171,780.87,1,High Engagement
+535,ZenVentures,Technology,medium,Singapore,2025-02-06,True,,,8.0,free,48,70476,1468.25,0,412,723.9599999999999,0,High Engagement
+536,UnitHQ,Healthcare,small,United Kingdom,2024-07-25,False,2024-12-09 22:13:11,Integration issues,7.0,starter,46,76302,1658.7391304347825,1,608,781.42,0,High Engagement
+537,VineLabs,Logistics,enterprise,India,2024-12-08,True,,,1.0,starter,49,64089,1307.938775510204,0,472,660.49,1,Medium
+538,IonDigital,Marketing,medium,Singapore,2023-07-29,True,,,7.0,professional,53,75884,1431.7735849056603,0,970,780.0400000000001,0,High Engagement
+539,GridWorks,Consulting,large,Germany,2024-09-09,True,,,2.0,professional,35,51685,1476.7142857142858,0,562,530.8499999999999,1,Low Engagement
+540,Quest Dev,Healthcare,medium,United States,2023-04-24,False,2025-03-03 23:34:29,Not enough users,7.0,free,33,49955,1513.7878787878788,1,1066,512.75,1,Low Engagement
+541,TidalCorp,Logistics,medium,United States,2024-04-14,True,,,4.0,starter,40,76088,1902.2,0,710,776.88,0,High Engagement
+542,ZenGroup,Media,small,Brazil,2025-06-21,True,,,9.0,starter,38,47672,1254.5263157894738,0,277,491.91999999999996,0,Low Engagement
+543,Nexus Pro,Manufacturing,medium,Australia,2025-06-10,False,2025-10-22 10:02:18,Poor support experience,7.0,professional,44,55341,1257.75,1,288,571.01,1,Medium
+544,SagePro,E-commerce,medium,Australia,2025-03-09,True,,,5.0,professional,53,72096,1360.301886792453,0,381,742.16,1,High Engagement
+545,Sage Ops,Legal,medium,Australia,2023-04-28,True,,,8.0,free,49,55619,1135.0816326530612,0,1062,575.79,1,Medium
+546,Jade Ops,E-commerce,large,Canada,2024-09-13,False,2025-02-04 05:37:36,Switched to competitor,2.0,starter,45,69343,1540.9555555555555,1,558,711.43,1,High Engagement
+547,Trek AI,Telecommunications,large,Japan,2025-01-03,True,,,8.0,starter,41,68456,1669.658536585366,0,446,700.96,1,High Engagement
+548,Zeal Logic,Insurance,small,United Kingdom,2023-07-16,True,,,10.0,professional,41,55323,1349.341463414634,0,983,569.6299999999999,1,Medium
+549,QuestSolutions,Technology,medium,Japan,2025-08-14,True,,,7.0,professional,42,70974,1689.857142857143,0,223,726.54,1,High Engagement
+550,Ultra Solutions,Technology,medium,Singapore,2023-10-13,True,,,2.0,free,54,85375,1581.0185185185185,0,894,875.35,1,High Engagement
+551,FluxSystems,Insurance,enterprise,Brazil,2025-09-22,True,,,4.0,starter,37,55449,1498.6216216216217,0,184,569.29,1,Medium
+552,Bolt Group,Telecommunications,medium,Canada,2023-01-14,True,,,7.0,starter,34,35254,1036.8823529411766,0,1166,366.14000000000004,0,Low Engagement
+553,TidalPlatform,Insurance,small,Brazil,2023-07-29,True,,,9.0,professional,40,53953,1348.825,0,970,555.53,1,Low Engagement
+554,Ultra Stack,Insurance,enterprise,United States,2023-08-23,True,,,5.0,professional,55,90497,1645.4,0,945,926.9699999999999,1,High Engagement
+555,QuestPlatform,Legal,large,United Kingdom,2024-05-18,False,2024-11-13 11:48:57,Too expensive,7.0,free,54,70431,1304.2777777777778,1,676,725.91,0,High Engagement
+556,Link Dynamics,Retail,enterprise,United Kingdom,2023-07-22,True,,,5.0,starter,36,47407,1316.861111111111,0,977,488.46999999999997,1,Low Engagement
+557,KeenHQ,E-commerce,small,Canada,2024-09-16,True,,,7.0,starter,43,69757,1622.2558139534883,0,555,714.77,1,High Engagement
+558,FlowHub,Education,medium,Japan,2023-10-18,True,,,7.0,professional,47,68691,1461.5106382978724,0,889,705.7099999999999,0,High Engagement
+559,VertexDigital,E-commerce,small,United Kingdom,2025-08-05,True,,,9.0,professional,42,61232,1457.904761904762,0,232,629.1199999999999,1,Medium
+560,FluxCloud,Real Estate,small,Australia,2025-09-07,True,,,7.0,free,33,34649,1049.969696969697,0,199,359.69,1,Low Engagement
+561,GlowNet,Legal,small,France,2023-02-05,True,,,8.0,starter,43,59179,1376.2558139534883,0,1144,608.99,1,Medium
+562,SageOps,Education,medium,Canada,2025-02-28,False,2025-08-26 06:22:49,Budget cuts,7.0,starter,39,45066,1155.5384615384614,1,390,466.26000000000005,0,Low Engagement
+563,HiveSoftware,Finance,enterprise,Australia,2025-01-21,True,,,7.0,professional,37,49624,1341.1891891891892,0,428,511.04,1,Low Engagement
+564,GridStack,Insurance,small,United States,2023-06-22,True,,,2.0,professional,41,65842,1605.9024390243903,0,1007,674.8199999999999,0,Medium
+565,Xenon Solutions,Legal,small,United Kingdom,2023-07-10,True,,,7.0,free,33,33229,1006.939393939394,0,989,345.49,0,Low Engagement
+566,QuarkCorp,Telecommunications,medium,United States,2023-03-07,True,,,7.0,starter,32,47897,1496.78125,0,1114,491.77,0,Low Engagement
+567,Acme Ops,Real Estate,enterprise,United States,2025-02-18,True,,,9.0,starter,32,56238,1757.4375,0,400,575.18,0,Medium
+568,VertexWorks,Marketing,large,Australia,2023-01-04,True,,,7.0,professional,39,45219,1159.4615384615386,0,1176,467.79,0,Low Engagement
+569,Hive Analytics,Legal,enterprise,United Kingdom,2024-11-07,False,2025-08-11 19:16:25,Company closed,2.0,professional,34,50813,1494.5,1,503,521.73,1,Low Engagement
+570,VineWorks,E-commerce,medium,Canada,2025-08-22,True,,,7.0,free,56,88485,1580.0892857142858,0,215,907.25,1,High Engagement
+571,Meta Net,Finance,enterprise,Japan,2023-03-31,True,,,7.0,starter,32,47776,1493.0,0,1090,490.56,1,Low Engagement
+572,KiteHQ,Consulting,large,Japan,2025-01-02,False,2025-06-07 19:12:28,Budget cuts,7.0,starter,37,69589,1880.7837837837837,1,447,710.6899999999999,1,High Engagement
+573,UnitAnalytics,Telecommunications,large,United States,2024-12-09,True,,,8.0,professional,50,81559,1631.18,0,471,835.5899999999999,1,High Engagement
+574,PeakWorks,Legal,large,France,2023-08-17,True,,,3.0,professional,37,48260,1304.3243243243244,0,951,497.40000000000003,1,Low Engagement
+575,VineVentures,Legal,small,Brazil,2023-11-15,False,2025-02-03 00:21:51,Missing features,7.0,free,38,66765,1756.9736842105262,1,861,682.85,0,Medium
+576,UltraHub,Logistics,enterprise,United States,2025-05-22,True,,,10.0,starter,46,64366,1399.2608695652175,0,307,662.06,1,Medium
+577,FluxOps,Real Estate,small,United States,2023-11-13,True,,,7.0,starter,43,69447,1615.046511627907,0,863,711.6700000000001,0,High Engagement
+578,TrekVentures,Retail,small,Canada,2025-01-03,True,,,7.0,professional,44,78249,1778.3863636363637,0,446,800.09,1,High Engagement
+579,Zeal Solutions,Retail,medium,France,2024-07-15,True,,,7.0,professional,43,68059,1582.7674418604652,0,618,697.79,1,High Engagement
+580,WarpLogic,Media,large,Germany,2023-05-15,True,,,7.0,free,43,54766,1273.6279069767443,0,1045,564.86,0,Medium
+581,Sage IO,Education,small,United Kingdom,2025-05-26,True,,,7.0,starter,42,59247,1410.642857142857,0,303,609.27,1,Medium
+582,YieldCorp,Finance,small,United States,2024-08-30,True,,,9.0,starter,47,78847,1677.595744680851,0,572,807.2699999999999,1,High Engagement
+583,Flux Cloud,Legal,medium,United States,2025-06-04,True,,,8.0,professional,41,49576,1209.1707317073171,0,294,512.16,1,Low Engagement
+584,Flow Systems,Consulting,large,Singapore,2024-12-11,True,,,7.0,professional,50,72129,1442.58,0,469,741.2900000000001,1,High Engagement
+585,YieldIO,Legal,medium,Germany,2025-04-12,True,,,9.0,free,48,62376,1299.5,0,347,642.9599999999999,1,Medium
+586,EdgeDev,Media,large,Singapore,2024-09-05,True,,,7.0,starter,51,67027,1314.2549019607843,0,566,690.6699999999998,0,High Engagement
+587,Nova Stack,Finance,small,Japan,2025-09-16,True,,,10.0,starter,33,51669,1565.7272727272727,0,190,529.89,0,Low Engagement
+588,QuestDynamics,Real Estate,medium,France,2023-08-03,True,,,7.0,professional,56,77280,1380.0,0,965,795.1999999999999,1,High Engagement
+589,Tidal Software,Finance,medium,Japan,2024-07-17,True,,,10.0,professional,38,66352,1746.1052631578948,0,616,678.7199999999999,0,Medium
+590,DriftTech,Logistics,medium,France,2024-12-14,True,,,7.0,free,48,79142,1648.7916666666667,0,466,810.62,0,High Engagement
+591,ArcDigital,Insurance,medium,Australia,2024-07-15,True,,,3.0,starter,46,60606,1317.5217391304348,0,618,624.4599999999999,1,Medium
+592,HubSolutions,Telecommunications,small,Brazil,2024-07-18,True,,,2.0,starter,46,73749,1603.2391304347825,0,615,755.89,1,High Engagement
+593,Vine Ops,Insurance,medium,Japan,2024-12-31,False,2025-03-20 01:50:18,No longer needed,5.0,professional,43,63926,1486.6511627906978,1,449,656.46,1,Medium
+594,UnitStack,Legal,enterprise,United Kingdom,2025-03-28,True,,,10.0,professional,40,54967,1374.175,0,362,565.67,0,Medium
+595,FlowSolutions,Healthcare,large,Germany,2023-05-20,True,,,10.0,free,51,58606,1149.137254901961,0,1040,606.4599999999999,0,Medium
+596,SageDynamics,E-commerce,large,Singapore,2024-11-21,True,,,7.0,starter,44,67420,1532.2727272727273,0,489,691.8000000000001,1,High Engagement
+597,LunaTech,Finance,medium,India,2024-11-26,True,,,9.0,starter,47,66609,1417.212765957447,0,484,684.89,0,Medium
+598,SyncCloud,Education,small,United States,2025-09-09,True,,,7.0,professional,50,80958,1619.16,0,197,829.5799999999999,1,High Engagement
+599,DriftGroup,Technology,small,United States,2025-01-09,False,2025-06-25 16:28:50,Too expensive,3.0,professional,29,50742,1749.7241379310344,1,440,519.02,1,Low Engagement
+600,HiveDev,Manufacturing,small,Canada,2023-11-03,True,,,7.0,free,46,62731,1363.7173913043478,0,873,645.7099999999999,1,Medium
+601,GridHQ,Consulting,small,United States,2023-10-19,False,2024-09-19 10:52:14,Budget cuts,7.0,starter,36,35120,975.5555555555555,1,888,365.59999999999997,0,Low Engagement
+602,Echo Ops,Education,small,Australia,2025-02-21,True,,,9.0,starter,37,44752,1209.5135135135135,0,397,462.32,1,Low Engagement
+603,IonSystems,Insurance,small,United States,2025-04-29,True,,,7.0,professional,48,67414,1404.4583333333333,0,330,693.34,1,High Engagement
+604,Jet Pro,Media,small,United Kingdom,2024-03-15,False,2025-10-14 17:23:08,,7.0,professional,38,68462,1801.6315789473683,1,740,699.82,0,High Engagement
+605,BeamLabs,Healthcare,enterprise,United States,2024-03-12,True,,,8.0,free,38,47879,1259.9736842105262,0,743,493.98999999999995,1,Low Engagement
+606,HubAnalytics,Marketing,large,Australia,2025-02-01,True,,,6.0,starter,41,61491,1499.780487804878,0,417,631.31,0,Medium
+607,Flux Studio,Marketing,small,United States,2025-01-29,True,,,7.0,starter,50,61978,1239.56,0,420,639.78,0,Medium
+608,Link Logic,Healthcare,small,United States,2024-04-01,True,,,8.0,professional,35,38071,1087.7428571428572,0,723,394.71,0,Low Engagement
+609,TidalPro,Insurance,small,Japan,2025-07-01,True,,,7.0,professional,52,63245,1216.25,0,267,653.2499999999999,0,Medium
+610,Arc Dev,Telecommunications,medium,United States,2024-08-02,False,2025-01-26 17:24:56,,7.0,free,45,65739,1460.8666666666666,1,600,675.39,0,Medium
+611,RiftDynamics,Healthcare,small,Canada,2023-07-31,False,2024-05-04 13:20:46,Integration issues,5.0,starter,45,58360,1296.888888888889,1,968,601.5999999999999,1,Medium
+612,Hub Solutions,E-commerce,small,Japan,2023-10-04,True,,,10.0,starter,43,46846,1089.4418604651162,0,903,485.65999999999997,0,Low Engagement
+613,MistStudio,Legal,medium,Germany,2024-10-02,True,,,7.0,professional,47,64353,1369.212765957447,0,539,662.3299999999999,0,Medium
+614,QuestHub,Real Estate,small,France,2025-04-16,True,,,5.0,professional,41,57322,1398.0975609756097,0,343,589.62,1,Medium
+615,Unit Corp,Marketing,small,Canada,2024-05-17,True,,,6.0,free,41,59319,1446.8048780487804,0,677,609.5899999999999,1,Medium
+616,KiteSolutions,Logistics,medium,United Kingdom,2024-06-23,False,2024-08-01 03:45:14,Integration issues,2.0,starter,44,63645,1446.4772727272727,1,640,654.05,1,Medium
+617,AcmeHub,Telecommunications,small,United States,2025-09-16,False,2025-10-18 13:56:48,Outgrew the platform,7.0,starter,37,52964,1431.4594594594594,1,190,544.4399999999999,1,Low Engagement
+618,Echo Hub,Real Estate,medium,United States,2024-10-04,True,,,2.0,professional,30,40594,1353.1333333333334,0,537,417.94,1,Low Engagement
+619,Orbit Labs,E-commerce,medium,Australia,2025-01-02,True,,,4.0,professional,37,45298,1224.2702702702702,0,447,467.78000000000003,0,Low Engagement
+620,OrbitSystems,Education,small,United States,2024-09-11,False,2025-03-26 11:06:22,Outgrew the platform,1.0,free,42,48978,1166.142857142857,1,560,506.58,0,Low Engagement
+621,NexusCloud,Healthcare,small,Canada,2025-06-01,True,,,8.0,starter,32,40939,1279.34375,0,297,422.19000000000005,0,Low Engagement
+622,JetLogic,Insurance,enterprise,Canada,2023-11-27,True,,,7.0,starter,39,58727,1505.820512820513,0,849,602.87,0,Medium
+623,FluxCorp,Manufacturing,medium,Singapore,2024-07-16,True,,,8.0,professional,50,60325,1206.5,0,617,623.25,1,Medium
+624,ArcDev,Legal,enterprise,France,2023-01-18,True,,,4.0,professional,36,56892,1580.3333333333333,0,1162,583.3199999999999,0,Medium
+625,DataStudio,Retail,enterprise,United States,2025-04-27,True,,,7.0,free,40,68181,1704.525,0,332,697.81,0,High Engagement
+626,Unit Labs,Legal,medium,India,2025-06-10,False,2025-08-07 12:32:29,Company closed,1.0,starter,47,60722,1291.9574468085107,1,288,626.0199999999999,1,Medium
+627,Luna IO,Legal,small,France,2024-10-22,True,,,4.0,starter,56,71029,1268.375,0,519,732.6899999999999,1,High Engagement
+628,Kite Labs,Manufacturing,enterprise,Australia,2024-12-27,True,,,7.0,professional,45,64908,1442.4,0,453,667.0799999999999,1,Medium
+629,FlowDev,Finance,large,United Kingdom,2023-03-21,True,,,6.0,professional,52,71586,1376.6538461538462,0,1100,736.6599999999999,1,High Engagement
+630,Xenon Stack,Manufacturing,small,Germany,2023-10-16,False,2024-02-05 16:38:34,Switched to competitor,0.0,free,41,59972,1462.7317073170732,1,891,616.1199999999999,1,Medium
+631,Cloud Platform,Education,small,Brazil,2023-04-06,True,,,6.0,starter,44,59465,1351.4772727272727,0,1084,612.25,1,Medium
+632,Warp Logic,Legal,small,United States,2025-04-06,True,,,9.0,starter,37,42973,1161.4324324324325,0,353,444.53000000000003,0,Low Engagement
+633,Jet Ops,Consulting,small,Singapore,2023-06-14,True,,,10.0,professional,41,54914,1339.3658536585365,0,1015,565.54,1,Medium
+634,CoreDigital,Marketing,medium,Australia,2024-09-13,False,2024-12-11 04:29:02,Integration issues,7.0,professional,50,81526,1630.52,1,558,835.26,1,High Engagement
+635,Tidal Dynamics,Retail,enterprise,United States,2023-10-14,True,,,2.0,free,47,61552,1309.6170212765958,0,893,634.3199999999998,0,Medium
+636,QuarkIO,Insurance,medium,Singapore,2024-02-15,True,,,7.0,starter,35,61638,1761.0857142857142,0,769,630.38,0,Medium
+637,CoreStudio,Real Estate,small,India,2024-10-21,False,2025-09-23 00:50:19,Missing features,7.0,starter,31,40326,1300.8387096774193,1,520,415.65999999999997,1,Low Engagement
+638,Kite Ventures,Manufacturing,enterprise,United States,2024-10-19,True,,,7.0,professional,45,67856,1507.911111111111,0,522,696.5600000000001,1,High Engagement
+639,ZenHub,Manufacturing,small,United States,2024-04-10,False,2024-09-07 23:13:29,Not enough users,1.0,professional,50,87125,1742.5,1,714,891.2499999999999,1,High Engagement
+640,MistHub,Telecommunications,enterprise,India,2025-09-02,True,,,5.0,free,39,52972,1358.2564102564102,0,204,545.32,0,Low Engagement
+641,Zen Tech,Education,enterprise,France,2023-02-25,False,2025-01-20 16:54:59,Company closed,7.0,starter,28,31301,1117.892857142857,1,1124,324.2099999999999,1,Low Engagement
+642,KiteSoftware,Manufacturing,medium,Canada,2024-12-10,True,,,7.0,starter,41,62193,1516.9024390243903,0,470,638.3299999999999,1,Medium
+643,EdgePro,Real Estate,small,India,2025-07-07,True,,,9.0,professional,37,48984,1323.8918918918919,0,261,504.64,1,Low Engagement
+644,Nova Pro,E-commerce,medium,France,2023-07-15,True,,,0.0,professional,43,65919,1533.0,0,984,676.3900000000001,1,Medium
+645,BoltCloud,Media,enterprise,United States,2025-04-28,True,,,9.0,free,55,89253,1622.7818181818182,0,331,914.53,1,High Engagement
+646,LunaDynamics,Media,medium,Australia,2025-08-18,True,,,7.0,starter,54,86294,1598.037037037037,0,219,884.54,1,High Engagement
+647,Vine Hub,Real Estate,medium,United States,2023-08-05,True,,,7.0,starter,33,43544,1319.5151515151515,0,963,448.64,0,Low Engagement
+648,DriftCorp,Logistics,large,France,2025-06-19,True,,,10.0,professional,48,61990,1291.4583333333333,0,279,639.1,0,Medium
+649,Arc AI,Technology,small,United States,2023-06-24,True,,,7.0,professional,42,57564,1370.5714285714287,0,1005,592.4399999999999,1,Medium
+650,Peak Logic,Retail,small,Brazil,2023-11-22,True,,,3.0,free,44,58273,1324.3863636363637,0,854,600.33,1,Medium
+651,Ultra Software,Healthcare,small,United States,2024-07-10,True,,,7.0,starter,46,61879,1345.195652173913,0,623,637.1899999999999,1,Medium
+652,DriftStack,Marketing,small,United Kingdom,2025-04-06,True,,,7.0,starter,44,71273,1619.840909090909,0,353,730.33,0,High Engagement
+653,RushTech,Logistics,small,Singapore,2023-10-17,True,,,2.0,professional,35,45431,1298.0285714285715,0,890,468.30999999999995,1,Low Engagement
+654,Bolt Corp,Healthcare,medium,Singapore,2024-04-06,True,,,0.0,professional,41,59285,1445.9756097560976,0,718,609.25,0,Medium
+655,QuestVentures,Retail,small,United States,2024-06-18,True,,,7.0,free,48,75524,1573.4166666666667,0,645,774.44,1,High Engagement
+656,MistLabs,Media,medium,United States,2023-03-27,True,,,7.0,starter,46,68048,1479.304347826087,0,1094,698.88,1,High Engagement
+657,Flow Studio,Legal,medium,Singapore,2025-08-02,False,2025-09-17 19:01:29,Missing features,7.0,starter,34,36730,1080.2941176470588,1,235,380.9,0,Low Engagement
+658,ZenSystems,Insurance,medium,Germany,2024-03-09,True,,,6.0,professional,43,67815,1577.093023255814,0,746,695.35,1,High Engagement
+659,MistLogic,Real Estate,small,India,2023-09-17,True,,,9.0,professional,51,69694,1366.549019607843,0,920,717.3399999999999,0,High Engagement
+660,Nova Ops,Marketing,small,United States,2023-08-07,True,,,7.0,free,51,67160,1316.862745098039,0,961,691.9999999999999,1,High Engagement
+661,MistSoftware,Healthcare,medium,Germany,2024-10-23,True,,,7.0,starter,49,74780,1526.1224489795918,0,518,767.4,1,High Engagement
+662,Flux IO,Technology,small,Australia,2024-08-13,False,2024-09-25 20:29:33,,7.0,starter,32,48366,1511.4375,1,589,496.46,0,Low Engagement
+663,Peak Labs,Healthcare,medium,United States,2024-02-14,False,2024-11-13 05:59:55,Not enough users,7.0,professional,49,64049,1307.1224489795918,1,770,660.09,1,Medium
+664,FluxStack,Healthcare,enterprise,India,2023-11-27,True,,,7.0,professional,43,42156,980.3720930232558,0,849,438.76,0,Low Engagement
+665,Xenon Dynamics,Technology,large,United States,2023-12-04,True,,,7.0,free,37,47705,1289.3243243243244,0,842,491.85,1,Low Engagement
+666,Ion Ventures,Consulting,small,United States,2024-11-15,False,2025-07-07 21:29:06,Missing features,5.0,starter,50,72552,1451.04,1,495,745.52,1,High Engagement
+667,PulseOps,Retail,small,France,2024-04-24,True,,,3.0,starter,37,45681,1234.6216216216217,0,700,471.61,1,Low Engagement
+668,LinkHub,Retail,small,Germany,2023-08-13,True,,,7.0,professional,39,64571,1655.6666666666667,0,955,661.3100000000001,1,Medium
+669,Rush Corp,Finance,large,Germany,2023-09-04,False,2024-09-25 22:48:26,No longer needed,3.0,professional,33,50204,1521.3333333333333,1,933,515.24,1,Low Engagement
+670,Jade Tech,Marketing,medium,United Kingdom,2024-01-14,False,2025-06-30 19:11:08,Budget cuts,7.0,free,31,42196,1361.1612903225807,1,801,434.35999999999996,0,Low Engagement
+671,Luna Group,Education,medium,Brazil,2023-08-13,False,2023-11-06 10:32:36,Integration issues,0.0,starter,42,59330,1412.6190476190477,1,955,610.0999999999999,0,Medium
+672,RushPlatform,Legal,large,Australia,2023-06-25,True,,,6.0,starter,49,74814,1526.8163265306123,0,1004,767.74,1,High Engagement
+673,Glow Net,Real Estate,medium,France,2023-12-07,True,,,0.0,professional,41,56657,1381.878048780488,0,839,582.9699999999999,1,Medium
+674,Quark Tech,Finance,large,United States,2024-04-28,False,2024-06-10 12:11:18,Integration issues,7.0,professional,32,35310,1103.4375,1,696,365.9,0,Low Engagement
+675,OrbitDev,Insurance,small,United States,2024-07-12,True,,,7.0,free,42,62261,1482.404761904762,0,621,639.41,0,Medium
+676,WaveCloud,Telecommunications,medium,Singapore,2023-01-22,False,2024-11-19 09:47:56,Missing features,7.0,starter,38,62466,1643.842105263158,1,1158,639.86,1,Medium
+677,SageCorp,Legal,small,United Kingdom,2024-04-05,True,,,7.0,starter,49,68270,1393.265306122449,0,719,702.3,1,High Engagement
+678,QuarkOps,Marketing,medium,Brazil,2025-05-04,True,,,7.0,professional,44,58849,1337.4772727272727,0,325,606.09,1,Medium
+679,Rift Digital,Media,small,Brazil,2023-01-16,True,,,9.0,professional,42,68836,1638.952380952381,0,1164,705.16,0,High Engagement
+680,DataIO,Manufacturing,small,Singapore,2024-05-29,True,,,7.0,free,37,54514,1473.3513513513512,0,665,559.9399999999999,0,Low Engagement
+681,Unit Software,Manufacturing,medium,United States,2024-10-14,True,,,10.0,starter,43,69142,1607.953488372093,0,527,708.62,1,High Engagement
+682,KeenCorp,Marketing,enterprise,Brazil,2023-11-05,True,,,10.0,starter,28,52749,1883.892857142857,0,871,538.69,0,Low Engagement
+683,Core Net,Marketing,medium,Singapore,2024-04-17,False,2025-07-25 02:49:15,Too expensive,7.0,professional,36,44258,1229.388888888889,1,707,456.97999999999996,0,Low Engagement
+684,Tidal Platform,Real Estate,medium,India,2025-05-15,True,,,0.0,professional,33,44595,1351.3636363636363,0,314,459.15,0,Low Engagement
+685,Peak Systems,Marketing,medium,United States,2024-08-21,True,,,7.0,free,45,71236,1583.0222222222221,0,581,730.36,1,High Engagement
+686,SageSoftware,Media,large,Canada,2023-11-15,True,,,7.0,starter,41,61783,1506.9024390243903,0,861,634.23,0,Medium
+687,Edge Labs,Finance,medium,United States,2024-03-30,True,,,7.0,starter,44,61995,1408.9772727272727,0,725,637.55,0,Medium
+688,ZenIO,Retail,small,Japan,2023-05-30,True,,,9.0,professional,47,58523,1245.1702127659576,0,1030,604.03,0,Medium
+689,KiteDev,Media,small,Canada,2024-11-14,True,,,9.0,professional,36,47645,1323.4722222222222,0,496,490.84999999999997,0,Low Engagement
+690,HubVentures,Real Estate,small,United States,2023-12-30,True,,,9.0,free,47,86695,1844.5744680851064,0,816,885.75,1,High Engagement
+691,AcmeSolutions,Retail,enterprise,Japan,2024-11-02,False,2025-08-13 17:44:32,,3.0,starter,37,62662,1693.5675675675675,1,508,641.4199999999998,1,Medium
+692,RushHub,Telecommunications,medium,United States,2024-08-12,True,,,8.0,starter,41,70454,1718.3902439024391,0,590,720.9399999999999,0,High Engagement
+693,IonNet,Real Estate,small,Brazil,2024-11-12,False,2025-09-01 19:44:33,Not enough users,1.0,professional,49,70006,1428.6938775510205,1,498,719.66,1,High Engagement
+694,GridSolutions,Manufacturing,enterprise,Australia,2024-01-19,True,,,7.0,professional,42,73089,1740.2142857142858,0,796,747.6899999999999,1,High Engagement
+695,YieldDigital,Real Estate,medium,United Kingdom,2023-06-15,True,,,9.0,free,44,66123,1502.7954545454545,0,1014,678.8299999999999,1,Medium
+696,LinkLabs,Logistics,small,United Kingdom,2023-03-15,True,,,7.0,starter,47,62080,1320.8510638297873,0,1106,639.6,1,Medium
+697,EchoDev,Real Estate,medium,United States,2023-05-11,True,,,3.0,starter,42,86514,2059.8571428571427,0,1049,881.9399999999999,0,High Engagement
+698,DataGroup,Technology,small,Germany,2023-03-18,True,,,7.0,professional,43,70071,1629.5581395348838,0,1103,717.91,0,High Engagement
+699,Sage Systems,Real Estate,medium,Germany,2025-02-22,False,2025-06-11 07:35:32,Outgrew the platform,7.0,professional,43,60522,1407.4883720930231,1,396,622.4200000000001,1,Medium
+700,WarpOps,Technology,small,Canada,2023-03-14,True,,,8.0,free,46,52052,1131.5652173913043,0,1107,538.92,1,Low Engagement
+701,Cloud IO,Media,small,Singapore,2023-02-26,False,2024-01-26 17:54:26,Outgrew the platform,7.0,starter,53,85773,1618.3584905660377,1,1123,878.93,0,High Engagement
+702,RiftOps,Media,medium,United States,2023-04-29,True,,,7.0,starter,40,57602,1440.05,0,1061,592.02,0,Medium
+703,WaveSoftware,Telecommunications,small,United Kingdom,2025-04-01,False,2025-09-17 18:38:10,Missing features,7.0,professional,32,36524,1141.375,1,358,378.04,1,Low Engagement
+704,DataDigital,Education,small,India,2024-02-12,True,,,2.0,professional,31,45850,1479.032258064516,0,772,470.8999999999999,0,Low Engagement
+705,IrisSoftware,Legal,enterprise,India,2023-10-27,True,,,10.0,free,47,76066,1618.4255319148936,0,880,779.4599999999999,1,High Engagement
+706,TrekGroup,Healthcare,small,United States,2025-01-12,True,,,10.0,starter,38,62495,1644.6052631578948,0,437,640.15,0,Medium
+707,PeakHub,Healthcare,small,Canada,2023-03-28,False,2024-12-13 10:10:52,Not enough users,2.0,starter,45,72079,1601.7555555555555,1,1093,738.79,1,High Engagement
+708,Luna Ops,Manufacturing,medium,United States,2025-02-11,True,,,7.0,professional,42,69399,1652.357142857143,0,407,710.79,1,High Engagement
+709,UnitGroup,Manufacturing,enterprise,France,2025-08-12,True,,,7.0,professional,46,64426,1400.5652173913043,0,225,662.66,1,Medium
+710,BeamVentures,Insurance,medium,Germany,2023-01-16,True,,,7.0,free,47,84269,1792.9574468085107,0,1164,861.4899999999999,0,High Engagement
+711,FlowPlatform,Education,small,Brazil,2025-04-09,True,,,6.0,starter,33,45537,1379.909090909091,0,350,468.57,1,Low Engagement
+712,Cloud Studio,Consulting,large,Japan,2024-07-18,True,,,4.0,starter,28,47902,1710.7857142857142,0,615,490.21999999999997,0,Low Engagement
+713,Onyx Solutions,Finance,enterprise,Brazil,2025-05-31,True,,,8.0,professional,38,45319,1192.6052631578948,0,298,468.39,0,Low Engagement
+714,DataNet,Education,small,Singapore,2023-03-21,True,,,2.0,professional,40,64715,1617.875,0,1100,663.15,1,Medium
+715,Beam Cloud,Finance,small,India,2025-09-23,True,,,7.0,free,38,53694,1413.0,0,183,552.14,1,Low Engagement
+716,Mist Software,Insurance,small,Japan,2024-01-23,True,,,9.0,starter,37,58335,1576.6216216216217,0,792,598.15,1,Medium
+717,Edge Platform,Real Estate,medium,Brazil,2024-06-24,True,,,7.0,starter,45,51911,1153.5777777777778,0,639,537.1099999999999,1,Low Engagement
+718,Keen Cloud,Telecommunications,small,India,2025-09-22,False,2025-10-24 22:12:35,Not enough users,7.0,professional,53,85053,1604.7735849056603,1,184,871.73,0,High Engagement
+719,GlowTech,Logistics,medium,Brazil,2023-09-08,True,,,8.0,professional,57,82583,1448.8245614035088,0,929,848.63,0,High Engagement
+720,MistAnalytics,Marketing,small,United States,2025-06-21,True,,,7.0,free,49,77070,1572.857142857143,0,277,790.3,0,High Engagement
+721,Quark Hub,Media,large,Canada,2023-06-20,True,,,9.0,starter,37,58273,1574.945945945946,0,1009,597.53,1,Medium
+722,Sage Dynamics,E-commerce,large,Germany,2023-04-21,True,,,9.0,starter,55,76420,1389.4545454545455,0,1069,786.2,0,High Engagement
+723,CoreCorp,Legal,enterprise,Australia,2024-08-26,True,,,7.0,professional,44,55238,1255.409090909091,0,576,569.98,1,Medium
+724,JetLabs,Marketing,large,Singapore,2025-03-02,False,2025-07-25 11:29:21,Not enough users,4.0,professional,55,80257,1459.2181818181818,1,388,824.5699999999999,1,High Engagement
+725,SyncWorks,Insurance,small,United States,2023-10-12,True,,,7.0,free,48,79088,1647.6666666666667,0,895,810.08,1,High Engagement
+726,Kite Cloud,Telecommunications,small,Brazil,2024-07-19,True,,,7.0,starter,55,64593,1174.418181818182,0,614,667.93,1,Medium
+727,MistAI,Media,medium,United Kingdom,2024-08-07,True,,,4.0,starter,47,60622,1289.8297872340424,0,595,625.02,1,Medium
+728,HubHQ,Consulting,small,United States,2025-04-02,False,2025-10-03 01:08:25,Missing features,7.0,professional,43,54843,1275.4186046511627,1,357,565.63,1,Medium
+729,Sage Works,Telecommunications,small,Australia,2025-06-17,True,,,7.0,professional,43,62215,1446.860465116279,0,281,639.35,1,Medium
+730,Echo Digital,Consulting,enterprise,United States,2025-05-27,True,,,7.0,free,46,60180,1308.2608695652175,0,302,620.1999999999999,1,Medium
+731,Yield Stack,Real Estate,small,Singapore,2025-06-15,True,,,9.0,starter,47,69214,1472.6382978723404,0,283,710.9399999999999,1,High Engagement
+732,SyncCorp,Marketing,small,Singapore,2024-02-12,True,,,7.0,starter,47,64583,1374.1063829787233,0,772,664.63,1,Medium
+733,FluxGroup,E-commerce,small,Germany,2025-03-01,True,,,7.0,professional,35,67191,1919.7428571428572,0,389,685.91,1,Medium
+734,KeenSolutions,Insurance,large,United States,2023-01-22,True,,,8.0,professional,42,67066,1596.8095238095239,0,1158,687.4599999999999,1,Medium
+735,ZealHub,Logistics,small,Japan,2025-01-05,True,,,7.0,free,45,62981,1399.5777777777778,0,444,647.8100000000001,0,Medium
+736,AcmeAI,Insurance,medium,United States,2023-08-24,True,,,7.0,starter,44,70736,1607.6363636363637,0,944,724.96,1,High Engagement
+737,ZenDigital,Telecommunications,small,United States,2025-01-30,True,,,7.0,starter,39,69371,1778.7435897435898,0,419,709.3100000000001,0,High Engagement
+738,GridPro,Manufacturing,small,Brazil,2024-04-14,True,,,8.0,professional,47,73959,1573.595744680851,0,710,758.39,1,High Engagement
+739,YieldCloud,E-commerce,medium,Japan,2023-01-18,True,,,7.0,professional,39,62249,1596.128205128205,0,1162,638.09,0,Medium
+740,CorePlatform,Technology,medium,United Kingdom,2025-04-09,True,,,8.0,free,33,37812,1145.8181818181818,0,350,391.32,1,Low Engagement
+741,Jet Logic,Real Estate,enterprise,Canada,2023-09-16,True,,,7.0,starter,47,39932,849.6170212765958,0,921,418.12,1,Low Engagement
+742,CloudWorks,Real Estate,medium,United States,2023-11-17,True,,,7.0,starter,45,57000,1266.6666666666667,0,859,588.0,1,Medium
+743,GlowDynamics,Legal,small,United States,2025-02-05,False,2025-05-22 15:35:58,Not enough users,7.0,professional,37,53871,1455.972972972973,1,413,553.51,1,Low Engagement
+744,CloudCorp,Logistics,enterprise,Japan,2023-05-01,True,,,10.0,professional,43,62835,1461.2790697674418,0,1059,645.5500000000001,1,Medium
+745,NovaGroup,Marketing,medium,Brazil,2025-01-02,True,,,7.0,free,57,68532,1202.3157894736842,0,447,708.12,1,High Engagement
+746,EchoTech,Technology,small,France,2024-10-01,True,,,6.0,starter,43,58706,1365.2558139534883,0,540,604.26,0,Medium
+747,Meta Analytics,Education,enterprise,Australia,2024-07-28,True,,,7.0,starter,42,67618,1609.952380952381,0,605,692.9799999999999,1,High Engagement
+748,Nova Analytics,Finance,small,Brazil,2025-03-01,True,,,7.0,professional,52,88164,1695.4615384615386,0,389,902.4399999999999,1,High Engagement
+749,Orbit Software,Healthcare,enterprise,Brazil,2025-09-20,False,2025-10-26 05:02:41,,5.0,professional,53,86019,1623.0,1,186,881.3900000000001,0,High Engagement
+750,TidalDev,E-commerce,medium,Australia,2023-11-21,True,,,7.0,free,44,64030,1455.2272727272727,0,855,657.9000000000001,0,Medium
+751,Xenon HQ,Insurance,large,India,2023-07-03,True,,,7.0,starter,45,68578,1523.9555555555555,0,996,703.78,0,High Engagement
+752,AcmeVentures,Healthcare,small,Germany,2024-02-12,False,2025-09-04 05:02:32,,4.0,starter,37,61254,1655.5135135135135,1,772,627.3399999999999,1,Medium
+753,TrekIO,Logistics,medium,Canada,2023-02-09,True,,,7.0,professional,25,42603,1704.12,0,1140,436.03,0,Low Engagement
+754,Ion Tech,Manufacturing,enterprise,United States,2023-10-12,True,,,8.0,professional,35,48704,1391.5428571428572,0,895,501.03999999999996,1,Low Engagement
+755,VertexOps,Marketing,large,United States,2024-11-14,True,,,9.0,free,39,39805,1020.6410256410256,0,496,413.65,0,Low Engagement
+756,Core AI,Education,medium,United Kingdom,2024-07-28,True,,,8.0,starter,37,43300,1170.2702702702702,0,605,447.79999999999995,1,Low Engagement
+757,Link Stack,Technology,enterprise,United States,2025-08-23,True,,,7.0,starter,41,44423,1083.4878048780488,0,214,460.62999999999994,1,Low Engagement
+758,VineHub,Education,small,Australia,2025-05-05,False,2025-07-12 16:27:14,No longer needed,7.0,professional,37,54512,1473.2972972972973,1,324,559.92,1,Low Engagement
+759,LinkStudio,Logistics,medium,Canada,2024-07-04,True,,,7.0,professional,33,41569,1259.6666666666667,0,629,428.89,1,Low Engagement
+760,SyncSoftware,Media,medium,France,2023-09-25,False,2024-01-22 13:18:50,Outgrew the platform,7.0,free,37,56842,1536.2702702702702,1,912,583.2199999999999,0,Medium
+761,EchoDigital,Marketing,small,Brazil,2025-06-09,True,,,7.0,starter,41,62717,1529.6829268292684,0,289,643.5699999999999,1,Medium
+762,Wave Cloud,Finance,medium,Japan,2024-12-12,True,,,9.0,starter,43,65820,1530.6976744186047,0,468,675.4,0,Medium
+763,CloudPlatform,Telecommunications,medium,United States,2023-06-17,True,,,7.0,professional,33,29475,893.1818181818181,0,1012,307.95,0,Low Engagement
+764,Quest Works,Insurance,small,United States,2024-04-16,False,2024-09-07 13:25:54,Missing features,7.0,professional,32,44036,1376.125,1,708,453.15999999999997,0,Low Engagement
+765,Nova Corp,Healthcare,large,United Kingdom,2023-12-19,False,2025-03-20 01:33:24,,1.0,free,47,71456,1520.340425531915,1,827,733.36,1,High Engagement
+766,QuestLogic,Legal,small,United States,2025-07-08,True,,,7.0,starter,31,42169,1360.2903225806451,0,260,434.09,1,Low Engagement
+767,Mist Solutions,Insurance,small,India,2024-10-23,True,,,2.0,starter,44,72723,1652.7954545454545,0,518,744.8299999999999,0,High Engagement
+768,BeamTech,Logistics,small,Australia,2025-09-08,True,,,7.0,professional,30,50759,1691.9666666666667,0,198,519.5899999999999,1,Low Engagement
+769,UnitSystems,Manufacturing,enterprise,United States,2024-10-31,True,,,9.0,professional,62,76619,1235.7903225806451,0,510,790.9899999999999,1,High Engagement
+770,BeamAnalytics,Healthcare,medium,Canada,2023-04-25,True,,,7.0,free,25,34175,1367.0,0,1065,351.75,0,Low Engagement
+771,Vertex Net,Real Estate,small,United Kingdom,2023-10-16,False,2025-09-19 02:46:02,Not enough users,0.0,starter,46,71055,1544.6739130434783,1,891,728.9499999999999,0,High Engagement
+772,SyncHub,Media,small,United States,2024-09-02,False,2024-10-30 10:30:13,Outgrew the platform,7.0,starter,46,72708,1580.608695652174,1,569,745.4799999999999,1,High Engagement
+773,Flux Corp,Telecommunications,small,India,2023-02-11,False,2024-10-12 02:49:02,Too expensive,10.0,professional,48,78351,1632.3125,1,1138,802.7099999999999,0,High Engagement
+774,YieldDev,Healthcare,small,Singapore,2025-01-30,True,,,7.0,professional,39,53060,1360.5128205128206,0,419,546.2,1,Low Engagement
+775,HubSoftware,Education,medium,Japan,2023-08-09,True,,,9.0,free,42,50409,1200.2142857142858,0,959,520.89,1,Low Engagement
+776,Arc Software,Technology,enterprise,Australia,2023-08-19,False,2024-05-27 03:08:50,Missing features,1.0,starter,39,51905,1330.8974358974358,1,949,534.65,0,Low Engagement
+777,LinkCorp,Marketing,medium,Australia,2023-06-05,True,,,7.0,starter,37,46628,1260.2162162162163,0,1024,481.08,0,Low Engagement
+778,Yield Analytics,Manufacturing,small,Singapore,2023-03-27,True,,,7.0,professional,47,64260,1367.2340425531916,0,1094,661.4,0,Medium
+779,TidalCloud,Consulting,large,Canada,2024-03-01,True,,,10.0,professional,49,68553,1399.0408163265306,0,754,705.13,1,High Engagement
+780,IonLogic,Retail,small,United States,2023-06-12,True,,,7.0,free,47,63763,1356.659574468085,0,1017,656.43,0,Medium
+781,JadeCorp,E-commerce,medium,Brazil,2024-06-29,True,,,7.0,starter,36,65281,1813.361111111111,0,634,667.2099999999999,1,Medium
+782,Core Solutions,Telecommunications,enterprise,United States,2024-11-30,True,,,8.0,starter,43,60672,1410.9767441860465,0,480,623.9200000000001,1,Medium
+783,Nexus Dev,Healthcare,medium,Brazil,2024-10-02,True,,,7.0,professional,43,71343,1659.139534883721,0,539,730.63,1,High Engagement
+784,TrekSoftware,Education,small,United States,2023-09-05,True,,,7.0,professional,42,60199,1433.3095238095239,0,932,618.79,1,Medium
+785,MistWorks,Telecommunications,small,United Kingdom,2024-04-26,True,,,7.0,free,38,58636,1543.0526315789473,0,698,601.5600000000001,1,Medium
+786,Zeal Group,Logistics,medium,France,2025-04-28,True,,,7.0,starter,47,75378,1603.787234042553,0,331,772.5799999999999,1,High Engagement
+787,UnitSolutions,Logistics,small,United States,2023-03-17,True,,,7.0,starter,38,49804,1310.6315789473683,0,1104,513.24,0,Low Engagement
+788,WarpAnalytics,Legal,medium,India,2023-05-24,False,2024-09-13 01:27:57,Too expensive,2.0,professional,41,61515,1500.3658536585365,1,1036,631.55,1,Medium
+789,TrekSolutions,Education,medium,France,2023-10-27,True,,,5.0,professional,33,46498,1409.030303030303,0,880,478.18,0,Low Engagement
+790,Acme Analytics,Marketing,large,Japan,2024-10-21,False,2025-10-17 02:54:20,Outgrew the platform,2.0,free,42,54085,1287.7380952380952,1,520,557.6499999999999,0,Low Engagement
+791,EchoSolutions,Manufacturing,small,Singapore,2025-03-07,True,,,5.0,starter,53,81050,1529.245283018868,0,383,831.6999999999999,1,High Engagement
+792,Onyx Systems,Marketing,medium,United States,2025-09-20,True,,,8.0,starter,44,55614,1263.9545454545455,0,186,573.74,1,Medium
+793,Peak Platform,E-commerce,large,France,2025-01-30,False,2025-03-25 17:26:14,No longer needed,0.0,professional,30,48735,1624.5,1,419,499.34999999999997,1,Low Engagement
+794,PulseVentures,Consulting,medium,United States,2023-04-30,True,,,3.0,professional,40,71026,1775.65,0,1060,726.26,1,High Engagement
+795,Acme Ventures,Manufacturing,enterprise,United States,2023-01-01,True,,,6.0,free,50,61550,1231.0,0,1179,635.4999999999999,1,Medium
+796,Iris Platform,Marketing,small,Singapore,2023-11-23,True,,,7.0,starter,44,61898,1406.7727272727273,0,853,636.58,1,Medium
+797,EdgeHub,Education,small,Canada,2025-02-20,True,,,6.0,starter,43,70639,1642.7674418604652,0,398,723.59,1,High Engagement
+798,NexusSoftware,Finance,small,United States,2023-06-10,True,,,7.0,professional,36,63902,1775.0555555555557,0,1019,653.42,0,Medium
+799,Quark IO,Telecommunications,enterprise,Germany,2024-03-11,True,,,7.0,professional,41,49792,1214.439024390244,0,744,514.3199999999999,0,Low Engagement
+800,Arc Studio,Logistics,enterprise,United States,2025-01-03,True,,,7.0,free,42,50823,1210.0714285714287,0,446,525.03,0,Low Engagement
+801,UltraCorp,Marketing,medium,Japan,2023-04-20,False,2024-01-24 04:48:52,Company closed,7.0,starter,41,68065,1660.121951219512,1,1070,697.05,1,High Engagement
+802,CloudHub,Legal,large,Canada,2024-10-16,True,,,7.0,starter,49,71258,1454.2448979591836,0,525,732.1800000000001,1,High Engagement
+803,Vine Tech,Marketing,enterprise,France,2024-07-29,False,2025-03-06 11:21:23,Company closed,6.0,professional,37,57155,1544.7297297297298,1,604,586.3499999999999,0,Medium
+804,Zeal Tech,Retail,enterprise,France,2023-08-08,False,2025-09-03 12:28:25,Missing features,2.0,professional,31,40412,1303.6129032258063,1,960,416.5199999999999,0,Low Engagement
+805,Arc Corp,Manufacturing,enterprise,Canada,2024-08-02,True,,,7.0,free,48,68834,1434.0416666666667,0,600,707.5400000000001,0,High Engagement
+806,Vertex Stack,Healthcare,large,United States,2024-06-09,True,,,10.0,starter,44,65536,1489.4545454545455,0,654,672.96,0,Medium
+807,WarpTech,Manufacturing,enterprise,Germany,2023-03-16,False,2025-09-24 13:53:47,Company closed,6.0,starter,44,74514,1693.5,1,1105,762.74,1,High Engagement
+808,BoltLogic,Technology,medium,Australia,2024-08-21,True,,,7.0,professional,51,82943,1626.3333333333333,0,581,849.83,1,High Engagement
+809,Zeal Digital,E-commerce,small,United States,2024-07-07,True,,,9.0,professional,38,59829,1574.4473684210527,0,626,613.49,1,Medium
+810,Kite Corp,Education,small,United Kingdom,2025-08-28,True,,,9.0,free,42,79936,1903.2380952380952,0,209,816.16,1,High Engagement
+811,Yield Ventures,Retail,small,United States,2023-08-03,False,2025-09-30 19:17:01,,7.0,starter,42,53868,1282.5714285714287,1,965,555.4799999999999,1,Low Engagement
+812,BoltLabs,Manufacturing,medium,United States,2024-10-29,True,,,7.0,starter,46,65637,1426.891304347826,0,512,674.77,1,Medium
+813,EchoLabs,Education,large,Singapore,2024-06-15,False,2025-07-14 21:56:36,,4.0,professional,42,54601,1300.0238095238096,1,648,562.81,0,Medium
+814,Nexus Corp,Retail,small,Australia,2025-08-05,False,2025-09-19 18:21:29,Too expensive,1.0,professional,28,28766,1027.357142857143,1,232,298.85999999999996,1,Low Engagement
+815,Echo AI,Legal,enterprise,United States,2023-04-13,False,2024-04-22 22:50:45,Switched to competitor,0.0,free,58,70358,1213.0689655172414,1,1077,726.7800000000001,1,High Engagement
+816,Mist Stack,Technology,small,Canada,2024-11-15,True,,,9.0,starter,36,43129,1198.0277777777778,0,495,445.69,1,Low Engagement
+817,IonPlatform,Insurance,small,United Kingdom,2023-04-18,True,,,9.0,starter,46,65222,1417.8695652173913,0,1072,670.6199999999999,1,Medium
+818,KeenAnalytics,Finance,small,Australia,2025-03-29,True,,,5.0,professional,31,47860,1543.8709677419354,0,361,490.99999999999994,1,Low Engagement
+819,AcmeDigital,Retail,enterprise,United Kingdom,2023-07-12,True,,,7.0,professional,35,62822,1794.9142857142858,0,987,642.2199999999999,0,Medium
+820,CoreSoftware,Education,medium,Canada,2025-07-02,False,2025-09-03 02:32:52,,7.0,free,41,61177,1492.121951219512,1,266,628.17,1,Medium
+821,VertexHub,Healthcare,enterprise,India,2024-04-13,True,,,8.0,starter,44,61744,1403.2727272727273,0,711,635.04,0,Medium
+822,GlowSolutions,Telecommunications,medium,United Kingdom,2023-12-29,True,,,7.0,starter,32,44484,1390.125,0,817,457.64,0,Low Engagement
+823,IrisStudio,Legal,medium,United States,2025-08-10,True,,,10.0,professional,41,72807,1775.780487804878,0,227,744.47,0,High Engagement
+824,Zen Cloud,Manufacturing,medium,Australia,2023-09-15,True,,,7.0,professional,53,72273,1363.6415094339623,0,922,743.93,1,High Engagement
+825,KiteHub,E-commerce,medium,United States,2025-09-13,True,,,7.0,free,57,91560,1606.3157894736842,0,193,938.4,0,High Engagement
+826,UltraLabs,Media,small,Japan,2023-05-08,True,,,7.0,starter,31,46365,1495.6451612903227,0,1052,476.04999999999995,0,Low Engagement
+827,VertexAnalytics,Technology,medium,Germany,2023-08-19,True,,,9.0,starter,62,95643,1542.6290322580646,0,949,981.2299999999999,1,High Engagement
+828,OnyxSystems,Education,enterprise,France,2025-05-06,True,,,0.0,professional,42,69171,1646.9285714285713,0,323,708.5099999999999,0,High Engagement
+829,Grid Ventures,Retail,enterprise,Singapore,2024-11-19,True,,,7.0,professional,48,62729,1306.8541666666667,0,491,646.49,1,Medium
+830,Peak HQ,Retail,medium,Brazil,2023-01-27,True,,,8.0,free,44,71340,1621.3636363636363,0,1153,731.0,0,High Engagement
+831,BoltPro,Telecommunications,small,India,2025-03-13,False,2025-10-06 22:46:34,,7.0,starter,55,95314,1732.9818181818182,1,377,975.1399999999999,0,High Engagement
+832,WarpStudio,Finance,enterprise,Canada,2023-11-10,False,2025-06-22 17:56:58,Switched to competitor,7.0,starter,37,39791,1075.4324324324325,1,866,412.71,1,Low Engagement
+833,NexusIO,Insurance,medium,United Kingdom,2025-02-11,False,2025-05-17 10:56:11,Company closed,1.0,professional,45,74977,1666.1555555555556,1,407,767.7699999999999,1,High Engagement
+834,Trek Group,Telecommunications,large,Australia,2025-08-01,True,,,7.0,professional,41,53958,1316.0487804878048,0,236,555.9799999999999,1,Low Engagement
+835,Orbit Net,E-commerce,small,United Kingdom,2023-01-22,True,,,7.0,free,45,71061,1579.1333333333334,0,1158,728.6099999999999,0,High Engagement
+836,Xenon Analytics,Manufacturing,small,India,2025-04-27,True,,,8.0,starter,51,57568,1128.7843137254902,0,332,596.0799999999999,1,Medium
+837,Mist Platform,Legal,small,France,2024-08-11,True,,,7.0,starter,41,57029,1390.9512195121952,0,591,586.6899999999999,1,Medium
+838,Core Dynamics,Logistics,small,India,2023-10-10,True,,,7.0,professional,38,53794,1415.6315789473683,0,897,553.1400000000001,0,Low Engagement
+839,TrekHub,Manufacturing,small,Singapore,2025-03-28,True,,,7.0,professional,42,69297,1649.9285714285713,0,362,709.77,0,High Engagement
+840,ZealDynamics,Real Estate,small,United States,2023-03-14,True,,,9.0,free,47,65877,1401.6382978723404,0,1107,677.5699999999999,0,Medium
+841,PulseGroup,Finance,enterprise,United States,2025-08-26,True,,,7.0,starter,41,51815,1263.780487804878,0,211,534.55,1,Low Engagement
+842,Tidal Studio,Finance,large,Australia,2024-10-24,True,,,9.0,starter,40,58294,1457.35,0,517,598.94,0,Medium
+843,Jade AI,Logistics,small,United States,2023-11-10,False,2025-02-23 05:45:13,Integration issues,0.0,professional,38,55593,1462.9736842105262,1,866,571.13,1,Medium
+844,MetaStack,Finance,medium,United Kingdom,2023-07-01,True,,,7.0,professional,45,60217,1338.1555555555556,0,998,620.17,0,Medium
+845,CoreLabs,Telecommunications,medium,United States,2023-06-21,True,,,8.0,free,43,65832,1530.9767441860465,0,1008,675.5200000000001,1,Medium
+846,YieldHQ,Logistics,medium,United States,2024-02-18,False,2024-05-03 12:50:02,Not enough users,7.0,starter,46,60442,1313.9565217391305,1,766,622.8199999999999,1,Medium
+847,HiveTech,Marketing,medium,Brazil,2023-10-17,True,,,5.0,starter,38,50479,1328.3947368421052,0,890,519.99,0,Low Engagement
+848,ZenCorp,Consulting,small,Canada,2025-03-16,True,,,7.0,professional,31,44508,1435.741935483871,0,374,457.47999999999996,1,Low Engagement
+849,Flow Cloud,Telecommunications,medium,France,2023-02-18,True,,,6.0,professional,39,57489,1474.076923076923,0,1131,590.49,1,Medium
+850,RiftCorp,Media,enterprise,United States,2025-08-30,False,2025-10-09 18:08:39,,5.0,free,44,61009,1386.5681818181818,1,207,627.69,1,Medium
+851,NovaVentures,Technology,small,Australia,2025-07-26,True,,,7.0,starter,40,58397,1459.925,0,242,599.9699999999999,0,Medium
+852,OrbitStudio,Manufacturing,small,United States,2024-12-28,True,,,7.0,starter,38,63858,1680.4736842105262,0,452,653.78,0,Medium
+853,PeakPro,Manufacturing,large,United States,2024-05-14,True,,,8.0,professional,35,49546,1415.6,0,680,509.46,1,Low Engagement
+854,VineAnalytics,Legal,large,Australia,2023-05-03,True,,,7.0,professional,38,57897,1523.6052631578948,0,1057,594.1700000000001,0,Medium
+855,FlowDynamics,E-commerce,small,Japan,2023-07-08,False,2023-11-19 16:52:05,Missing features,2.0,free,42,68120,1621.904761904762,1,991,697.9999999999999,1,High Engagement
+856,QuestDev,E-commerce,enterprise,United Kingdom,2023-09-14,True,,,5.0,starter,45,57283,1272.9555555555555,0,923,590.83,1,Medium
+857,Sync Dev,Healthcare,small,United States,2023-03-13,True,,,7.0,starter,41,62999,1536.560975609756,0,1108,646.39,1,Medium
+858,Ultra AI,Healthcare,large,United States,2023-11-26,True,,,3.0,professional,40,56396,1409.9,0,850,579.9599999999999,0,Medium
+859,Orbit Hub,Logistics,small,Brazil,2024-10-22,True,,,7.0,professional,43,54970,1278.3720930232557,0,519,566.9,0,Medium
+860,Flux Group,Education,small,Singapore,2023-08-18,False,2025-01-23 20:16:41,,10.0,free,51,70380,1380.0,1,950,724.1999999999999,1,High Engagement
+861,KiteStudio,Manufacturing,enterprise,Germany,2024-02-16,False,2025-07-16 14:48:17,Company closed,2.0,starter,31,42480,1370.3225806451612,1,768,437.2,0,Low Engagement
+862,Nova Net,E-commerce,medium,United Kingdom,2025-02-21,True,,,6.0,starter,50,69777,1395.54,0,397,717.77,1,High Engagement
+863,TidalHub,Manufacturing,small,United Kingdom,2024-03-18,False,2025-03-27 01:45:07,Too expensive,7.0,professional,48,64347,1340.5625,1,737,662.6700000000001,1,Medium
+864,Zen Ventures,Insurance,enterprise,United Kingdom,2024-05-13,True,,,7.0,professional,39,42794,1097.2820512820513,0,681,443.54,1,Low Engagement
+865,FlowWorks,Marketing,small,France,2024-08-20,True,,,6.0,free,48,73032,1521.5,0,582,749.5200000000001,0,High Engagement
+866,Jade Solutions,Telecommunications,small,United States,2024-10-05,True,,,7.0,starter,46,61253,1331.5869565217392,0,536,630.93,1,Medium
+867,HubOps,Telecommunications,medium,United States,2025-02-24,False,2025-08-13 17:39:56,Not enough users,1.0,starter,48,81177,1691.1875,1,394,830.97,1,High Engagement
+868,Tidal Ops,Manufacturing,small,United States,2025-08-29,True,,,10.0,professional,34,50680,1490.5882352941176,0,208,520.4,1,Low Engagement
+869,BoltGroup,Manufacturing,small,India,2023-01-25,True,,,7.0,professional,41,57001,1390.2682926829268,0,1155,586.41,1,Medium
+870,QuarkHQ,Marketing,small,Germany,2023-05-14,True,,,7.0,free,42,57534,1369.857142857143,0,1046,592.1399999999999,1,Medium
+871,Yield Software,Telecommunications,medium,Australia,2025-04-02,True,,,7.0,starter,31,48092,1551.3548387096773,0,357,493.31999999999994,0,Low Engagement
+872,Meta IO,Education,small,United States,2025-07-06,False,2025-10-22 17:11:46,No longer needed,7.0,starter,47,70969,1509.9787234042553,1,262,728.4899999999999,1,High Engagement
+873,EdgeLabs,Legal,enterprise,India,2023-12-05,True,,,4.0,professional,45,56446,1254.3555555555556,0,841,582.4599999999999,1,Medium
+874,MetaPro,Finance,small,France,2023-03-23,True,,,7.0,professional,39,60013,1538.7948717948718,0,1098,615.73,0,Medium
+875,JetDynamics,E-commerce,large,United States,2023-08-22,False,2025-01-26 10:47:34,Integration issues,2.0,free,33,36390,1102.7272727272727,1,946,377.09999999999997,0,Low Engagement
+876,Wave Pro,E-commerce,medium,United States,2024-05-20,True,,,7.0,starter,46,64757,1407.7608695652175,0,674,665.9699999999999,1,Medium
+877,FlowOps,Legal,medium,United States,2024-09-12,True,,,6.0,starter,40,59019,1475.475,0,559,606.1899999999999,1,Medium
+878,EchoStudio,Insurance,medium,India,2024-02-24,True,,,10.0,professional,43,58658,1364.139534883721,0,760,603.78,1,Medium
+879,DriftHQ,Finance,large,Australia,2024-10-09,False,2025-03-30 00:39:53,Too expensive,6.0,professional,39,57022,1462.1025641025642,1,532,585.82,0,Medium
+880,JetVentures,E-commerce,small,United States,2023-06-12,True,,,7.0,free,54,87996,1629.5555555555557,0,1017,901.56,1,High Engagement
+881,OrbitSoftware,Legal,medium,Australia,2023-03-10,True,,,7.0,starter,50,78214,1564.28,0,1111,802.14,0,High Engagement
+882,JetPlatform,Consulting,enterprise,United Kingdom,2023-11-15,True,,,4.0,starter,36,64650,1795.8333333333333,0,861,660.9,0,Medium
+883,OrbitWorks,Telecommunications,medium,Germany,2025-09-15,True,,,7.0,professional,41,59250,1445.121951219512,0,191,608.9,0,Medium
+884,PulseIO,Telecommunications,small,India,2024-05-17,True,,,7.0,professional,35,38407,1097.3428571428572,0,677,398.07,0,Low Engagement
+885,Jet Studio,Retail,enterprise,United States,2023-05-30,True,,,7.0,free,51,73367,1438.5686274509803,0,1030,754.0699999999999,0,High Engagement
+886,Mist Group,Healthcare,small,France,2025-03-20,True,,,7.0,starter,49,81195,1657.0408163265306,0,370,831.55,1,High Engagement
+887,Sync Labs,Technology,large,Singapore,2024-01-27,True,,,9.0,starter,45,54637,1214.1555555555556,0,788,564.37,0,Medium
+888,Ultra Dynamics,Consulting,small,United States,2024-02-10,False,2025-06-30 04:40:40,,1.0,professional,29,41350,1425.8620689655172,1,774,425.09999999999997,1,Low Engagement
+889,GlowAI,Legal,small,Canada,2023-08-29,False,2024-07-03 20:47:39,Company closed,2.0,professional,44,55878,1269.9545454545455,1,939,576.38,0,Medium
+890,Flow Software,Consulting,small,United States,2024-10-20,True,,,2.0,free,43,70575,1641.2790697674418,0,521,722.95,0,High Engagement
+891,WarpPlatform,Retail,small,Japan,2025-02-22,True,,,8.0,starter,42,66419,1581.404761904762,0,396,680.9899999999999,0,Medium
+892,Link AI,E-commerce,small,Brazil,2025-04-28,False,2025-07-08 07:37:08,No longer needed,8.0,starter,38,54269,1428.1315789473683,1,331,557.89,1,Low Engagement
+893,RushDynamics,Manufacturing,small,United Kingdom,2024-10-28,True,,,8.0,professional,36,47925,1331.25,0,513,493.65,1,Low Engagement
+894,Yield Systems,Legal,enterprise,United Kingdom,2025-04-17,True,,,8.0,professional,44,46608,1059.2727272727273,0,342,483.67999999999995,0,Low Engagement
+895,Bolt Cloud,Technology,small,United States,2024-04-13,True,,,7.0,free,40,59971,1499.275,0,711,615.7099999999999,0,Medium
+896,FluxIO,Education,enterprise,Singapore,2024-09-26,False,2024-10-30 08:30:09,Poor support experience,7.0,starter,38,50688,1333.8947368421052,1,545,522.0799999999999,0,Low Engagement
+897,CoreLogic,Finance,small,United States,2024-03-03,True,,,1.0,starter,48,58254,1213.625,0,752,601.74,1,Medium
+898,Nova Systems,Telecommunications,large,France,2023-04-26,False,2024-05-24 18:05:01,Not enough users,7.0,professional,42,58035,1381.7857142857142,1,1064,597.15,0,Medium
+899,Rift Logic,Technology,small,Canada,2023-02-15,True,,,7.0,professional,39,52944,1357.5384615384614,0,1134,545.04,1,Low Engagement
+900,Rush Software,E-commerce,large,Canada,2024-03-21,True,,,7.0,free,52,82137,1579.5576923076924,0,734,842.17,1,High Engagement
+901,Xenon Tech,Real Estate,small,Canada,2024-07-07,False,2025-05-02 08:35:31,Budget cuts,2.0,starter,37,58230,1573.7837837837837,1,626,597.0999999999999,1,Medium
+902,Rift Hub,Telecommunications,medium,Singapore,2023-05-21,True,,,7.0,starter,46,61708,1341.4782608695652,0,1039,635.48,1,Medium
+903,OnyxDigital,Media,large,France,2024-02-10,False,2025-01-30 10:16:47,Switched to competitor,7.0,professional,41,54580,1331.219512195122,1,774,562.1999999999999,0,Medium
+904,QuarkDynamics,Finance,large,United Kingdom,2025-03-27,True,,,7.0,professional,41,57187,1394.8048780487804,0,363,588.27,1,Medium
+905,OrbitVentures,Manufacturing,large,United States,2025-07-03,True,,,3.0,free,28,35583,1270.8214285714287,0,265,367.03,1,Low Engagement
+906,EdgeNet,E-commerce,enterprise,Australia,2023-02-01,True,,,9.0,starter,59,92462,1567.1525423728813,0,1148,948.2199999999999,1,High Engagement
+907,EdgeAnalytics,Healthcare,medium,India,2023-08-02,True,,,7.0,starter,38,62336,1640.421052631579,0,966,638.5600000000001,0,Medium
+908,OnyxGroup,Logistics,medium,United States,2024-01-28,True,,,7.0,professional,45,72331,1607.3555555555556,0,787,741.31,1,High Engagement
+909,SageVentures,Marketing,large,Canada,2024-07-10,False,2025-02-15 14:23:31,,7.0,professional,27,37458,1387.3333333333333,1,623,385.38,0,Low Engagement
+910,DriftLogic,E-commerce,medium,Canada,2024-02-25,False,2025-09-08 03:23:57,No longer needed,5.0,free,39,53650,1375.6410256410256,1,759,552.1,1,Low Engagement
+911,Luna HQ,Education,large,Brazil,2023-05-01,True,,,10.0,starter,33,42524,1288.6060606060605,0,1059,438.44,0,Low Engagement
+912,Vertex Corp,Healthcare,large,United States,2025-02-01,True,,,7.0,starter,54,69594,1288.7777777777778,0,417,717.5400000000001,1,High Engagement
+913,Vertex Ops,Real Estate,enterprise,Canada,2023-05-23,False,2023-07-28 18:47:14,Not enough users,6.0,professional,45,66859,1485.7555555555555,1,1037,686.5899999999999,1,Medium
+914,RushCorp,Manufacturing,small,United States,2025-07-30,True,,,7.0,professional,55,74991,1363.4727272727273,0,238,771.91,1,High Engagement
+915,Keen Solutions,Logistics,small,Canada,2024-11-03,False,2025-05-12 11:49:22,Switched to competitor,1.0,free,40,65715,1642.875,1,507,673.15,1,Medium
+916,TidalDigital,Manufacturing,small,India,2023-01-10,True,,,7.0,starter,33,50443,1528.5757575757575,0,1170,517.63,1,Low Engagement
+917,MetaOps,Consulting,small,United States,2023-05-11,True,,,9.0,starter,41,62893,1533.9756097560976,0,1049,645.3299999999999,1,Medium
+918,PulseStack,Retail,large,India,2023-11-25,True,,,8.0,professional,50,84811,1696.22,0,851,868.11,0,High Engagement
+919,OrbitPro,Consulting,medium,Japan,2023-10-22,True,,,8.0,professional,41,65390,1594.878048780488,0,885,670.3,1,Medium
+920,Rush Logic,Education,medium,Singapore,2025-05-25,True,,,7.0,free,42,55252,1315.5238095238096,0,304,569.3199999999999,1,Medium
+921,Flux Works,Media,medium,Brazil,2024-08-31,True,,,10.0,starter,41,45641,1113.1951219512196,0,571,472.80999999999995,1,Low Engagement
+922,HiveOps,Education,medium,Australia,2024-12-05,True,,,7.0,starter,44,78661,1787.75,0,475,804.21,0,High Engagement
+923,TrekDynamics,E-commerce,enterprise,Canada,2023-07-30,True,,,7.0,professional,41,64082,1562.9756097560976,0,969,657.2199999999999,1,Medium
+924,LunaStack,Marketing,small,Australia,2023-09-18,True,,,10.0,professional,56,84829,1514.8035714285713,0,919,870.6899999999999,0,High Engagement
+925,DriftDynamics,Education,medium,Brazil,2024-05-02,True,,,4.0,free,53,73835,1393.1132075471698,0,692,759.55,1,High Engagement
+926,XenonHub,Technology,small,United States,2024-12-04,True,,,8.0,starter,38,57293,1507.7105263157894,0,476,588.13,1,Medium
+927,Beam Platform,E-commerce,small,Brazil,2023-06-05,False,2024-11-08 00:05:42,,6.0,starter,45,69304,1540.088888888889,1,1024,711.04,1,High Engagement
+928,KiteTech,Real Estate,small,Canada,2023-06-19,True,,,7.0,professional,34,59972,1763.8823529411766,0,1010,613.3199999999999,1,Medium
+929,Tidal Corp,Real Estate,enterprise,Brazil,2024-03-30,True,,,7.0,professional,44,60973,1385.75,0,725,627.33,0,Medium
+930,Rift IO,Manufacturing,enterprise,Japan,2024-09-13,True,,,2.0,free,43,67062,1559.5813953488373,0,558,687.82,1,High Engagement
+931,Ultra Studio,Manufacturing,small,United Kingdom,2024-12-03,True,,,8.0,starter,54,79219,1467.0185185185185,0,477,813.79,0,High Engagement
+932,TrekLabs,Marketing,small,Australia,2023-09-19,True,,,10.0,starter,45,66665,1481.4444444444443,0,918,684.65,1,Medium
+933,HiveGroup,E-commerce,enterprise,United States,2024-12-13,True,,,8.0,professional,44,64907,1475.159090909091,0,467,666.67,0,Medium
+934,Beam Analytics,Retail,small,United Kingdom,2024-08-09,True,,,7.0,professional,58,91244,1573.1724137931035,0,593,935.64,0,High Engagement
+935,SyncDynamics,Manufacturing,small,United Kingdom,2023-04-14,True,,,7.0,free,48,63155,1315.7291666666667,0,1076,650.75,1,Medium
+936,ZealHQ,Marketing,large,United States,2023-06-25,True,,,1.0,starter,47,87377,1859.0851063829787,0,1004,892.5699999999999,1,High Engagement
+937,DriftPlatform,Legal,small,France,2023-05-20,False,2025-06-03 18:51:05,Outgrew the platform,7.0,starter,50,81655,1633.1,1,1040,836.5500000000001,1,High Engagement
+938,JadeDynamics,Telecommunications,medium,Canada,2024-06-20,True,,,9.0,professional,40,63614,1590.35,0,643,652.14,1,Medium
+939,HubGroup,Manufacturing,medium,Germany,2025-03-04,True,,,9.0,professional,49,67731,1382.265306122449,0,386,696.91,1,High Engagement
+940,PeakCloud,Finance,small,United Kingdom,2023-07-29,True,,,2.0,free,27,44272,1639.7037037037037,0,970,453.52,1,Low Engagement
+941,Data Studio,Consulting,medium,Singapore,2023-02-11,True,,,7.0,starter,52,73090,1405.576923076923,0,1138,751.6999999999999,0,High Engagement
+942,EdgeStudio,Education,medium,United States,2024-06-05,True,,,1.0,starter,37,54853,1482.5135135135135,0,658,563.3299999999999,0,Medium
+943,VertexGroup,Real Estate,small,Germany,2024-03-19,True,,,9.0,professional,49,76463,1560.469387755102,0,736,784.23,0,High Engagement
+944,TrekHQ,Logistics,small,United States,2023-08-14,False,2024-12-26 13:18:51,Too expensive,7.0,professional,36,55427,1539.638888888889,1,954,568.67,1,Medium
+945,Jet Corp,Media,medium,Germany,2024-05-09,True,,,10.0,free,35,42430,1212.2857142857142,0,685,438.29999999999995,0,Low Engagement
+946,XenonIO,Education,medium,Japan,2024-11-14,True,,,7.0,starter,41,58777,1433.5853658536585,0,496,604.17,1,Medium
+947,OrbitLabs,Education,small,Japan,2023-11-04,True,,,9.0,starter,36,59758,1659.9444444444443,0,872,611.98,1,Medium
+948,OrbitPlatform,Finance,small,France,2023-11-03,False,2024-04-07 04:12:11,Integration issues,8.0,professional,48,81198,1691.625,1,873,831.18,0,High Engagement
+949,ZealWorks,Technology,medium,Australia,2024-01-15,False,2024-08-15 01:26:12,Not enough users,7.0,professional,43,65515,1523.6046511627908,1,800,672.35,1,Medium
+950,Ultra Ventures,Manufacturing,enterprise,United States,2024-05-19,True,,,7.0,free,49,75863,1548.2244897959183,0,675,778.23,1,High Engagement
+951,DataLabs,Technology,small,Germany,2023-03-31,False,2024-08-23 04:57:55,Company closed,10.0,starter,38,54500,1434.2105263157894,1,1090,560.2,1,Low Engagement
+952,Link Cloud,Real Estate,enterprise,Japan,2023-09-24,False,2025-06-17 19:05:22,,3.0,starter,37,59481,1607.5945945945946,1,913,609.6099999999999,0,Medium
+953,KiteNet,Consulting,small,Japan,2023-08-29,True,,,7.0,professional,34,43586,1281.9411764705883,0,939,449.46,1,Low Engagement
+954,Data Ventures,Telecommunications,small,United States,2024-12-05,True,,,7.0,professional,48,71131,1481.8958333333333,0,475,730.51,1,High Engagement
+955,HubStack,Logistics,medium,France,2024-01-08,False,2024-07-04 17:36:22,Company closed,0.0,free,50,66988,1339.76,1,807,689.88,1,High Engagement
+956,YieldSolutions,Consulting,large,Australia,2024-12-25,True,,,10.0,starter,46,65108,1415.391304347826,0,455,669.48,1,Medium
+957,ArcTech,Marketing,small,United States,2025-01-08,False,2025-02-21 22:22:17,,2.0,starter,39,40899,1048.6923076923076,1,441,424.59,0,Low Engagement
+958,GridIO,Media,small,United Kingdom,2024-02-05,True,,,7.0,professional,50,75047,1500.94,0,779,770.4699999999999,1,High Engagement
+959,BeamHub,Insurance,small,Canada,2023-12-07,False,2025-04-07 17:43:33,,7.0,professional,37,44789,1210.5135135135135,1,839,462.69,0,Low Engagement
+960,Peak AI,Retail,small,Singapore,2025-04-21,True,,,7.0,free,37,65129,1760.2432432432433,0,338,666.0899999999999,0,Medium
+961,Unit Hub,Logistics,enterprise,Germany,2024-11-08,True,,,7.0,starter,38,56061,1475.2894736842106,0,502,575.8100000000001,1,Medium
+962,YieldDynamics,Finance,medium,Singapore,2023-01-22,False,2024-03-28 02:08:27,No longer needed,7.0,starter,42,62456,1487.047619047619,1,1158,641.36,1,Medium
+963,Grid Hub,Telecommunications,small,Germany,2025-05-23,True,,,7.0,professional,44,49932,1134.8181818181818,0,306,516.92,0,Low Engagement
+964,Core Works,Healthcare,medium,Japan,2023-12-31,True,,,7.0,professional,44,56685,1288.2954545454545,0,815,584.45,0,Medium
+965,IrisAnalytics,Telecommunications,medium,United States,2025-08-04,True,,,6.0,free,43,52616,1223.6279069767443,0,233,543.36,0,Low Engagement
+966,Glow Hub,Insurance,medium,United Kingdom,2023-03-10,True,,,7.0,starter,40,44101,1102.525,0,1111,457.01,0,Low Engagement
+967,JadeHub,Marketing,large,India,2024-11-11,True,,,7.0,starter,42,59513,1416.9761904761904,0,499,611.93,0,Medium
+968,Grid Group,Media,medium,United States,2023-12-15,False,2025-10-04 18:57:13,Too expensive,7.0,professional,46,62764,1364.4347826086957,1,831,646.04,0,Medium
+969,PulseCloud,Manufacturing,small,United States,2025-04-15,True,,,6.0,professional,55,94497,1718.1272727272728,0,344,966.97,0,High Engagement
+970,Ion Dev,Real Estate,medium,United States,2023-05-07,False,2024-04-30 19:30:28,Integration issues,7.0,free,50,64389,1287.78,1,1053,663.89,0,Medium
+971,FlowNet,Real Estate,enterprise,France,2025-02-09,True,,,9.0,starter,44,58739,1334.9772727272727,0,409,604.99,0,Medium
+972,Data Digital,Healthcare,small,Brazil,2023-04-20,True,,,8.0,starter,43,59652,1387.2558139534883,0,1070,613.72,1,Medium
+973,Peak Ventures,Legal,enterprise,United States,2025-09-07,True,,,7.0,professional,39,54501,1397.4615384615386,0,199,560.61,1,Low Engagement
+974,ArcLabs,Telecommunications,small,Brazil,2024-03-16,True,,,7.0,professional,45,59344,1318.7555555555555,0,739,611.44,1,Medium
+975,Nexus Systems,Legal,medium,Germany,2025-02-03,True,,,5.0,free,33,41581,1260.030303030303,0,415,429.01,1,Low Engagement
+976,Edge Ops,Manufacturing,small,United Kingdom,2023-01-15,True,,,7.0,starter,37,56735,1533.3783783783783,0,1165,582.15,1,Medium
+977,YieldOps,Education,medium,Singapore,2025-05-28,True,,,7.0,starter,30,40800,1360.0,0,301,420.0,1,Low Engagement
+978,Beam HQ,Finance,small,United States,2023-05-25,True,,,9.0,professional,33,55901,1693.969696969697,0,1035,572.21,0,Medium
+979,Drift Studio,Education,large,United Kingdom,2023-10-04,False,2024-04-22 07:38:30,Not enough users,7.0,professional,35,51985,1485.2857142857142,1,903,533.8499999999999,0,Low Engagement
+980,ZealPlatform,Manufacturing,small,Japan,2024-12-07,False,2025-09-18 15:44:35,Outgrew the platform,7.0,free,54,88624,1641.1851851851852,1,473,907.8399999999999,0,High Engagement
+981,QuarkPlatform,Logistics,medium,Brazil,2023-01-04,False,2023-03-05 09:37:26,Company closed,7.0,starter,36,59886,1663.5,1,1176,613.26,1,Medium
+982,Rush Ventures,E-commerce,large,Australia,2024-04-28,True,,,7.0,starter,35,46408,1325.942857142857,0,696,478.08,0,Low Engagement
+983,OrbitCorp,E-commerce,medium,Australia,2023-05-19,True,,,7.0,professional,45,60117,1335.9333333333334,0,1041,619.17,1,Medium
+984,QuarkLabs,Manufacturing,small,Germany,2023-08-31,True,,,5.0,professional,32,34883,1090.09375,0,937,361.63,1,Low Engagement
+985,CloudIO,Media,small,Singapore,2023-08-10,True,,,7.0,free,51,85658,1679.5686274509803,0,958,876.98,1,High Engagement
+986,Sage Studio,Telecommunications,small,Canada,2023-10-09,False,2025-08-07 17:02:40,No longer needed,0.0,starter,35,51762,1478.9142857142858,1,898,531.62,1,Low Engagement
+987,DataOps,Real Estate,small,United States,2024-03-18,False,2024-06-05 03:24:02,No longer needed,0.0,starter,40,54578,1364.45,1,737,561.78,1,Medium
+988,Arc Systems,Healthcare,enterprise,United States,2023-06-20,True,,,8.0,professional,51,88259,1730.5686274509803,0,1009,902.99,1,High Engagement
+989,MistDynamics,E-commerce,medium,Australia,2023-08-08,True,,,7.0,professional,38,56057,1475.1842105263158,0,960,575.77,1,Medium
+990,Data Platform,Legal,large,Japan,2025-04-16,False,2025-08-24 13:50:33,No longer needed,1.0,free,28,43603,1557.25,1,343,447.23,0,Low Engagement
+991,PulseDynamics,Marketing,medium,Japan,2024-05-17,True,,,9.0,starter,53,72105,1360.4716981132076,0,677,742.25,1,High Engagement
+992,Jet Group,Consulting,small,Australia,2024-11-28,True,,,7.0,starter,46,64725,1407.0652173913043,0,482,665.65,0,Medium
+993,Bolt Hub,Logistics,large,United States,2025-04-07,True,,,8.0,professional,36,55244,1534.5555555555557,0,352,566.8399999999999,1,Medium
+994,OnyxPro,Technology,large,United States,2025-02-09,True,,,8.0,professional,41,56888,1387.5121951219512,0,409,585.28,0,Medium
+995,Warp Cloud,Media,medium,United States,2024-09-05,False,2025-04-25 22:42:39,Missing features,4.0,free,43,73154,1701.2558139534883,1,566,748.74,1,High Engagement
+996,XenonPro,Media,small,Australia,2023-11-26,True,,,6.0,starter,46,57012,1239.391304347826,0,850,588.52,1,Medium
+997,Edge AI,Education,enterprise,United States,2025-01-26,False,2025-10-25 22:48:48,,7.0,starter,43,85115,1979.4186046511627,1,423,868.35,1,High Engagement
+998,Trek Hub,E-commerce,medium,Singapore,2024-02-14,True,,,4.0,professional,42,59505,1416.7857142857142,0,770,611.8499999999999,0,Medium
+999,Pulse Corp,Insurance,large,United States,2025-09-10,True,,,9.0,professional,44,57836,1314.4545454545455,0,196,595.9599999999999,1,Medium
+1000,SyncStack,Marketing,enterprise,India,2025-01-08,True,,,8.0,free,37,49411,1335.4324324324325,0,441,508.90999999999997,1,Low Engagement
+1001,Flow IO,Manufacturing,small,Australia,2025-07-29,False,2025-09-18 22:18:24,,1.0,starter,37,64827,1752.081081081081,1,239,663.0699999999999,1,Medium
+1002,RushWorks,Finance,medium,Brazil,2024-10-16,False,2025-10-12 06:12:49,Poor support experience,8.0,starter,41,52036,1269.1707317073171,1,525,536.76,1,Low Engagement
+1003,LinkWorks,Healthcare,medium,France,2024-04-10,True,,,7.0,professional,42,70805,1685.8333333333333,0,714,724.8499999999999,1,High Engagement
+1004,MetaPlatform,Logistics,large,United Kingdom,2024-02-21,True,,,7.0,professional,35,64327,1837.9142857142858,0,763,657.2699999999999,1,Medium
+1005,WarpGroup,Consulting,enterprise,India,2025-01-07,True,,,7.0,free,40,59536,1488.4,0,442,611.36,0,Medium
+1006,LunaSoftware,Insurance,small,Brazil,2024-06-20,True,,,7.0,starter,50,71144,1422.88,0,643,731.4399999999999,1,High Engagement
+1007,OnyxNet,Legal,small,Brazil,2024-02-06,True,,,7.0,starter,50,81468,1629.36,0,778,834.68,1,High Engagement
+1008,DataTech,Healthcare,enterprise,United States,2023-08-20,True,,,6.0,professional,49,72033,1470.061224489796,0,948,739.93,1,High Engagement
+1009,LinkDigital,Manufacturing,small,United States,2023-03-17,True,,,6.0,professional,47,70046,1490.340425531915,0,1104,719.26,1,High Engagement
+1010,FlowAnalytics,Legal,large,France,2024-10-07,False,2025-09-09 14:16:30,Company closed,9.0,free,37,52672,1423.5675675675675,1,534,541.52,1,Low Engagement
+1011,Zeal Labs,Technology,small,United States,2025-06-11,True,,,8.0,starter,37,62351,1685.162162162162,0,287,638.31,0,Medium
+1012,Luna Hub,E-commerce,small,India,2023-04-22,True,,,7.0,starter,49,75285,1536.4285714285713,0,1068,772.45,1,High Engagement
+1013,SyncPro,Healthcare,small,Germany,2023-09-01,True,,,7.0,professional,30,36095,1203.1666666666667,0,936,372.95,1,Low Engagement
+1014,Peak Studio,Real Estate,large,United States,2023-02-18,True,,,7.0,professional,42,63897,1521.357142857143,0,1131,655.77,1,Medium
+1015,QuarkVentures,Manufacturing,enterprise,Brazil,2024-01-20,True,,,7.0,free,55,80345,1460.8181818181818,0,795,825.4499999999999,0,High Engagement
+1016,Iris Studio,Real Estate,medium,Singapore,2024-05-27,True,,,9.0,starter,43,58607,1362.953488372093,0,667,603.27,0,Medium
+1017,Zeal Platform,Education,enterprise,United States,2024-12-17,False,2025-08-20 16:05:04,Not enough users,4.0,starter,45,67053,1490.0666666666666,1,463,688.53,0,High Engagement
+1018,BoltStack,Legal,small,Germany,2024-09-08,True,,,7.0,professional,48,75390,1570.625,0,563,773.1,1,High Engagement
+1019,Jet Net,Real Estate,medium,Australia,2025-02-20,True,,,7.0,professional,37,42558,1150.2162162162163,0,398,440.38,1,Low Engagement
+1020,Jade Logic,Real Estate,medium,India,2025-04-08,True,,,7.0,free,46,66105,1437.0652173913043,0,351,679.4499999999999,0,Medium
+1021,ZealSoftware,Marketing,medium,India,2023-06-02,True,,,7.0,starter,49,83688,1707.9183673469388,0,1027,856.48,0,High Engagement
+1022,GlowAnalytics,Technology,enterprise,United States,2024-06-10,True,,,10.0,starter,37,53575,1447.972972972973,0,653,550.55,1,Low Engagement
+1023,DataSystems,Insurance,medium,Japan,2025-09-19,True,,,10.0,professional,48,63673,1326.5208333333333,0,187,655.9300000000001,1,Medium
+1024,Arc Hub,Finance,enterprise,Singapore,2023-02-21,True,,,6.0,professional,51,67305,1319.7058823529412,0,1128,693.4499999999999,0,High Engagement
+1025,FluxHQ,Education,medium,United States,2024-02-26,True,,,6.0,free,59,88463,1499.3728813559321,0,758,908.23,0,High Engagement
+1026,VineIO,Retail,medium,Australia,2023-09-27,False,2025-10-23 11:00:49,Outgrew the platform,7.0,starter,37,55687,1505.054054054054,1,910,571.67,0,Medium
+1027,Drift Platform,Healthcare,small,India,2024-07-11,True,,,5.0,starter,47,57112,1215.1489361702127,0,622,589.92,0,Medium
+1028,GlowOps,Consulting,medium,Japan,2024-11-14,True,,,8.0,professional,46,63110,1371.9565217391305,0,496,649.4999999999999,0,Medium
+1029,GridLogic,Healthcare,small,Canada,2025-05-03,False,2025-06-19 22:00:09,Not enough users,7.0,professional,36,41658,1157.1666666666667,1,326,430.97999999999996,1,Low Engagement
+1030,Hive Corp,Finance,medium,Japan,2025-02-15,True,,,7.0,free,33,36229,1097.8484848484848,0,403,375.49,1,Low Engagement
+1031,Rift Works,Manufacturing,small,India,2024-12-20,True,,,7.0,starter,46,68322,1485.2608695652175,0,460,701.62,0,High Engagement
+1032,ZenOps,Healthcare,medium,Canada,2024-06-14,True,,,9.0,starter,38,41655,1096.1842105263158,0,649,431.75,1,Low Engagement
+1033,WarpLabs,Finance,small,Singapore,2023-03-30,True,,,7.0,professional,48,71111,1481.4791666666667,0,1091,730.3100000000001,1,High Engagement
+1034,CoreSystems,Manufacturing,medium,United States,2024-08-07,False,2025-07-12 01:57:39,Not enough users,7.0,professional,32,41846,1307.6875,1,595,431.26,1,Low Engagement
+1035,JadeVentures,Logistics,small,United Kingdom,2025-09-02,False,2025-10-03 20:01:34,Company closed,7.0,free,32,45939,1435.59375,1,204,472.19,0,Low Engagement
+1036,Mist Works,Retail,large,Brazil,2024-10-03,True,,,9.0,starter,36,59128,1642.4444444444443,0,538,605.68,0,Medium
+1037,SageStack,Marketing,small,United Kingdom,2024-11-03,False,2025-07-30 01:38:53,Not enough users,6.0,starter,44,62307,1416.0681818181818,1,507,640.6700000000001,0,Medium
+1038,DriftIO,Consulting,medium,Japan,2023-06-07,True,,,7.0,professional,42,75219,1790.9285714285713,0,1022,768.99,1,High Engagement
+1039,Peak Dynamics,Marketing,large,Japan,2024-12-13,True,,,10.0,professional,47,83046,1766.936170212766,0,467,849.2599999999999,1,High Engagement
+1040,Vine Works,Retail,small,Germany,2023-05-24,True,,,7.0,free,42,54957,1308.5,0,1036,566.37,0,Medium
+1041,Ion Ops,Media,large,Brazil,2023-07-19,True,,,7.0,starter,32,43967,1373.96875,0,980,452.46999999999997,0,Low Engagement
+1042,Warp Works,Legal,medium,United States,2023-08-15,True,,,8.0,starter,29,36536,1259.8620689655172,0,953,376.96,0,Low Engagement
+1043,NexusSystems,Telecommunications,medium,Brazil,2023-07-23,True,,,7.0,professional,31,49595,1599.8387096774193,0,976,508.34999999999997,1,Low Engagement
+1044,Xenon Software,Manufacturing,small,United States,2023-08-10,True,,,10.0,professional,40,43088,1077.2,0,958,446.88,0,Low Engagement
+1045,Nexus Analytics,Retail,small,France,2023-12-29,False,2024-11-20 10:22:37,Integration issues,10.0,free,48,81394,1695.7083333333333,1,817,833.14,1,High Engagement
+1046,JadeAI,Retail,small,Canada,2025-05-27,True,,,10.0,starter,25,38036,1521.44,0,302,390.35999999999996,1,Low Engagement
+1047,DataWorks,Real Estate,medium,Australia,2023-05-22,True,,,6.0,starter,42,59335,1412.7380952380952,0,1038,610.1499999999999,1,Medium
+1048,UltraNet,Education,small,Japan,2024-03-14,True,,,10.0,professional,32,40933,1279.15625,0,741,422.13,0,Low Engagement
+1049,OnyxPlatform,Telecommunications,small,United States,2025-06-08,True,,,6.0,professional,39,55897,1433.2564102564102,0,290,574.57,1,Medium
+1050,Grid Cloud,Education,small,Japan,2025-09-13,True,,,7.0,free,36,54654,1518.1666666666667,0,193,560.9399999999999,1,Medium
+1051,BeamHQ,Insurance,medium,France,2024-06-11,True,,,7.0,starter,35,59160,1690.2857142857142,0,652,605.6,1,Medium
+1052,Luna Net,Media,enterprise,United States,2025-06-18,True,,,6.0,starter,41,60614,1478.3902439024391,0,280,622.54,0,Medium
+1053,Kite Hub,Consulting,medium,Japan,2024-05-06,True,,,10.0,professional,40,73949,1848.725,0,688,755.49,0,High Engagement
+1054,NexusTech,Insurance,enterprise,Singapore,2024-02-06,False,2024-07-26 02:14:53,,0.0,professional,46,62312,1354.608695652174,1,778,641.52,1,Medium
+1055,NovaSoftware,Legal,large,United Kingdom,2023-06-26,False,2024-06-22 14:10:13,,0.0,free,33,58682,1778.2424242424242,1,1003,600.02,0,Medium
+1056,UnitCorp,Logistics,enterprise,Brazil,2023-06-20,True,,,10.0,starter,39,47497,1217.871794871795,0,1009,490.57,1,Low Engagement
+1057,UltraDynamics,Education,medium,United States,2025-04-07,True,,,0.0,starter,41,48923,1193.2439024390244,0,352,505.62999999999994,1,Low Engagement
+1058,QuarkAnalytics,Insurance,medium,Brazil,2025-05-31,True,,,8.0,professional,50,77587,1551.74,0,298,795.8699999999999,1,High Engagement
+1059,Pulse Ops,Telecommunications,medium,Canada,2025-07-05,True,,,10.0,professional,42,57412,1366.952380952381,0,263,590.92,1,Medium
+1060,ZenPro,Retail,small,Japan,2025-04-10,True,,,7.0,free,34,55675,1637.5,0,349,570.35,1,Medium
+1061,Vine Pro,Legal,small,Singapore,2025-03-28,True,,,7.0,starter,46,73681,1601.7608695652175,0,362,755.2099999999999,1,High Engagement
+1062,WaveSolutions,Retail,large,Brazil,2025-08-07,True,,,6.0,starter,46,42415,922.0652173913044,0,230,442.54999999999995,1,Low Engagement
+1063,Rush Stack,Retail,large,Japan,2024-04-26,False,2025-08-29 23:21:41,Not enough users,10.0,professional,46,76780,1669.1304347826087,1,698,786.2,1,High Engagement
+1064,ZenAI,Legal,small,United States,2025-02-09,True,,,8.0,professional,30,54023,1800.7666666666667,0,409,552.23,1,Low Engagement
+1065,HubSystems,Healthcare,small,United States,2024-11-08,True,,,7.0,free,40,56417,1410.425,0,502,580.17,0,Medium
+1066,MetaGroup,E-commerce,small,Germany,2023-07-03,True,,,7.0,starter,36,44350,1231.9444444444443,0,996,457.8999999999999,1,Low Engagement
+1067,RiftLogic,Finance,small,United States,2023-05-12,False,2024-04-06 19:56:25,,7.0,starter,40,56470,1411.75,1,1048,580.6999999999999,0,Medium
+1068,KeenGroup,Insurance,large,Brazil,2023-10-10,False,2024-08-13 20:32:40,Outgrew the platform,2.0,professional,49,76987,1571.1632653061224,1,897,789.4699999999999,1,High Engagement
+1069,Bolt Analytics,Healthcare,large,United States,2024-09-20,False,2025-01-17 15:16:30,Outgrew the platform,0.0,professional,47,79065,1682.2340425531916,1,551,809.4499999999999,1,High Engagement
+1070,CorePro,Healthcare,medium,Australia,2024-06-27,True,,,7.0,free,45,71805,1595.6666666666667,0,636,736.05,1,High Engagement
+1071,UltraAnalytics,Finance,enterprise,Singapore,2023-03-02,False,2024-10-16 04:35:03,Budget cuts,7.0,starter,42,54426,1295.857142857143,1,1119,561.06,0,Medium
+1072,XenonCorp,Education,medium,United States,2024-03-11,True,,,7.0,starter,36,46959,1304.4166666666667,0,744,483.98999999999995,1,Low Engagement
+1073,Quark HQ,Manufacturing,small,United States,2023-08-01,False,2025-06-01 21:49:34,Outgrew the platform,3.0,professional,35,55643,1589.8,1,967,570.43,1,Medium
+1074,Acme Dev,Healthcare,enterprise,France,2023-04-21,True,,,7.0,professional,42,59723,1421.9761904761904,0,1069,614.03,0,Medium
+1075,FlowSoftware,Manufacturing,medium,United States,2025-04-12,True,,,8.0,free,42,55647,1324.9285714285713,0,347,573.27,0,Medium
+1076,Zen Solutions,Healthcare,large,United Kingdom,2024-11-23,True,,,7.0,starter,41,57991,1414.4146341463415,0,487,596.31,0,Medium
+1077,Jade Labs,Marketing,small,Singapore,2025-05-08,True,,,9.0,starter,44,64397,1463.5681818181818,0,321,661.5699999999999,1,Medium
+1078,Pulse Digital,Legal,enterprise,Canada,2023-11-15,True,,,7.0,professional,38,54773,1441.3947368421052,0,861,562.9300000000001,0,Medium
+1079,Quark AI,Technology,large,Singapore,2025-01-02,True,,,7.0,professional,41,70683,1723.9756097560976,0,447,723.2299999999999,1,High Engagement
+1080,KeenLabs,Logistics,large,United States,2025-04-07,True,,,7.0,free,39,64036,1641.948717948718,0,352,655.96,1,Medium
+1081,Edge Software,Consulting,medium,Canada,2023-04-15,True,,,3.0,starter,36,63694,1769.2777777777778,0,1075,651.3399999999999,1,Medium
+1082,WarpWorks,E-commerce,large,France,2024-09-17,True,,,8.0,starter,45,74813,1662.5111111111112,0,554,766.13,1,High Engagement
+1083,KiteCorp,Logistics,small,United States,2023-04-19,False,2023-08-12 07:39:28,No longer needed,7.0,professional,45,64916,1442.5777777777778,1,1071,667.16,1,Medium
+1084,GlowGroup,Insurance,medium,Canada,2024-07-04,True,,,6.0,professional,59,93503,1584.7966101694915,0,629,958.63,0,High Engagement
+1085,EdgeDynamics,Telecommunications,small,Germany,2025-01-25,True,,,7.0,free,34,52710,1550.2941176470588,0,424,540.7,1,Low Engagement
+1086,Cloud Corp,Consulting,small,Canada,2023-03-29,True,,,9.0,starter,36,64627,1795.1944444444443,0,1092,660.6699999999998,0,Medium
+1087,Kite Group,Logistics,medium,Japan,2024-11-17,True,,,8.0,starter,44,69497,1579.4772727272727,0,493,712.5699999999999,0,High Engagement
+1088,CloudVentures,Legal,small,Germany,2024-05-21,True,,,7.0,professional,38,50873,1338.7631578947369,0,673,523.93,0,Low Engagement
+1089,LinkOps,Manufacturing,small,Germany,2024-01-21,True,,,6.0,professional,45,71847,1596.6,0,794,736.47,1,High Engagement
+1090,Acme Digital,Media,small,United States,2025-04-25,True,,,8.0,free,47,76083,1618.787234042553,0,334,779.6299999999999,1,High Engagement
+1091,GlowVentures,Insurance,small,Germany,2024-03-22,False,2024-11-07 19:22:40,Budget cuts,10.0,starter,29,45247,1560.2413793103449,1,733,464.07,0,Low Engagement
+1092,PulseStudio,Real Estate,large,United States,2024-02-22,True,,,10.0,starter,42,62322,1483.857142857143,0,762,640.02,0,Medium
+1093,QuarkWorks,Healthcare,medium,India,2023-10-13,True,,,6.0,professional,42,66877,1592.3095238095239,0,894,685.5699999999998,1,Medium
+1094,BeamWorks,Retail,small,France,2024-04-26,True,,,10.0,professional,53,91873,1733.4528301886792,0,698,939.9300000000001,0,High Engagement
+1095,Quark Group,Media,medium,Japan,2024-04-17,True,,,6.0,free,43,68151,1584.906976744186,0,707,698.7099999999999,1,High Engagement
+1096,OnyxLogic,Media,medium,Brazil,2024-09-25,True,,,7.0,starter,44,72445,1646.4772727272727,0,546,742.0500000000001,1,High Engagement
+1097,LinkAnalytics,Insurance,large,United States,2024-12-04,True,,,7.0,starter,39,68019,1744.076923076923,0,476,695.7900000000001,1,High Engagement
+1098,SageLogic,Technology,small,United States,2024-09-02,True,,,7.0,professional,34,63366,1863.7058823529412,0,569,647.26,0,Medium
+1099,NovaCorp,Manufacturing,large,Singapore,2024-01-24,True,,,8.0,professional,33,43071,1305.1818181818182,0,791,443.90999999999997,1,Low Engagement
+1100,Sync Logic,Manufacturing,large,Germany,2023-02-21,True,,,4.0,free,39,58700,1505.128205128205,0,1128,602.6,0,Medium
+1101,FluxHub,Media,small,Brazil,2024-06-02,True,,,4.0,starter,44,57190,1299.7727272727273,0,661,589.5,1,Medium
+1102,QuarkLogic,Insurance,small,Singapore,2024-10-09,True,,,7.0,starter,53,55457,1046.3584905660377,0,532,575.77,0,Medium
+1103,Luna Systems,Finance,small,Germany,2024-04-30,True,,,6.0,professional,38,67245,1769.6052631578948,0,694,687.65,1,High Engagement
+1104,Luna Analytics,Legal,small,United States,2023-03-03,False,2025-07-13 23:14:07,Too expensive,4.0,professional,54,70441,1304.462962962963,1,1118,726.01,0,High Engagement
+1105,EchoNet,Media,small,United Kingdom,2025-03-15,True,,,7.0,free,35,47190,1348.2857142857142,0,375,485.9,1,Low Engagement
+1106,ArcAnalytics,Logistics,enterprise,Australia,2023-09-15,True,,,7.0,starter,41,60285,1470.3658536585365,0,922,619.25,1,Medium
+1107,VertexPlatform,Legal,medium,France,2024-10-12,False,2025-02-21 19:26:07,Outgrew the platform,0.0,starter,50,60697,1213.94,1,529,626.97,0,Medium
+1108,GlowWorks,Marketing,enterprise,Germany,2023-10-20,True,,,4.0,professional,45,75267,1672.6,0,887,770.67,1,High Engagement
+1109,Iris Group,Insurance,large,France,2025-07-11,True,,,7.0,professional,37,48155,1301.4864864864865,0,257,496.35,0,Low Engagement
+1110,QuestCloud,Logistics,large,United States,2024-12-02,False,2025-01-29 06:19:16,Not enough users,0.0,free,45,66943,1487.6222222222223,1,478,687.43,1,Medium
+1111,EdgeGroup,E-commerce,enterprise,United States,2025-03-22,True,,,8.0,starter,38,41282,1086.3684210526317,0,368,428.02,1,Low Engagement
+1112,SyncDev,Retail,medium,India,2024-03-13,False,2025-05-30 00:17:44,Missing features,7.0,starter,41,58263,1421.0487804878048,1,742,599.03,1,Medium
+1113,Rift Stack,Insurance,enterprise,France,2025-09-10,True,,,7.0,professional,45,61492,1366.4888888888888,0,196,632.92,0,Medium
+1114,LinkDev,Finance,enterprise,France,2023-05-17,True,,,9.0,professional,43,81829,1903.0,0,1043,835.49,1,High Engagement
+1115,Flow Pro,Real Estate,medium,France,2024-10-26,True,,,8.0,free,47,71972,1531.3191489361702,0,515,738.5199999999999,1,High Engagement
+1116,Hub Stack,Logistics,medium,Canada,2023-06-26,True,,,2.0,starter,49,76447,1560.142857142857,0,1003,784.0699999999999,1,High Engagement
+1117,Acme Labs,Healthcare,large,Japan,2024-10-08,True,,,7.0,starter,38,50223,1321.657894736842,0,533,517.43,1,Low Engagement
+1118,JadeCloud,Logistics,small,Singapore,2025-03-12,True,,,7.0,professional,51,78157,1532.4901960784314,0,378,801.9699999999999,1,High Engagement
+1119,BoltHQ,Manufacturing,small,United States,2025-05-04,False,2025-06-06 19:05:13,,2.0,professional,36,42606,1183.5,1,325,440.46,0,Low Engagement
+1120,Acme Stack,Manufacturing,small,Germany,2023-01-02,True,,,3.0,free,31,49032,1581.6774193548388,0,1178,502.71999999999997,1,Low Engagement
+1121,ZealGroup,Media,medium,United States,2023-10-29,True,,,9.0,starter,33,50640,1534.5454545454545,0,878,519.6,0,Low Engagement
+1122,KiteLogic,Insurance,small,Japan,2024-06-25,True,,,7.0,starter,39,50927,1305.820512820513,0,638,524.87,1,Low Engagement
+1123,IonLabs,Finance,medium,France,2025-04-30,True,,,6.0,professional,48,77546,1615.5416666666667,0,329,794.6600000000001,0,High Engagement
+1124,KeenStudio,Healthcare,enterprise,Canada,2024-04-12,True,,,9.0,professional,40,74482,1862.05,0,712,760.8199999999999,1,High Engagement
+1125,SyncLogic,Insurance,small,United States,2024-09-15,True,,,4.0,free,46,71734,1559.4347826086957,0,556,735.7399999999999,1,High Engagement
+1126,Echo Works,Media,medium,United States,2024-01-11,True,,,9.0,starter,37,58432,1579.2432432432433,0,804,599.1199999999999,0,Medium
+1127,RiftCloud,Retail,enterprise,United States,2025-05-14,True,,,0.0,starter,39,57817,1482.4871794871794,0,315,593.77,1,Medium
+1128,Zen Platform,Telecommunications,large,India,2023-10-13,True,,,4.0,professional,43,64301,1495.3720930232557,0,894,660.21,0,Medium
+1129,JadeGroup,Legal,enterprise,Germany,2024-12-06,True,,,3.0,professional,40,55966,1399.15,0,474,575.66,1,Medium
+1130,EdgeLogic,Media,enterprise,India,2025-02-10,True,,,8.0,free,38,38779,1020.5,0,408,402.99,0,Low Engagement
+1131,Luna Corp,Healthcare,large,United States,2024-08-06,False,2024-10-09 01:25:33,Too expensive,6.0,starter,42,65506,1559.6666666666667,1,596,671.8599999999999,1,Medium
+1132,Echo Analytics,Telecommunications,large,Singapore,2023-08-21,True,,,8.0,starter,36,47002,1305.611111111111,0,947,484.41999999999996,0,Low Engagement
+1133,HubCorp,Healthcare,medium,France,2023-03-26,True,,,7.0,professional,52,80836,1554.5384615384614,0,1095,829.16,1,High Engagement
+1134,CloudAnalytics,Finance,small,Japan,2023-10-31,True,,,7.0,professional,43,73223,1702.860465116279,0,876,749.4300000000001,0,High Engagement
+1135,CoreAnalytics,Telecommunications,enterprise,United Kingdom,2024-03-21,False,2025-03-19 10:06:55,Not enough users,3.0,free,50,79500,1590.0,1,734,815.0,0,High Engagement
+1136,TidalDynamics,Media,small,United States,2023-05-22,True,,,2.0,starter,43,59681,1387.9302325581396,0,1038,614.01,0,Medium
+1137,UnitLabs,Media,small,India,2024-09-06,False,2025-04-05 10:04:44,Switched to competitor,7.0,starter,38,59645,1569.6052631578948,1,565,611.6500000000001,1,Medium
+1138,Onyx Labs,Manufacturing,large,Brazil,2023-03-27,True,,,7.0,professional,43,54244,1261.4883720930231,0,1094,559.6400000000001,0,Low Engagement
+1139,Hub Works,E-commerce,enterprise,France,2024-10-10,True,,,7.0,professional,54,67085,1242.3148148148148,0,531,692.4499999999999,1,High Engagement
+1140,WaveNet,Logistics,small,Singapore,2024-02-07,True,,,7.0,free,31,52001,1677.4516129032259,0,777,532.41,0,Low Engagement
+1141,NovaNet,Healthcare,small,Germany,2024-09-18,True,,,7.0,starter,42,53700,1278.5714285714287,0,553,553.8,1,Low Engagement
+1142,OrbitStack,Real Estate,medium,United States,2023-12-15,False,2024-10-20 15:58:38,Budget cuts,0.0,starter,42,61744,1470.095238095238,1,831,634.2399999999999,1,Medium
+1143,Bolt Logic,Real Estate,medium,Japan,2025-03-07,True,,,7.0,professional,39,63161,1619.5128205128206,0,383,647.21,1,Medium
+1144,Zen IO,Consulting,medium,United States,2023-03-16,True,,,7.0,professional,40,52158,1303.95,0,1105,537.5799999999999,0,Low Engagement
+1145,QuarkDigital,Finance,small,United States,2024-08-09,True,,,9.0,free,47,49555,1054.3617021276596,0,593,514.3499999999999,0,Low Engagement
+1146,Vine AI,Real Estate,small,Singapore,2025-09-09,True,,,7.0,starter,41,58726,1432.341463414634,0,197,603.66,1,Medium
+1147,Hub Tech,Manufacturing,medium,Canada,2023-12-09,True,,,7.0,starter,37,61287,1656.4054054054054,0,837,627.67,1,Medium
+1148,KeenDynamics,Media,medium,India,2025-02-28,True,,,2.0,professional,50,76305,1526.1,0,390,783.05,0,High Engagement
+1149,ArcOps,Finance,enterprise,United States,2024-04-18,True,,,7.0,professional,44,62583,1422.340909090909,0,706,643.43,0,Medium
+1150,Wave Solutions,E-commerce,large,Japan,2025-03-25,True,,,7.0,free,53,65360,1233.2075471698113,0,365,674.8,0,Medium
+1151,WaveDev,Media,medium,Canada,2023-04-25,True,,,7.0,starter,37,61782,1669.7837837837837,0,1065,632.62,1,Medium
+1152,UnitVentures,Real Estate,large,Canada,2023-02-15,True,,,7.0,starter,36,54687,1519.0833333333333,0,1134,561.27,1,Medium
+1153,MistDigital,Real Estate,medium,United States,2024-11-04,False,2025-06-21 14:01:20,No longer needed,5.0,professional,47,65510,1393.8297872340424,1,506,673.8999999999999,0,Medium
+1154,Nova Group,Education,medium,United States,2023-04-01,True,,,6.0,professional,51,84748,1661.7254901960785,0,1089,867.88,1,High Engagement
+1155,UnitDigital,Retail,medium,France,2024-12-28,False,2025-01-30 23:08:39,,4.0,free,33,42477,1287.1818181818182,1,452,437.97,0,Low Engagement
+1156,Ion Digital,Legal,medium,Canada,2023-02-12,True,,,7.0,starter,43,61202,1423.3023255813953,0,1137,629.22,0,Medium
+1157,AcmeOps,Technology,small,France,2024-02-12,True,,,8.0,starter,41,53496,1304.780487804878,0,772,551.36,1,Low Engagement
+1158,ZealTech,Logistics,small,Brazil,2024-01-23,True,,,10.0,professional,43,69333,1612.3953488372092,0,792,710.53,0,High Engagement
+1159,Vine Dynamics,Retail,small,United States,2023-07-27,True,,,0.0,professional,44,67460,1533.1818181818182,0,972,692.1999999999999,0,High Engagement
+1160,Zen Digital,Healthcare,medium,Japan,2025-02-20,True,,,1.0,free,41,56385,1375.2439024390244,0,398,580.25,0,Medium
+1161,ZenSoftware,Real Estate,enterprise,United Kingdom,2024-01-21,False,2024-07-16 09:37:13,No longer needed,7.0,starter,43,54534,1268.2325581395348,1,794,562.54,1,Medium
+1162,Jet Analytics,E-commerce,enterprise,Australia,2023-09-30,True,,,7.0,starter,49,89619,1828.9591836734694,0,907,915.7900000000001,1,High Engagement
+1163,IrisPro,Real Estate,large,Brazil,2025-07-18,True,,,8.0,professional,36,55388,1538.5555555555557,0,250,568.28,1,Medium
+1164,Vertex Platform,Telecommunications,small,France,2024-01-09,True,,,6.0,professional,43,58049,1349.9767441860465,0,806,597.69,1,Medium
+1165,Flow Net,Retail,small,Singapore,2024-04-23,True,,,8.0,free,42,66084,1573.4285714285713,0,701,677.64,0,Medium
+1166,FluxWorks,Manufacturing,medium,France,2024-01-05,True,,,8.0,starter,45,59689,1326.4222222222222,0,810,614.89,0,Medium
+1167,XenonLabs,Telecommunications,small,Brazil,2025-04-14,True,,,7.0,starter,36,54556,1515.4444444444443,0,345,559.9599999999999,0,Low Engagement
+1168,ZenCloud,Finance,small,United Kingdom,2025-01-04,True,,,5.0,professional,44,67973,1544.840909090909,0,445,697.33,1,High Engagement
+1169,SyncAI,Education,large,Japan,2023-11-05,True,,,7.0,professional,44,56068,1274.2727272727273,0,871,578.28,1,Medium
+1170,Rift Labs,Technology,medium,Singapore,2023-05-26,True,,,9.0,free,53,71675,1352.3584905660377,0,1034,737.9499999999999,0,High Engagement
+1171,Kite Software,Marketing,enterprise,Singapore,2023-09-23,True,,,7.0,starter,41,67764,1652.780487804878,0,914,694.04,0,High Engagement
+1172,RiftLabs,Manufacturing,enterprise,India,2024-08-14,True,,,7.0,starter,47,43084,916.6808510638298,0,588,449.64000000000004,1,Low Engagement
+1173,PeakAI,Logistics,large,India,2025-08-16,True,,,7.0,professional,42,73470,1749.2857142857142,0,221,751.4999999999999,1,High Engagement
+1174,TidalSolutions,Logistics,enterprise,United Kingdom,2023-05-07,True,,,7.0,professional,43,47961,1115.3720930232557,0,1053,496.81,1,Low Engagement
+1175,Nexus Studio,Marketing,large,United States,2023-07-10,True,,,7.0,free,38,52743,1387.9736842105262,0,989,542.63,0,Low Engagement
+1176,Xenon Group,Marketing,enterprise,Singapore,2025-02-28,True,,,8.0,starter,51,71403,1400.0588235294117,0,390,734.43,0,High Engagement
+1177,AcmeCloud,Consulting,large,France,2024-03-09,True,,,10.0,starter,52,81447,1566.2884615384614,0,746,835.27,0,High Engagement
+1178,ZenTech,Media,medium,United States,2025-04-06,False,2025-10-18 17:47:07,Missing features,0.0,professional,43,64967,1510.860465116279,1,353,666.87,1,Medium
+1179,HubDigital,Marketing,large,Japan,2025-09-13,True,,,7.0,professional,37,53602,1448.7027027027027,0,193,550.8199999999999,0,Low Engagement
+1180,Core Hub,Education,small,United States,2025-07-30,True,,,3.0,free,38,53260,1401.578947368421,0,238,547.8,1,Low Engagement
+1181,QuestPro,Legal,enterprise,Singapore,2024-01-22,False,2025-06-14 23:05:43,Company closed,5.0,starter,60,91545,1525.75,1,793,939.4499999999999,1,High Engagement
+1182,RushSystems,Technology,medium,Singapore,2023-11-28,False,2025-05-23 15:07:49,Switched to competitor,2.0,starter,31,44851,1446.8064516129032,1,848,460.90999999999997,1,Low Engagement
+1183,QuestAI,Education,large,Australia,2023-11-18,True,,,7.0,professional,40,58537,1463.425,0,858,601.37,1,Medium
+1184,Edge Solutions,Telecommunications,large,Singapore,2024-08-02,True,,,7.0,professional,40,55637,1390.925,0,600,572.37,1,Medium
+1185,LunaAI,Technology,enterprise,United States,2025-06-06,True,,,9.0,free,29,30678,1057.8620689655172,0,292,318.38,1,Low Engagement
+1186,Meta Ventures,E-commerce,enterprise,France,2024-08-02,True,,,2.0,starter,37,55354,1496.054054054054,0,600,568.3399999999999,0,Medium
+1187,Mist Hub,Finance,small,Canada,2024-07-01,True,,,7.0,starter,50,62147,1242.94,0,632,641.4699999999999,0,Medium
+1188,WavePlatform,Telecommunications,small,Singapore,2024-09-09,False,2025-08-04 00:34:44,Budget cuts,1.0,professional,46,64474,1401.608695652174,1,562,663.1399999999999,1,Medium
+1189,Cloud Solutions,Healthcare,medium,United States,2023-10-17,True,,,10.0,professional,48,69158,1440.7916666666667,0,890,710.7800000000001,0,High Engagement
+1190,Ion Corp,Media,medium,Australia,2024-08-09,True,,,6.0,free,39,40374,1035.2307692307693,0,593,419.34,0,Low Engagement
+1191,WaveWorks,Consulting,small,United States,2025-09-12,True,,,10.0,starter,45,84195,1871.0,0,194,859.9499999999999,0,High Engagement
+1192,LinkHQ,Finance,small,India,2023-08-29,True,,,7.0,starter,29,35530,1225.1724137931035,0,939,366.9,0,Low Engagement
+1193,KeenHub,Manufacturing,small,Germany,2025-06-14,True,,,7.0,professional,41,55647,1357.2439024390244,0,284,572.87,0,Medium
+1194,Edge Cloud,Real Estate,small,Australia,2025-08-25,True,,,7.0,professional,43,59026,1372.6976744186047,0,212,607.46,1,Medium
+1195,Link Works,Media,medium,United States,2024-06-29,True,,,7.0,free,40,51451,1286.275,0,634,530.51,1,Low Engagement
+1196,Acme Hub,Real Estate,medium,United States,2023-11-05,True,,,5.0,starter,37,57229,1546.7297297297298,0,871,587.0899999999999,1,Medium
+1197,Cloud Cloud,Education,medium,Australia,2023-02-25,True,,,9.0,starter,47,50291,1070.0212765957447,0,1124,521.7099999999999,0,Low Engagement
+1198,NovaPro,Marketing,enterprise,Australia,2023-12-12,True,,,7.0,professional,43,71158,1654.8372093023256,0,834,728.7800000000001,1,High Engagement
+1199,FlowVentures,Healthcare,small,France,2023-08-15,False,2024-08-25 03:25:00,Outgrew the platform,0.0,professional,40,61852,1546.3,1,953,634.5199999999999,0,Medium
+1200,Arc Solutions,Telecommunications,large,France,2023-09-29,True,,,7.0,free,36,49026,1361.8333333333333,0,908,504.65999999999997,0,Low Engagement
+1201,Acme Labs ,Technology,medium,United States,2024-03-15,True,,,7.0,starter,33,47415,1436.8181818181818,0,740,487.34999999999997,1,Low Engagement
+1202,AcmeLabs,Technology,medium,United States ,2024-03-15,True,,,7.0,starter,44,67002,1522.7727272727273,0,740,687.62,1,High Engagement
+1203,Unknown Corp,,,,2025-08-01,True,,,7.0,professional,43,61095,1420.8139534883721,0,236,628.15,1,Medium
+1204,,,,,2025-09-15,True,,,7.0,professional,50,69076,1381.52,0,191,710.76,0,High Engagement
